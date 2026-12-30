@@ -20,7 +20,7 @@ python3 -m http.server 3000 --bind 127.0.0.1
 | 罫線・帯 3点 | [大綱の結び](assets/knot.svg) | 透明な横長の図を見出し下や章の区切りに |
 | 背景 3点 | [帆の向こう](assets/lagoon.svg) | 16:9 のスライド全面に置き、空いた部分に文字を重ねる |
 
-[全12点の画面見本](docs/gallery.png) · [各図案の出典・設計と権利の検討](docs/design.md)
+[全12点の画面見本](docs/gallery.png) · [図案の設計](docs/design.md) · [出典・権利の確認状況と配布方針案（未承認）](docs/rights.md)
 
 ## 配色と用紙を選ぶ
 

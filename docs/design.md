@@ -4,32 +4,7 @@
 
 ## 参照範囲
 
-[制作依頼 #1](https://github.com/YanTKYS/okinawa-patterns/issues/1) と [okinawa-icons の題材・出典記録](https://github.com/YanTKYS/okinawa-icons/blob/691890a4e346cf00dca04511da87b02116f79638/icons/metadata.json) の記述を参照した。下の行政資料は同記録からたどれる一次資料の確認先。制作環境の接続制限により原資料の直接照合は未了。既存のSVG、写真、ロゴ、型紙の転用やトレースは行っていない。
-
-| 図案 | 着想の地域・手がかり | 図案上の判断 |
-| --- | --- | --- |
-| 花ブロックの風 | 沖縄・[県の住まい資料][house] 17頁 | 開口の抜けを赤地の四弁と隅の円にした。製品寸法は用いず、中心部をサイト印にも使用。 |
-| 潮のうねり | 沖縄・依頼の「波・潮の流れ」 | 線の束を半周期ずつずらし、水面の広がりを表現。特定の海域の潮流図ではない。 |
-| 藍のかすり | 八重山・[県の工芸資料][craft] 61頁 | 藍色と糸端のずれを採用。五つと四つの伝統的な配置は使わず、縦線で菱形を構成。 |
-| 石積みの間 | 沖縄・[国土交通省「正門」][stone] | 明るい目地と小さなくぼみを強調。特定の石垣の積み方は再現しない。 |
-| ミーカガンの輪 | 糸満・[市の漁具資料][glass] | 左右のレンズを紐で結び、反射光を加えた。留め具や構造を省略。 |
-| 芭蕉の交差 | 沖縄・[県の工芸資料][craft] 53頁 | 植物繊維から緑の太い帯を発想。織り方や実物の色を示すものではない。 |
-| 赤瓦の軒 | 沖縄・[県の住まい資料][house] 6・16・17頁 | 軒先の丸みを弧の列に縮約し、下線で支えた。 |
-| 大綱の結び | 糸満・[市の大綱引行事][rope] | 綱が出会う箇所に色の異なる輪を重ねた。結び方の図解は避けた。 |
-| 櫂の拍子 | 糸満・[市のハーレー資料][race] | 櫂の角度をそろえ、細い水線を添えた。地区ごとの意匠や乗員数は示さない。 |
-| 帆の向こう | 沖縄・[糸満の漁撈用具][boat] ほか、参照記録の sabani 項 | 細い舟と創作の帆を組み合わせた架空の海岸。左上に濃紺の文字を置く。 |
-| フクギの木陰 | 沖縄・[県の民家資料][tree] | 家を囲う緑を対角に置き、中央に濃紺の文字を載せる。 |
-| 珊瑚の夜 | 沖縄・[県のサンゴ資料][coral] | 枝の分岐だけを抽出し、濃紺の中央に白字用の余白を残した。 |
-
-[house]: https://www.pref.okinawa.jp/_res/projects/default_project/_page_/001/012/304/03_r4fuudo_dai2shou.pdf
-[craft]: https://www.pref.okinawa.jp/_res/projects/default_project/_page_/001/036/233/05.pdf
-[stone]: https://www.mlit.go.jp/tagengo-db/R1-00866.html
-[glass]: https://www.city.itoman.lg.jp/soshiki/31/21601.html
-[rope]: https://www.city.itoman.lg.jp/site/kankou-navi/18324.html
-[race]: https://www.city.itoman.lg.jp/soshiki/31/21600.html
-[boat]: https://www.city.itoman.lg.jp/site/itobunsub/35793.html
-[tree]: https://www.pref.okinawa.jp/kyoiku/kodomo/1002657/1002666/1002667.html
-[coral]: https://www.pref.okinawa.jp/kyoiku/kodomo/1002681/1002683/1002684.html
+[出典・権利の調査記録と配布方針案](rights.md) に、[資料名・URLと確認範囲](rights.md#sources)、[12題材ごとの着想と創作上の判断](rights.md#motifs)、[派生物とサイト印の比較](rights.md#review) を集約した。行政資料の本文・写真は接続制限のため直接未確認。資料の紹介は利用許諾や公的な認定を示さない。
 
 ## 形式と配布前の確認
 
