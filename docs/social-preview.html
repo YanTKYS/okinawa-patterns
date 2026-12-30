@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="ja">
+<meta charset="utf-8">
+<title>沖縄文様集 | Social Preview</title>
+<!-- ローカルサーバーで開き、フォントと図案の読み込み後に 1280 × 640、倍率1で撮影。
+     使用書体は Noto Serif CJK JP、Noto Sans CJK JP、Liberation Sans。 -->
+<link rel="stylesheet" href="../gallery.css">
+<style>
+  body {
+    width: 1280px; height: 640px; padding: 0 76px 0 88px;
+    display: flex; align-items: center; justify-content: space-between;
+  }
+  .label { font-size: 21px; gap: 18px }
+  .label::before { width: 54px; height: 4px }
+  h1 { font-size: 92px; letter-spacing: .055em; line-height: 1.35; margin: 28px 0 20px -5px }
+  p { font-size: 28px; letter-spacing: .055em }
+  aside {
+    display: flex; align-items: center; justify-content: space-between; gap: 24px;
+    margin-top: 50px; padding-top: 30px; border-top: 2px solid #ccd9d6;
+    font-size: 24px; font-weight: 600; letter-spacing: .075em;
+  }
+  b { color: var(--sea); font: bold 22px Arial, sans-serif; letter-spacing: .07em }
+  section {
+    width: 540px; height: 480px; display: grid; gap: 12px;
+    grid-template-columns: repeat(3, 1fr); grid-template-rows: 172px 1fr;
+  }
+  section div { border-radius: 14px }
+  .breeze { background: url(../assets/breeze.svg) 0 0 / 86px }
+  .current { background: url(../assets/current.svg) center calc(50% - 6px) / 126px }
+  .gettou { background: url(../assets/gettou.svg) center calc(50% - 9px) / 126px }
+  .lagoon { grid-column: 1 / -1; background: url(../assets/lagoon.svg) right bottom / 992px no-repeat }
+</style>
+<main>
+  <div class="label">OKINAWA PATTERNS</div>
+  <h1>沖縄文様集</h1>
+  <p>沖縄の風土を、日々のデザインへ。</p>
+  <aside>文様・罫線・背景 <b>SVG / PNG / CC0 1.0</b></aside>
+</main>
+<section aria-label="花ブロックの風、潮のうねり、月桃の葉脈、帆の向こう">
+  <div class="breeze"></div>
+  <div class="current"></div>
+  <div class="gettou"></div>
+  <div class="lagoon"></div>
+</section>
+</html>
