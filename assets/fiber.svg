@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="72" height="72" viewBox="0 0 72 72">
+<title>芭蕉の交差</title>
+<rect x="0" y="0" width="72" height="72" fill="#eef0d8"/>
+<rect x="0" y="2" width="18" height="14" fill="#41694c"/>
+<rect x="0" y="5" width="18" height="1" fill="#fff7e4"/>
+<rect x="2" y="18" width="14" height="18" fill="#41694c"/>
+<rect x="5" y="18" width="1" height="18" fill="#fff7e4"/>
+<rect x="0" y="38" width="18" height="14" fill="#41694c"/>
+<rect x="0" y="41" width="18" height="1" fill="#fff7e4"/>
+<rect x="2" y="54" width="14" height="18" fill="#41694c"/>
+<rect x="5" y="54" width="1" height="18" fill="#fff7e4"/>
+<rect x="20" y="0" width="14" height="18" fill="#91aa6a"/>
+<rect x="23" y="0" width="1" height="18" fill="#fff7e4"/>
+<rect x="18" y="20" width="18" height="14" fill="#91aa6a"/>
+<rect x="18" y="23" width="18" height="1" fill="#fff7e4"/>
+<rect x="20" y="36" width="14" height="18" fill="#91aa6a"/>
+<rect x="23" y="36" width="1" height="18" fill="#fff7e4"/>
+<rect x="18" y="56" width="18" height="14" fill="#b7c98d"/>
+<rect x="18" y="59" width="18" height="1" fill="#fff7e4"/>
+<rect x="36" y="2" width="18" height="14" fill="#41694c"/>
+<rect x="36" y="5" width="18" height="1" fill="#fff7e4"/>
+<rect x="38" y="18" width="14" height="18" fill="#41694c"/>
+<rect x="41" y="18" width="1" height="18" fill="#fff7e4"/>
+<rect x="36" y="38" width="18" height="14" fill="#41694c"/>
+<rect x="36" y="41" width="18" height="1" fill="#fff7e4"/>
+<rect x="38" y="54" width="14" height="18" fill="#41694c"/>
+<rect x="41" y="54" width="1" height="18" fill="#fff7e4"/>
+<rect x="56" y="0" width="14" height="18" fill="#b7c98d"/>
+<rect x="59" y="0" width="1" height="18" fill="#fff7e4"/>
+<rect x="54" y="20" width="18" height="14" fill="#91aa6a"/>
+<rect x="54" y="23" width="18" height="1" fill="#fff7e4"/>
+<rect x="56" y="36" width="14" height="18" fill="#b7c98d"/>
+<rect x="59" y="36" width="1" height="18" fill="#fff7e4"/>
+<rect x="54" y="56" width="18" height="14" fill="#b7c98d"/>
+<rect x="54" y="59" width="18" height="1" fill="#fff7e4"/>
+</svg>
