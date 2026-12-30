@@ -44,7 +44,7 @@
   <form method="dialog"><button aria-label="閉じる">×</button></form>
   <h2 id="infoTitle">この素材集について</h2>
   <p>沖縄の建物や海辺の暮らしを、繰り返し文様、帯、背景に描き起こした非公式の研究試作です。伝統意匠の復元や公的な認定を示すものではありません。</p>
-  <p>素材を選ぶと図案の着想や拡大図を確認できます。文様は縦横に並べて、帯は見出しの下に、背景はスライド全面に配置できます。</p>
+  <p>素材を選ぶと図案の着想や拡大図を確認できます。文様は「繰り返し」で敷き詰めた画像を作れます。帯や背景を含む全素材をSVG・PNGで保存できます。</p>
   <p>ダウンロードは試作確認用です。配布ライセンスは未確定です。</p>
   <a href="docs/design.md">出典と設計方針 ↗</a>
 </dialog>
@@ -52,13 +52,46 @@
   <form method="dialog"><button aria-label="閉じる">×</button></form>
   <small id="meta"></small>
   <h2 id="name"></h2>
-  <div id="preview"></div>
-  <div class="controls">
-    <label><input type="checkbox" id="dark"> 暗色背景</label>
-    <label><input type="checkbox" id="repeat"> 繰り返し</label>
+  <div class="workbench">
+    <div>
+      <div id="preview"><img id="art" alt=""></div>
+      <div class="controls">
+        <label><input type="checkbox" id="dark"> 暗色背景</label>
+        <small>確認用・保存画像には反映されません</small>
+      </div>
+    </div>
+    <div class="settings">
+      <label id="mode"><input type="checkbox" id="repeat"> 繰り返し（敷き詰め）</label>
+      <div id="layout" hidden>
+        <label>出力サイズ
+          <select id="preset">
+            <option value="1920x1080">16:9　1920 × 1080 px</option>
+            <option value="2480x3508">A4 縦　2480 × 3508 px</option>
+            <option value="3508x2480">A4 横　3508 × 2480 px</option>
+            <option value="custom">カスタム</option>
+          </select>
+        </label>
+        <small id="a4" hidden>約300ppi相当の画素数です。印刷寸法は印刷時に指定してください。</small>
+        <div id="custom" hidden>
+          <label>幅（px）<input id="width" type="number" min="16" max="4096" required></label>
+          <label>高さ（px）<input id="height" type="number" min="16" max="4096" required></label>
+        </div>
+        <label>文様の大きさ <output id="percent" for="scale"></output>
+          <input type="range" id="scale" min="50" max="400" step="25" value="200">
+        </label>
+      </div>
+      <label id="resolution">PNGサイズ
+        <select id="size"></select>
+      </label>
+      <div id="error" role="alert"></div>
+      <div class="downloads">
+        <a id="save" download>原本SVG</a>
+        <a id="sheet" hidden download>敷き詰めSVG</a>
+        <button id="png" disabled>PNG</button>
+      </div>
+      <small>研究試作・配布条件は未確定</small>
+    </div>
   </div>
   <p id="description"></p>
-  <a id="save" download>SVGをダウンロード</a>
-  <small>研究試作・配布条件は未確定</small>
 </dialog>
 </html>
