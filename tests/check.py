@@ -18,7 +18,19 @@ from playwright.sync_api import sync_playwright
 URL = os.environ.get('GALLERY_URL', 'http://127.0.0.1:3000/').rstrip('/') + '/'
 assets = set(Path('assets').glob('*.svg'))
 a4_files = set(Path('assets/a4').glob('*.svg'))
-assert len(a4_files) == 12
+# Derive expected membership independently of the JS catalog and rendered cards.
+scope = Path('LICENSE.md').read_text(encoding='utf-8-sig')
+groups = {'文様': set(), '罫線・帯': set(), '背景': set()}
+for row in scope.splitlines():
+    if row.startswith('| `'):
+        _, slug, _, category, *_ = row.split('|')
+        groups[category.strip()].add(Path('assets', slug.strip().strip('`') + '.svg'))
+originals = assets - {Path('assets/mark.svg')}
+assert all(groups.values()) and set.union(*groups.values()) == originals
+assert sum(map(len, groups.values())) == len(originals)
+assert a4_files == {Path('assets/a4', f'{path.stem}-{paper}.svg')
+                    for path in groups['背景'] for paper in ('portrait', 'landscape')}
+
 for file in assets | a4_files:
     data = file.read_text()
     assert '<!' not in data and '<?' not in data
@@ -187,8 +199,15 @@ def check_variants(page, offline, pairs):
                 page.select_option('#paper', paper)
                 note = page.inner_text('#description')
                 assert note and 'undefined' not in note, url
+                if url == 'assets/reef.svg' and paper == 'wide':
+                    assert '白い文字' in note
             for tone in (['light', 'mono', 'original'] if paper != 'wide' else ['light', 'mono']):
                 drawing = check_variant(page, url, tone, paper)
+                if cover:
+                    description = page.inner_text('#description')
+                    assert description and 'undefined' not in description
+                    if url == 'assets/reef.svg':
+                        assert ('白い文字' if tone == 'original' else '濃い文字') in description
                 if page.is_visible('#repeat'):
                     page.check('#repeat')
                     page.select_option('#preset', 'custom')
@@ -229,7 +248,7 @@ def check_license(page, urls):
     terms.close()
     # The public link opens GitHub. Verify scope from the local copy offline.
     assert page.request.get(URL + 'LICENSE.md').ok
-    text = Path('LICENSE.md').read_text(encoding='utf-8-sig')
+    text = scope
     assert '沖縄文様集' in text and 'マージ前' not in text
     copyright_line = 'Copyright (c) 2026 YanTKYS'
     assert copyright_line in text and copyright_line in Path('LICENSES/MIT.txt').read_text()
@@ -281,9 +300,13 @@ def check_base(page, offline, pairs, urls):
         assert page.evaluate('document.documentElement.scrollWidth') == width
         assert page.locator('header .bundle').is_visible()
         assert page.locator('.hero p').evaluate('p => p.offsetHeight <= 2 * parseFloat(getComputedStyle(p).lineHeight) + 1')
-        for btn, count in zip(page.locator('#filters button').all(), [24, 12, 6, 6], strict=True):
+        expected = {'すべて': originals, **groups}
+        for btn, (label, paths) in zip(page.locator('#filters button').all(), expected.items(), strict=True):
+            assert btn.inner_text() == label
             btn.click()
-            assert page.locator('article:visible').count() == count
+            visible = page.locator('article:visible a').evaluate_all("links => links.map(a => a.getAttribute('href'))")
+            assert len(visible) == len(paths) and {Path(url) for url in visible} == paths
+            assert page.inner_text('.toolbar output') == f'{len(paths)} 点'
         page.locator('#filters button').first.click()
     for card, url in pairs:
         if card.get_attribute('data-type') == '文様':
@@ -380,8 +403,8 @@ with sync_playwright() as pw:
     page = open_gallery()
     cards = page.locator('article')
     urls = page.locator('article a').evaluate_all("links => links.map(a => a.getAttribute('href'))")
-    assert len(urls) == len(set(urls)) == 24
-    assert {Path(u) for u in urls} == assets - {Path('assets/mark.svg')}
+    assert len(urls) == len(set(urls)) == len(originals)
+    assert {Path(u) for u in urls} == originals
     for part in PARTS:
         if part == 'base':
             check_base(page, offline, list(zip(cards.all(), urls, strict=True)), urls)
@@ -403,4 +426,6 @@ with sync_playwright() as pw:
     if sys.argv[1:]:
         print('PASS:', *PARTS)
     else:
-        print('PASS: 24 assets, 6 viewport widths, 12 seams, 48 originals, 24 single PNGs, 84 single variants, 50 repeat SVG/PNG pairs')
+        print(f'PASS: {len(originals)} assets, {len(a4_files)} A4 layouts, '
+              f'{3 * (len(originals) + len(a4_files))} single combinations, '
+              f'{len(groups["文様"])} seamless tiles')

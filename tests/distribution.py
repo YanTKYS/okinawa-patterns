@@ -2,6 +2,7 @@
 import json
 from pathlib import Path
 import re
+import shutil
 import subprocess
 import sys
 from tempfile import TemporaryDirectory
@@ -23,6 +24,19 @@ with TemporaryDirectory() as tmp:
     root = Path(tmp)
     site, release, unpacked = root / 'okinawa-patterns', root / 'release', root / 'unpacked'
     build(site)
+    # Exercise the preflight checks in an isolated copy of the gallery.
+    fixture = root / 'invalid'
+    shutil.copytree(site, fixture)
+    source = (fixture / 'gallery.js').read_text()
+    for key, message in [('a4', 'Missing a4'), ('dark', 'Missing background dark flag'),
+                         ('variantNote', 'Missing variantNote')]:
+        broken = source.replace(key + ':', 'omitted:', 1)
+        (fixture / 'gallery.js').write_text(broken)
+        result = subprocess.run([sys.executable, Path('tools/distribute.py').resolve(), root / 'output'],
+                                cwd=fixture, capture_output=True, text=True)
+        assert result.returncode and message in result.stderr, result
+        assert not (root / 'output').exists()
+
     build(site, success=False)  # never mix an old stage with a new one
     for invalid in ['0.1.0', 'v0.01.0', 'v1.2.3/extra', 'v0.1.0\n']:
         build(release, '--version', invalid, success=False)

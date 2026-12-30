@@ -21,16 +21,24 @@ const items = [
   ['flowerhat', '花笠の彩り', bands, '沖縄', '琉球舞踊の花笠から赤い花弁と波の色を借り、曲線の内側に上下交互に開かせました。'],
   ['strings', '三線の調べ', bands, '沖縄', '太さの異なる三本の線に、弾いた弦の震えと音の間を置きました。楽譜や特定の曲は表しません。'],
   ['paving', '琉球の石畳', bands, '沖縄', '不揃いな敷石を平らに敷き詰め、目地を透かせました。隙間の草が歩く道の気配を添えます。'],
-  ['lagoon', '帆の向こう', covers, '沖縄', 'サバニに着想を得た小舟を右下へ。空の左側に濃い文字でタイトルを入れられます。'],
-  ['grove', 'フクギの木陰', covers, '沖縄', '集落を囲むフクギの緑を対角に配置しました。中央に濃い文字を載せてください。'],
-  ['reef', '珊瑚の夜', covers, '沖縄', '枝分かれする珊瑚で夜の海を縁取りました。中央に白い文字を載せる構図です。'],
-  ['deigo', 'デイゴの季節', covers, '沖縄', '県花デイゴの赤い花房と枝を対角の端へ寄せました。中央の余白に濃い文字を載せられます。'],
-  ['shallows', 'サンゴ礁の浅瀬', covers, '沖縄', '砂浜からイノーを経て礁の外へ深まる海の色を、上空から見た層で描きました。中央に濃い文字を。'],
-  ['canefield', 'サトウキビ畑の風', covers, '沖縄', '畑の葉と穂を同じ向きになびかせ、空を広く取りました。空の部分に濃い文字を載せてください。'],
-].map(([id, title, type, area, note]) => ({
-  id, title, type, area, note, url: 'assets/' + id + '.svg'
+  ['lagoon', '帆の向こう', covers, '沖縄', 'サバニに着想を得た小舟を右下へ。空の左側に濃い文字でタイトルを入れられます。',
+    { a4: '舟と島影を下端に寄せ、鳥の下から水平線の上までを本文のために空けました。', dark: false }],
+  ['grove', 'フクギの木陰', covers, '沖縄', '集落を囲むフクギの緑を対角に配置しました。中央に濃い文字を載せてください。',
+    { a4: 'フクギの葉を対角の余白にまとめ、中央に見出しや図表を置けるようにしました。', dark: false }],
+  ['reef', '珊瑚の夜', covers, '沖縄', '枝分かれする珊瑚で夜の海を縁取りました。中央に白い文字を載せる構図です。',
+    { a4: '珊瑚の枝を用紙の端に沿わせました。中央に見出しと本文を配置できます。 白い文字がおすすめです。', dark: true,
+      variantNote: '枝分かれする珊瑚を明るい地色に描き直しました。中央に濃い文字を載せられます。' }],
+  ['deigo', 'デイゴの季節', covers, '沖縄', '県花デイゴの赤い花房と枝を対角の端へ寄せました。中央の余白に濃い文字を載せられます。',
+    { a4: 'デイゴの花房を右上と左下の端に収め、花びらを下端に散らしました。中央に本文を置けます。', dark: false }],
+  ['shallows', 'サンゴ礁の浅瀬', covers, '沖縄', '砂浜からイノーを経て礁の外へ深まる海の色を、上空から見た層で描きました。中央に濃い文字を。',
+    { a4: '砂浜を左上、礁の縁を右下に寄せ、浅瀬の明るい水面を本文のために空けました。', dark: false }],
+  ['canefield', 'サトウキビ畑の風', covers, '沖縄', '畑の葉と穂を同じ向きになびかせ、空を広く取りました。空の部分に濃い文字を載せてください。',
+    { a4: '畑と穂を下端に低く収め、雲の下から穂の上までを本文のために空けました。', dark: false }],
+].map(([id, title, type, area, note, background]) => ({
+  id, title, type, area, note, background, url: 'assets/' + id + '.svg'
 }));
 
+// ここから画面処理（配布ツールはこの行より前の定義を読み込む）
 const select = selector => document.querySelector(selector);
 const viewer = select('#viewer');
 const preview = select('#preview');
@@ -146,23 +154,12 @@ function svgUrl(root) {
 }
 
 function setDescription(tone, a4) {
-  let note = current.note;
-  if (a4) {
-    note = {
-      lagoon: '舟と島影を下端に寄せ、鳥の下から水平線の上までを本文のために空けました。',
-      grove: 'フクギの葉を対角の余白にまとめ、中央に見出しや図表を置けるようにしました。',
-      reef: '珊瑚の枝を用紙の端に沿わせました。中央に見出しと本文を配置できます。',
-      deigo: 'デイゴの花房を右上と左下の端に収め、花びらを下端に散らしました。中央に本文を置けます。',
-      shallows: '砂浜を左上、礁の縁を右下に寄せ、浅瀬の明るい水面を本文のために空けました。',
-      canefield: '畑と穂を下端に低く収め、雲の下から穂の上までを本文のために空けました。',
-    }[current.id];
+  const { note, background } = current;
+  let description = a4 ? background.a4 : note;
+  if (background?.dark && tone !== 'original') {
+    description = background.variantNote;
   }
-  if (current.id === 'reef' && tone !== 'original') {
-    note = '枝分かれする珊瑚を明るい地色に描き直しました。中央に濃い文字を載せられます。';
-  } else if (a4 && current.id === 'reef') {
-    note += ' 白い文字がおすすめです。';
-  }
-  select('#description').textContent = note;
+  select('#description').textContent = description;
 }
 
 async function updatePreview() {
