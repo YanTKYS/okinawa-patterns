@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="ja">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>沖縄文様集 | Okinawa Patterns</title>
+<link rel="icon" href="assets/mark.svg">
+<link rel="stylesheet" href="gallery.css">
+<script defer src="gallery.js"></script>
+<header><div class="wrap">
+  <a class="brand" href="./"><img src="assets/mark.svg" alt="" width="36" height="36">沖縄文様集</a>
+  <nav><a href="#examples">使用例</a><button id="about">この素材集について</button></nav>
+</div></header>
+<main>
+  <section class="hero"><div class="wrap">
+    <div class="label">OKINAWA PATTERNS</div>
+    <h1>沖縄の文様と背景</h1>
+    <p>沖縄・糸満の風土を描いたSVG素材集。<br>広報誌やスライド、Webの装いに。</p>
+  </div></section>
+  <div class="wrap">
+    <div class="toolbar">
+      <div id="filters" role="group" aria-label="分類"></div>
+      <output aria-live="polite"></output>
+    </div>
+    <section id="gallery" aria-label="素材一覧"></section>
+    <section id="examples">
+      <div class="label">IN USE</div><h2>使用例</h2>
+      <div class="slides">
+        <div class="slide sea">
+          <small>海と暮らしの講座　／　第 01 回</small>
+          <strong>糸満の海を知る</strong>
+          <span>舟と漁具からたどる、海人の暮らし</span>
+        </div>
+        <div class="slide town">
+          <small>まちなみ観察会　／　建築編</small>
+          <strong>風の通る家</strong>
+          <span>花ブロックを探して、路地を歩く。</span>
+        </div>
+      </div>
+    </section>
+  </div>
+</main>
+<footer class="wrap">沖縄文様集　／　非公式の研究試作・配布条件は未確定</footer>
+<dialog id="info" aria-labelledby="infoTitle">
+  <form method="dialog"><button aria-label="閉じる">×</button></form>
+  <h2 id="infoTitle">この素材集について</h2>
+  <p>沖縄の建物や海辺の暮らしを、繰り返し文様、帯、背景に描き起こした非公式の研究試作です。伝統意匠の復元や公的な認定を示すものではありません。</p>
+  <p>素材を選ぶと図案の着想や拡大図を確認できます。文様は縦横に並べて、帯は見出しの下に、背景はスライド全面に配置できます。</p>
+  <p>ダウンロードは試作確認用です。配布ライセンスは未確定です。</p>
+  <a href="docs/design.md">出典と設計方針 ↗</a>
+</dialog>
+<dialog id="viewer" aria-labelledby="name">
+  <form method="dialog"><button aria-label="閉じる">×</button></form>
+  <small id="meta"></small>
+  <h2 id="name"></h2>
+  <div id="preview"></div>
+  <div class="controls">
+    <label><input type="checkbox" id="dark"> 暗色背景</label>
+    <label><input type="checkbox" id="repeat"> 繰り返し</label>
+  </div>
+  <p id="description"></p>
+  <a id="save" download>SVGをダウンロード</a>
+  <small>研究試作・配布条件は未確定</small>
+</dialog>
+</html>
