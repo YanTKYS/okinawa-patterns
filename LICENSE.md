@@ -6,7 +6,7 @@
 
 ## 素材と出力画像（CC0 1.0）
 
-下表の48題材とその出力に [CC0 1.0 Universal](LICENSES/CC0-1.0.txt) を適用します。商用利用・改変・無記名での利用ができ、独自の条件は加えません。
+下表の60題材とその出力に [CC0 1.0 Universal](LICENSES/CC0-1.0.txt) を適用します。商用利用・改変・無記名での利用ができ、独自の条件は加えません。
 
 | 素材ID | 題材と原本SVG | 分類 | 構図 |
 | --- | --- | --- | --- |
@@ -58,9 +58,21 @@
 | `mangrove` | [マングローブの水辺](assets/mangrove.svg) | 背景 | 16:9・[A4縦](assets/a4/mangrove-portrait.svg)・[A4横](assets/a4/mangrove-landscape.svg) |
 | `ridges` | [島の山並み](assets/ridges.svg) | 背景 | 16:9・[A4縦](assets/a4/ridges-portrait.svg)・[A4横](assets/a4/ridges-landscape.svg) |
 | `village` | [赤瓦の集落](assets/village.svg) | 背景 | 16:9・[A4縦](assets/a4/village-portrait.svg)・[A4横](assets/a4/village-landscape.svg) |
+| `kuina` | [ヤンバルクイナの散歩](assets/kuina.svg) | 文様 | タイル |
+| `butterflies` | [オオゴマダラの舞](assets/butterflies.svg) | 文様 | タイル |
+| `bougainvillea` | [ブーゲンビリアの彩り](assets/bougainvillea.svg) | 文様 | タイル |
+| `bananas` | [島バナナの房](assets/bananas.svg) | 文様 | タイル |
+| `bamboo` | [島の竹かご](assets/bamboo.svg) | 文様 | タイル |
+| `pine` | [琉球松の葉](assets/pine.svg) | 文様 | タイル |
+| `soba` | [沖縄そばの器](assets/soba.svg) | 罫線・帯 | 横帯 |
+| `karate` | [空手の型](assets/karate.svg) | 罫線・帯 | 横帯 |
+| `lighthouse` | [島の灯台](assets/lighthouse.svg) | 罫線・帯 | 横帯 |
+| `harbor` | [糸満の港の朝](assets/harbor.svg) | 背景 | 16:9・[A4縦](assets/a4/harbor-portrait.svg)・[A4横](assets/a4/harbor-landscape.svg) |
+| `cape` | [石灰岩の岬](assets/cape.svg) | 背景 | 16:9・[A4縦](assets/a4/cape-portrait.svg)・[A4横](assets/a4/cape-landscape.svg) |
+| `peace` | [平和の空](assets/peace.svg) | 背景 | 16:9・[A4縦](assets/a4/peace-portrait.svg)・[A4横](assets/a4/peace-landscape.svg) |
 
-- **単体216通り**。原本48点とA4縦横24構図のそれぞれに原色・淡色・単色があります。原本と、ギャラリーで生成した全配色・構図のSVGおよびPNGが対象です。
-- **敷き詰め**。文様24点の全配色について、寸法や密度を問わず、出力したSVGとPNGが対象です。SVG内の反復用記述（`pattern` など）も画像の一部として対象に含みます。
+- **単体270通り**。原本60点とA4縦横30構図のそれぞれに原色・淡色・単色があります。原本と、ギャラリーで生成した全配色・構図のSVGおよびPNGが対象です。
+- **敷き詰め**。文様30点の全配色について、寸法や密度を問わず、出力したSVGとPNGが対象です。SVG内の反復用記述（`pattern` など）も画像の一部として対象に含みます。
 - **出力見本**。[潮のうねりのSVG](docs/samples/current-repeat-1920x1080-200pct.svg) と[同じ設定のPNG](docs/samples/current-repeat-1920x1080-200pct.png) は、生成画像と同じ扱いです。
 
 ## コード・文書（MIT）

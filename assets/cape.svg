@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+<title>石灰岩の岬</title>
+<rect x="0" y="0" width="1600" height="900" fill="#dfeef0"/>
+<path d="M-20 690 H1620 V920 H-20Z" fill="#a4d3d6"/>
+<path d="M-20 732 Q480 719.4 880 736.2 T1620 732 V920 H-20Z" fill="#5bb2b8"/>
+<path d="M-20 807.6 Q400 790.8 800 816 T1620 803.4 V920 H-20Z" fill="#2f8b9b"/>
+<path d="M320 920 Q800 853.8 1216 874.8 T1620 862.2 V920Z" fill="#1f6680"/>
+<path d="M1236 716 L1262 650 1318 632 1342 590 1430 566 1630 556 1630 748 1400 754 1262 742Z" fill="#b4c9cc"/>
+<path d="M1318 632 L1342 590 1430 566 1630 556" fill="none" stroke="#7da565" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1262 742 q-22 4 -30 10 M1400 754 q-60 8 -120 2" fill="none" stroke="#fbfdf9" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-30 360 L64 348 150 356 222 350 300 376 352 404 372 452 358 512 388 556 384 616 412 662 402 712 366 738 356 768 398 788 440 812 418 840 300 858 -30 874Z" fill="#d9cdb3"/>
+<path d="M300 376 L352 404 372 452 358 512 388 556 384 616 412 662 402 712 338 706 322 640 330 580 300 520 314 448Z" fill="#b8a888"/>
+<path d="M402 712 L290 722 170 716 60 726 -30 720 -30 762 70 768 180 762 270 774 356 768 366 738Z" fill="#8d7d62"/>
+<path d="M398 788 L440 812 418 840 300 858 330 820Z" fill="#b8a888"/>
+<g transform="translate(96 420) scale(1)">
+<path d="M0 0 L7 38 L-5 66 L3 112 M-5 66 L-24 84" fill="none" stroke="#b8a888" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g transform="translate(196 440) scale(1.1)">
+<path d="M0 0 L7 38 L-5 66 L3 112 M-5 66 L-24 84" fill="none" stroke="#b8a888" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g transform="translate(262 560) scale(0.8)">
+<path d="M0 0 L7 38 L-5 66 L3 112 M-5 66 L-24 84" fill="none" stroke="#b8a888" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g transform="translate(40 560) scale(0.9)">
+<path d="M0 0 L7 38 L-5 66 L3 112 M-5 66 L-24 84" fill="none" stroke="#b8a888" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g transform="translate(150 610) scale(0.7)">
+<path d="M0 0 L7 38 L-5 66 L3 112 M-5 66 L-24 84" fill="none" stroke="#b8a888" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g transform="translate(130 520)">
+<path d="M-15 3 L-7.5 -9 L7.5 -10.5 L15 0 L4.5 9Z" fill="#8d7d62" stroke="#8d7d62" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g transform="translate(226 500)">
+<path d="M-10 2 L-5 -6 L5 -7 L10 0 L3 6Z" fill="#8d7d62" stroke="#8d7d62" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g transform="translate(70 480)">
+<path d="M-9 1.8 L-4.5 -5.4 L4.5 -6.3 L9 0 L2.7 5.4Z" fill="#8d7d62" stroke="#8d7d62" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g transform="translate(250 660)">
+<path d="M-12 2.4 L-6 -7.2 L6 -8.4 L12 0 L3.6 7.2Z" fill="#8d7d62" stroke="#8d7d62" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g transform="translate(190 690)">
+<path d="M-9 1.8 L-4.5 -5.4 L4.5 -6.3 L9 0 L2.7 5.4Z" fill="#8d7d62" stroke="#8d7d62" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g transform="translate(100 660)">
+<path d="M-13 2.6 L-6.5 -7.8 L6.5 -9.1 L13 0 L3.9 7.8Z" fill="#8d7d62" stroke="#8d7d62" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g transform="translate(30 690)">
+<path d="M-10 2 L-5 -6 L5 -7 L10 0 L3 6Z" fill="#8d7d62" stroke="#8d7d62" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<path d="M-30 351 L64 339 150 347 222 341 300 367 352 395 342 434 290 392 212 380 140 372 54 378 -40 376Z" fill="#7da565" stroke="#7da565" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="translate(30 352) scale(1)">
+<path d="M-8 0 Q-14 -18 -26 -26 M-2 0 Q-4 -24 -10 -38 M4 0 Q8 -22 18 -34 M10 0 Q20 -12 32 -16" fill="none" stroke="#4d7c4f" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g transform="translate(120 352) scale(0.8)">
+<path d="M-8 0 Q-14 -18 -26 -26 M-2 0 Q-4 -24 -10 -38 M4 0 Q8 -22 18 -34 M10 0 Q20 -12 32 -16" fill="none" stroke="#4d7c4f" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g transform="translate(206 352) scale(1)">
+<path d="M-8 0 Q-14 -18 -26 -26 M-2 0 Q-4 -24 -10 -38 M4 0 Q8 -22 18 -34 M10 0 Q20 -12 32 -16" fill="none" stroke="#4d7c4f" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g transform="translate(290 372) scale(0.8)">
+<path d="M-8 0 Q-14 -18 -26 -26 M-2 0 Q-4 -24 -10 -38 M4 0 Q8 -22 18 -34 M10 0 Q20 -12 32 -16" fill="none" stroke="#4d7c4f" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g transform="translate(610 800) scale(1)">
+<path d="M-44 20 C-40 -8 -30 -34 -8 -42 C14 -46 32 -24 36 -4 C30 0 34 10 44 20Z" fill="#d9cdb3"/>
+<path d="M8 -40 C22 -34 32 -18 36 -4 C30 0 34 10 44 20 H14 C22 0 18 -20 8 -40Z" fill="#b8a888"/>
+<path d="M-22 -30 Q-8 -46 12 -36" fill="none" stroke="#7da565" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-62 22 Q-40 14 -20 22 T20 22 T62 20" fill="none" stroke="#fbfdf9" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g transform="translate(704 824) scale(0.6)">
+<path d="M-44 20 C-40 -8 -30 -34 -8 -42 C14 -46 32 -24 36 -4 C30 0 34 10 44 20Z" fill="#d9cdb3"/>
+<path d="M8 -40 C22 -34 32 -18 36 -4 C30 0 34 10 44 20 H14 C22 0 18 -20 8 -40Z" fill="#b8a888"/>
+<path d="M-22 -30 Q-8 -46 12 -36" fill="none" stroke="#7da565" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-62 22 Q-40 14 -20 22 T20 22 T62 20" fill="none" stroke="#fbfdf9" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<path d="M448 818 L426 846 308 864 -22 880" fill="none" stroke="#fbfdf9" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="translate(860 760) scale(1)">
+<path d="M-90 4 Q-60 -14 -30 2 T30 2 T90 -2 M-40 22 Q-16 10 8 20 T56 18" fill="none" stroke="#fbfdf9" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g transform="translate(1060 800) scale(1.1)">
+<path d="M-90 4 Q-60 -14 -30 2 T30 2 T90 -2 M-40 22 Q-16 10 8 20 T56 18" fill="none" stroke="#fbfdf9" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g transform="translate(740 858) scale(1)">
+<path d="M-90 4 Q-60 -14 -30 2 T30 2 T90 -2 M-40 22 Q-16 10 8 20 T56 18" fill="none" stroke="#fbfdf9" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g transform="translate(1300 820) scale(1)">
+<path d="M-90 4 Q-60 -14 -30 2 T30 2 T90 -2 M-40 22 Q-16 10 8 20 T56 18" fill="none" stroke="#fbfdf9" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g transform="translate(1480 862) scale(0.9)">
+<path d="M-90 4 Q-60 -14 -30 2 T30 2 T90 -2 M-40 22 Q-16 10 8 20 T56 18" fill="none" stroke="#fbfdf9" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g transform="translate(980 874) scale(0.9)">
+<path d="M-90 4 Q-60 -14 -30 2 T30 2 T90 -2 M-40 22 Q-16 10 8 20 T56 18" fill="none" stroke="#fbfdf9" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</svg>
