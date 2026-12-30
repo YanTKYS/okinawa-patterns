@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1050" height="1485" viewBox="0 0 1050 1485">
+<title>月夜の丘・A4縦</title>
+<rect x="0" y="0" width="1050" height="1485" fill="#2b2a55"/>
+<circle cx="880" cy="124" r="105.6" fill="#37376a"/>
+<circle cx="880" cy="124" r="84.5" fill="#474a80"/>
+<circle cx="880" cy="124" r="66" fill="#f8e2a0"/>
+<circle cx="856.2" cy="110.8" r="11.2" fill="#e6c77c"/>
+<circle cx="894.5" cy="146.4" r="14.5" fill="#e6c77c"/>
+<circle cx="903.8" cy="101.6" r="6.6" fill="#e6c77c"/>
+<circle cx="868.1" cy="151.7" r="5.9" fill="#e6c77c"/>
+<circle cx="80" cy="84" r="4" fill="#fff6d8"/>
+<circle cx="210" cy="170" r="3" fill="#fff6d8"/>
+<circle cx="370" cy="70" r="3" fill="#fff6d8"/>
+<circle cx="70" cy="330" r="3" fill="#fff6d8"/>
+<circle cx="600" cy="150" r="2.5" fill="#fff6d8"/>
+<circle cx="975" cy="340" r="3" fill="#fff6d8"/>
+<circle cx="1000" cy="70" r="3" fill="#fff6d8"/>
+<circle cx="60" cy="620" r="2.5" fill="#fff6d8"/>
+<circle cx="985" cy="640" r="2.5" fill="#fff6d8"/>
+<circle cx="520" cy="60" r="2.5" fill="#fff6d8"/>
+<circle cx="80" cy="900" r="2.5" fill="#fff6d8"/>
+<g transform="translate(760 178) scale(0.8)">
+<path d="M-90 0 H60 M-40 16 H96" fill="none" stroke="#7d86ba" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g transform="translate(964 72) scale(0.7)">
+<path d="M-90 0 H60 M-40 16 H96" fill="none" stroke="#7d86ba" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<path d="M-20 1236 C11.7 1228.3 103.3 1191.7 170 1190 C236.7 1188.3 308.3 1217 380 1226 C451.7 1235 526.7 1250.7 600 1244 C673.3 1237.3 741.7 1191.3 820 1186 C898.3 1180.7 1028.3 1207.7 1070 1212 V1505 H-20Z" fill="#4d5590"/>
+<path d="M-20 1300 C20 1295 138.3 1269 220 1270 C301.7 1271 386.7 1305.3 470 1306 C553.3 1306.7 620 1276.7 720 1274 C820 1271.3 1011.7 1287.3 1070 1290 V1505 H-20Z" fill="#353a6e"/>
+<g transform="translate(96 1326) scale(1.06)">
+<path d="M-10 14 C-6 -14 -12 -34 -2 -60 C4 -78 2 -96 6 -118 L14 -118 C16 -92 16 -76 12 -58 C6 -34 10 -14 13 14Z" fill="#16183a"/>
+<path d="M-26 -118 C-22.6 -140 -2.2 -146.6 8 -140 C21.6 -151 42 -133.4 42 -118 Q8 -110.3 -26 -118Z M-62 -94 C-57.4 -116 -29.8 -122.6 -16 -116 C2.4 -127 30 -109.4 30 -94 Q-16 -86.3 -62 -94Z M-4 -88 C0.4 -110 26.8 -116.6 40 -110 C57.6 -121 84 -103.4 84 -88 Q40 -80.3 -4 -88Z M-70 -66 C-62.6 -90 -18.2 -97.2 4 -90 C33.6 -102 78 -82.8 78 -66 Q4 -57.6 -70 -66Z" fill="#16183a"/>
+</g>
+<path d="M-20 1336 C10 1332.7 96.7 1311 160 1316 C223.3 1321 283.3 1352.3 360 1366 C436.7 1379.7 536.7 1399 620 1398 C703.3 1397 785 1363.7 860 1360 C935 1356.3 1035 1373.3 1070 1376 V1505 H-20Z" fill="#16183a"/>
+<g transform="translate(260 1344) scale(1)">
+<path d="M0 6 Q-4 -26 -22 -44 M2 6 Q2 -30 -6 -58 M4 6 Q8 -30 22 -52 M6 6 Q16 -14 34 -26 M-2 6 Q-14 -10 -30 -18" fill="none" stroke="#16183a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g transform="translate(330 1360) scale(0.8)">
+<path d="M0 6 Q-4 -26 -22 -44 M2 6 Q2 -30 -6 -58 M4 6 Q8 -30 22 -52 M6 6 Q16 -14 34 -26 M-2 6 Q-14 -10 -30 -18" fill="none" stroke="#16183a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g transform="translate(780 1376) scale(0.9)">
+<path d="M0 6 Q-4 -26 -22 -44 M2 6 Q2 -30 -6 -58 M4 6 Q8 -30 22 -52 M6 6 Q16 -14 34 -26 M-2 6 Q-14 -10 -30 -18" fill="none" stroke="#16183a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g transform="translate(900 1362) scale(1.2)">
+<path d="M0 6 Q-4 -26 -22 -44 M2 6 Q2 -30 -6 -58 M4 6 Q8 -30 22 -52 M6 6 Q16 -14 34 -26 M-2 6 Q-14 -10 -30 -18" fill="none" stroke="#16183a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g transform="translate(980 1370) scale(1)">
+<path d="M0 6 Q-4 -26 -22 -44 M2 6 Q2 -30 -6 -58 M4 6 Q8 -30 22 -52 M6 6 Q16 -14 34 -26 M-2 6 Q-14 -10 -30 -18" fill="none" stroke="#16183a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g transform="translate(30 1330) scale(0.8)">
+<path d="M0 6 Q-4 -26 -22 -44 M2 6 Q2 -30 -6 -58 M4 6 Q8 -30 22 -52 M6 6 Q16 -14 34 -26 M-2 6 Q-14 -10 -30 -18" fill="none" stroke="#16183a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</svg>
