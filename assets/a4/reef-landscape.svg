@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1485" height="1050" viewBox="0 0 1485 1050">
+  <title>珊瑚の夜・A4横</title>
+  <rect x="0" y="0" width="1485" height="1050" fill="#153954" />
+  <g transform="translate(10 1065) rotate(5) scale(0.41)">
+    <g stroke-linecap="round" stroke-linejoin="round">
+      <path d="M0 0 Q60 -170 0 -278 T-36 -441 M17 -130 Q-120 -178 -112 -320 M-93 -235 L-180 -310 V-365 M-1 -278 Q125 -300 138 -430 M95 -334 L83 -402 M18 -180 Q175 -183 205 -328 M160 -230 L221 -241" fill="none" stroke="#f48971" stroke-width="23" />
+    </g>
+  </g>
+  <g transform="translate(140 1060) rotate(40) scale(0.28)">
+    <g stroke-linecap="round" stroke-linejoin="round">
+      <path d="M0 0 Q60 -170 0 -278 T-36 -441 M17 -130 Q-120 -178 -112 -320 M-93 -235 L-180 -310 V-365 M-1 -278 Q125 -300 138 -430 M95 -334 L83 -402 M18 -180 Q175 -183 205 -328 M160 -230 L221 -241" fill="none" stroke="#50b4ad" stroke-width="23" />
+    </g>
+  </g>
+  <g transform="translate(1430 1090) rotate(-5) scale(0.55)">
+    <g stroke-linecap="round" stroke-linejoin="round">
+      <path d="M0 0 Q60 -170 0 -278 T-36 -441 M17 -130 Q-120 -178 -112 -320 M-93 -235 L-180 -310 V-365 M-1 -278 Q125 -300 138 -430 M95 -334 L83 -402 M18 -180 Q175 -183 205 -328 M160 -230 L221 -241" fill="none" stroke="#f48971" stroke-width="23" />
+    </g>
+  </g>
+  <g transform="translate(1300 1080) rotate(-30) scale(0.32)">
+    <g stroke-linecap="round" stroke-linejoin="round">
+      <path d="M0 0 Q60 -170 0 -278 T-36 -441 M17 -130 Q-120 -178 -112 -320 M-93 -235 L-180 -310 V-365 M-1 -278 Q125 -300 138 -430 M95 -334 L83 -402 M18 -180 Q175 -183 205 -328 M160 -230 L221 -241" fill="none" stroke="#50b4ad" stroke-width="23" />
+    </g>
+  </g>
+  <g transform="translate(1495 90) rotate(-94) scale(0.36)">
+    <g stroke-linecap="round" stroke-linejoin="round">
+      <path d="M0 0 Q60 -170 0 -278 T-36 -441 M17 -130 Q-120 -178 -112 -320 M-93 -235 L-180 -310 V-365 M-1 -278 Q125 -300 138 -430 M95 -334 L83 -402 M18 -180 Q175 -183 205 -328 M160 -230 L221 -241" fill="none" stroke="#f48971" stroke-width="23" />
+    </g>
+  </g>
+  <g transform="translate(1395 -28) rotate(202) scale(0.24)">
+    <g stroke-linecap="round" stroke-linejoin="round">
+      <path d="M0 0 Q60 -170 0 -278 T-36 -441 M17 -130 Q-120 -178 -112 -320 M-93 -235 L-180 -310 V-365 M-1 -278 Q125 -300 138 -430 M95 -334 L83 -402 M18 -180 Q175 -183 205 -328 M160 -230 L221 -241" fill="none" stroke="#50b4ad" stroke-width="23" />
+    </g>
+  </g>
+</svg>

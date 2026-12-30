@@ -9,7 +9,9 @@ from playwright.sync_api import sync_playwright
 
 URL = 'http://127.0.0.1:3000/'
 assets = set(Path('assets').glob('*.svg'))
-for file in assets:
+a4_files = set(Path('assets/a4').glob('*.svg'))
+assert len(a4_files) == 6
+for file in assets | a4_files:
     data = file.read_text()
     assert '<!' not in data and '<?' not in data
     root = ET.fromstring(data)
@@ -39,16 +41,18 @@ def check_png(data, width, height, transparent=False):
     return image
 
 
-def check_sheet(page, offline, url, width, height, percent):
+def check_sheet(page, offline, url, width, height, percent, tone='', drawing=None):
     page.wait_for_selector('#sheet[href]')
-    stem = f'{Path(url).stem}-repeat-{width}x{height}-{percent}pct'
+    name = Path(url).stem + (f'-{tone}' if tone else '')
+    stem = f'{name}-repeat-{width}x{height}-{percent}pct'
     data = download(page, '#sheet', stem + '.svg')
     # Exact SVG used for the displayed image, including the crop and scale.
     assert page.eval_on_selector('#art', 'async img => (await fetch(img.src)).text()') == data.decode()
     root = ET.fromstring(data)
     assert root.get('viewBox') == f'0 0 {width} {height}'
     pattern = root.find('{*}defs/{*}pattern')
-    source = ET.parse(url).getroot()
+    source = ET.parse(url).getroot() if drawing is None else drawing
+    assert paints(pattern) == paints(source)
     assert pattern.get('viewBox') == source.get('viewBox')
     tw, th = [int(source.get(dim)) * percent // 100 for dim in ('width', 'height')]
     assert (int(pattern.get('width')), int(pattern.get('height'))) == (tw, th)
@@ -72,6 +76,93 @@ def check_sheet(page, offline, url, width, height, percent):
     offline.goto(URL + stem + ".svg")
     rendered = Image.open(BytesIO(offline.screenshot())).convert('RGB')
     assert not ImageChops.difference(rendered, image.convert('RGB')).getbbox(), stem
+
+
+def paints(root):
+    return {ImageColor.getrgb(value) for node in root.iter()
+            for value in node.attrib.values() if value.startswith('#')}
+
+
+def check_variant(page, url, tone, paper):
+    slug = Path(url).stem
+    is_a4 = paper != 'wide'
+    base = f'{slug}-a4-{paper}' if is_a4 else slug
+    stem = base if tone == 'original' else f'{base}-{tone}'
+    page.check(f'[name=tone][value={tone}]')
+    page.wait_for_selector('#png:enabled')
+    svg = download(page, '#save', stem + '.svg')
+    assert page.eval_on_selector('#art', 'async img => (await fetch(img.src)).text()') == svg.decode()
+    drawing = ET.fromstring(svg)
+    source = Path('assets/a4', f'{slug}-{paper}.svg') if is_a4 else Path(url)
+    original = ET.parse(source).getroot()
+    # The geometry and the set of allowed attributes cannot change with the palette.
+    for new, old in zip(drawing.iter(), original.iter(), strict=True):
+        assert new.tag == old.tag and new.attrib.keys() == old.attrib.keys()
+        for attr, value in old.attrib.items():
+            if attr in ('fill', 'stroke') and value.startswith('#'):
+                assert new.get(attr).startswith('#') and len(new.get(attr)) == 7
+            else:
+                assert new.get(attr) == value
+    colors = paints(drawing)
+    if tone == 'original':
+        assert svg == source.read_bytes()
+    else:
+        assert colors != paints(original)
+        if tone == 'mono':
+            assert all(r == g == b for r, g, b in colors)
+            assert min(r for r, _, _ in colors) < 100
+        else:
+            assert min(min(rgb) for rgb in colors) >= 155
+    if is_a4:
+        portrait = paper == 'portrait'
+        w, h = (2480, 3508) if portrait else (3508, 2480)
+        sw, sh = map(int, (drawing.get('width'), drawing.get('height')))
+        assert sw * (297 if portrait else 210) == sh * (210 if portrait else 297)
+        assert not page.is_visible('#size') and page.is_visible('#a4')
+    else:
+        w, h = map(int, page.input_value('#size').split('x'))
+    data = download(page, '#png', f'{stem}-single-{w}x{h}.png')
+    image = check_png(data, w, h, h * 10 == w)
+    rgb = image.convert('RGB')
+    assert colors <= {v for _, v in rgb.getcolors(65536)}, stem
+    if is_a4:
+        # Keep the common central text and chart area entirely clear.
+        body = rgb.crop((int(.14*w), int(.17*h), int(.86*w), int(.76*h)))
+        assert len(body.getcolors(2) or []) == 1, stem
+    return drawing
+
+
+def check_variants(page, offline, cards, urls):
+    for card, url in zip(cards.all(), urls, strict=True):
+        card.locator('button').click()
+        page.wait_for_selector('#png:enabled')
+        assert page.is_checked('[value=original]') and not page.is_checked('#repeat')
+        assert page.input_value('#paper') == 'wide' and not page.is_checked('#dark')
+        cover = card.get_attribute('data-type') == '背景'
+        assert page.is_visible('#paper') == cover
+        for paper in (['wide', 'portrait', 'landscape'] if cover else ['wide']):
+            if cover:
+                page.select_option('#paper', paper)
+            for tone in (['light', 'mono', 'original'] if paper != 'wide' else ['light', 'mono']):
+                drawing = check_variant(page, url, tone, paper)
+                if page.is_visible('#repeat'):
+                    page.check('#repeat')
+                    page.select_option('#preset', 'custom')
+                    page.fill('#width', '631')
+                    page.fill('#height', '397')
+                    page.fill('#scale', '125')
+                    if tone == 'mono':
+                        page.check('[value=light]')
+                        page.check('[value=mono]')
+                    check_sheet(page, offline, url, 631, 397, 125, tone, drawing)
+                    page.uncheck('#repeat')
+        page.check('[value=original]')
+        if cover:
+            page.select_option('#paper', 'wide')
+        page.wait_for_selector('#png:enabled')
+        assert page.get_attribute('#save', 'href') == url
+        assert card.locator('a').get_attribute('href') == url
+        page.keyboard.press('Escape')
 
 
 def check_limits(page):
@@ -133,8 +224,7 @@ with sync_playwright() as pw:
                 name = f'{Path(url).stem}-single-{w}x{h}.png'
                 image = check_png(download(page, '#png', name), w, h, h * 10 == w)
                 # All solid paints in the original survive the conversion unchanged.
-                colors = {ImageColor.getrgb(v) for node in svg.iter()
-                          for v in node.attrib.values() if v.startswith('#')}
+                colors = paints(svg)
                 rendered = {rgb for count, rgb in image.convert('RGB').getcolors(65536) if count > 10}
                 assert colors <= rendered, (url, colors - rendered)
             if tile:
@@ -158,6 +248,21 @@ with sync_playwright() as pw:
             assert original.value.path().read_bytes() == Path(url).read_bytes()
             page.keyboard.press('Escape')
             assert not page.locator('#viewer').is_visible()
+    check_variants(page, offline, cards, urls)
+    # A late response from a previous palette must not replace the final preview.
+    page.set_viewport_size({'width': 320, 'height': 780})
+    page.locator('article[data-type="背景"] button').first.click()
+    page.wait_for_selector('#png:enabled')
+    page.select_option('#paper', 'portrait')
+    page.evaluate("""() => {
+        for (const tone of ['light', 'original', 'mono']) {
+            document.querySelector('[name=tone][value=' + tone + ']').click()
+        }
+    }""")
+    page.wait_for_selector('#png:enabled')
+    assert page.get_attribute('#save', 'download') == 'lagoon-a4-portrait-mono.svg'
+    assert page.locator('#viewer').evaluate('d => d.scrollWidth === d.clientWidth')
+    page.keyboard.press('Escape')
     # A failed encoder must report the failure and leave the original available.
     cards.first.locator('button').click()
     page.evaluate('() => { HTMLCanvasElement.prototype.toBlob = callback => callback(null) }')
@@ -166,4 +271,4 @@ with sync_playwright() as pw:
     assert page.get_attribute('#save', 'href') == urls[0]
     assert not errors, errors
     browser.close()
-    print('PASS: 12 assets, 6 viewport widths, 24 originals, 12 single PNGs, 14 SVG/PNG pairs')
+    print('PASS: 12 assets, 6 viewport widths, 24 originals, 12 single PNGs, 42 single variants, 26 repeat SVG/PNG pairs')

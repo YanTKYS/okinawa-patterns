@@ -81,6 +81,7 @@ form button { top: 16px; right: 16px; font-size: 24px; line-height: 1 }
 .workbench { display: grid; grid-template-columns: minmax(0, 1fr) 300px; gap: 28px }
 #preview { height: clamp(320px, 46vh, 480px); padding: 12px }
 #art { width: 100%; height: 100%; object-fit: contain }
+#viewer:has(#paperChoice:not([hidden])) #art { filter: drop-shadow(0 0 1px #1539545c) }
 #preview.dark { background-color: #112736 }
 .controls { justify-content: space-between; gap: 6px; margin-top: 10px; flex-wrap: wrap; font-size: 14px }
 input { accent-color: var(--sea); margin: 0; vertical-align: middle }
@@ -89,6 +90,21 @@ dialog p { margin-bottom: 1.3em }
 #description { margin: 18px 0 0; font-size: 14px }
 .settings { font-size: 14px }
 .settings label:not([hidden]) { display: block; font-weight: 500 }
+#tones { margin: 0 0 14px; border: 0; min-width: 0; padding: 0 }
+#tones legend { font-weight: 500; padding: 0 0 5px }
+#tones div { display: flex; gap: 5px }
+#tones label {
+  flex: 1; padding: 7px 0; text-align: center; border: 1px solid #bccdce;
+  border-radius: 7px; cursor: pointer; background: white;
+}
+#tones input {
+  appearance: none; width: 16px; height: 16px; margin: -2px 6px 0 0;
+  border-radius: 50%; background: linear-gradient(135deg, #d95b3e 50%, #078584 50%); cursor: pointer;
+}
+#tones [value=light] { background: linear-gradient(135deg, #f4cabc 50%, #aadad3 50%) }
+#tones [value=mono] { background: linear-gradient(135deg, #353535 50%, #aaa 50%) }
+#tones label:has(:checked) { background: #e4f4f0; border-color: var(--sea); color: #075d60 }
+#tones label:hover { border-color: var(--sea) }
 #mode { padding-bottom: 14px; margin-bottom: 14px; border-bottom: 1px solid #d5dcdb }
 select, input[type=number] {
   display: block; width: 100%; background: white; color: inherit; padding: 9px;
@@ -104,7 +120,7 @@ select, input[type=number] {
   background: var(--ink); color: white; text-decoration: none;
 }
 #png { background: var(--sea) }
-#png:disabled, #sheet:not([href]) { opacity: .5; cursor: default }
+#png:disabled, #sheet:not([href]), #save:not([href]) { opacity: .5; cursor: default }
 .downloads a[href]:hover, #png:enabled:hover { filter: brightness(1.2) }
 .downloads:has(#sheet:not([hidden])) #save {
   order: 1; flex-basis: 100%; background: transparent; color: var(--ink);
