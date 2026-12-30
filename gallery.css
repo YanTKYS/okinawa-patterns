@@ -163,6 +163,16 @@ select, input[type=number] {
   #filters { gap: 5px }
   #filters button { padding: 7px 2.8vw; font-size: 12px }
   #gallery, .slides { grid-template-columns: 1fr; gap: 18px }
+  /* 文様だけ2列。横長の帯と背景は全幅に置き、柄の反復が見えるよう縮小する。 */
+  #gallery { grid-template-columns: 1fr 1fr; gap: 14px 12px }
+  article:not([data-type="文様"]) { grid-column: 1 / -1 }
+  [data-type="文様"] .sample { aspect-ratio: 1; zoom: .65; border-radius: 16px }
+  [data-type="文様"] .caption {
+    height: 52px; padding-right: 44px; font-size: 13px; line-height: 1.35; letter-spacing: 0;
+  }
+  [data-type="文様"] small {
+    position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%);
+  }
   .slide { padding-top: 7% }
   dialog h2 { font-size: 23px }
   #examples { margin-top: 22px; padding: 32px 0 }

@@ -280,6 +280,35 @@ def check_limits(page):
     assert not page.inner_text('#error')
 
 
+def check_columns(page, width):
+    """Tiles pair up on narrow screens; bands and backgrounds keep the full width there."""
+    cards = page.evaluate("""() => [...document.querySelectorAll('article:not([hidden])')].map(card => {
+        const box = element => { const r = element.getBoundingClientRect(); return [r.left, r.top, r.right, r.bottom] };
+        const range = document.createRange();
+        range.selectNodeContents(card.querySelector('.caption').firstChild);
+        return { type: card.dataset.type, card: box(card), title: box(range),
+                 caption: box(card.querySelector('.caption')), save: box(card.querySelector('a')) };
+    })""")
+    gallery = page.locator('#gallery').bounding_box()
+    for card in cards:
+        left, top, right, bottom = card['card']
+        share = (right - left) / gallery['width']
+        if width <= 720:
+            low, high = (.4, .5) if card['type'] == '文様' else (.99, 1.01)
+        else:
+            low, high = (.4, .5) if width <= 950 else (.28, .34)
+        assert low <= share <= high, (width, card)
+        title, save = card['title'], card['save']
+        # The whole name stays inside its caption and never runs under the save button.
+        assert title[1] >= card['caption'][1] - 1 and title[3] <= card['caption'][3] + 1, (width, card)
+        assert title[2] <= save[0] and save[2] <= right + 1, (width, card)
+        assert min(save[2] - save[0], save[3] - save[1]) >= 40, (width, card)
+    # A complete row has no holes: neighbouring tiles share the same top edge.
+    tiles = [card for card in cards if card['type'] == '文様']
+    if width <= 720:
+        assert all(abs(a['card'][1] - b['card'][1]) < 1 for a, b in zip(tiles[::2], tiles[1::2]))
+
+
 def share(part, pairs):
     """'name:2/3' takes every third card, starting from the second."""
     index, count = map(int, (part.partition(':')[2] or '1/1').split('/'))
@@ -297,7 +326,7 @@ def check_base(page, offline, pairs, urls):
     assert page.request.get(URL + 'docs/social-preview.png').ok
     check_license(page, urls)
     check_palettes(page, urls)
-    for width in [320, 360, 720, 768, 1024, 1360]:
+    for width in [320, 360, 375, 720, 768, 1024, 1360]:
         page.set_viewport_size({'width': width, 'height': 800})
         assert page.evaluate('document.documentElement.scrollWidth') == width
         assert page.locator('header .bundle').is_visible()
@@ -309,6 +338,7 @@ def check_base(page, offline, pairs, urls):
             visible = page.locator('article:visible a').evaluate_all("links => links.map(a => a.getAttribute('href'))")
             assert len(visible) == len(paths) and {Path(url) for url in visible} == paths
             assert page.inner_text('.toolbar output') == f'{len(paths)} 点'
+            check_columns(page, width)
         page.locator('#filters button').first.click()
     for card, url in pairs:
         if card.get_attribute('data-type') == '文様':
