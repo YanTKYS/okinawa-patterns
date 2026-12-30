@@ -26,6 +26,8 @@ for row in scope.splitlines():
         _, slug, _, category, *_ = row.split('|')
         groups[category.strip()].add(Path('assets', slug.strip().strip('`') + '.svg'))
 originals = assets - {Path('assets/mark.svg')}
+# Backgrounds whose original palette needs light text, listed independently of gallery.js.
+dark_covers = {'assets/reef.svg', 'assets/moonhill.svg'}
 assert all(groups.values()) and set.union(*groups.values()) == originals
 assert sum(map(len, groups.values())) == len(originals)
 assert a4_files == {Path('assets/a4', f'{path.stem}-{paper}.svg')
@@ -199,14 +201,14 @@ def check_variants(page, offline, pairs):
                 page.select_option('#paper', paper)
                 note = page.inner_text('#description')
                 assert note and 'undefined' not in note, url
-                if url == 'assets/reef.svg' and paper == 'wide':
-                    assert '白い文字' in note
+                if paper == 'wide':
+                    assert ('白い文字' in note) == (url in dark_covers), url
             for tone in (['light', 'mono', 'original'] if paper != 'wide' else ['light', 'mono']):
                 drawing = check_variant(page, url, tone, paper)
                 if cover:
                     description = page.inner_text('#description')
                     assert description and 'undefined' not in description
-                    if url == 'assets/reef.svg':
+                    if url in dark_covers:
                         assert ('白い文字' if tone == 'original' else '濃い文字') in description
                 if page.is_visible('#repeat'):
                     page.check('#repeat')

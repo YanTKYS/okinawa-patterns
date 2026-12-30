@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1485" height="1050" viewBox="0 0 1485 1050">
+<title>月夜の丘・A4横</title>
+<rect x="0" y="0" width="1485" height="1050" fill="#2b2a55"/>
+<circle cx="1384" cy="156" r="96" fill="#37376a"/>
+<circle cx="1384" cy="156" r="76.8" fill="#474a80"/>
+<circle cx="1384" cy="156" r="60" fill="#f8e2a0"/>
+<circle cx="1362.4" cy="144" r="10.2" fill="#e6c77c"/>
+<circle cx="1397.2" cy="176.4" r="13.2" fill="#e6c77c"/>
+<circle cx="1405.6" cy="135.6" r="6" fill="#e6c77c"/>
+<circle cx="1373.2" cy="181.2" r="5.4" fill="#e6c77c"/>
+<circle cx="90" cy="80" r="4" fill="#fff6d8"/>
+<circle cx="230" cy="140" r="3" fill="#fff6d8"/>
+<circle cx="400" cy="60" r="3" fill="#fff6d8"/>
+<circle cx="90" cy="290" r="3" fill="#fff6d8"/>
+<circle cx="1350" cy="330" r="3" fill="#fff6d8"/>
+<circle cx="1040" cy="70" r="3" fill="#fff6d8"/>
+<circle cx="1240" cy="60" r="4" fill="#fff6d8"/>
+<circle cx="680" cy="120" r="2.5" fill="#fff6d8"/>
+<circle cx="110" cy="520" r="2.5" fill="#fff6d8"/>
+<circle cx="1420" cy="540" r="2.5" fill="#fff6d8"/>
+<circle cx="860" cy="50" r="2.5" fill="#fff6d8"/>
+<g transform="translate(1330 196) scale(0.5)">
+<path d="M-90 0 H60 M-40 16 H96" fill="none" stroke="#7d86ba" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g transform="translate(1424 112) scale(0.56)">
+<path d="M-90 0 H60 M-40 16 H96" fill="none" stroke="#7d86ba" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<path d="M-20 876 C20 868.3 136.7 831.7 220 830 C303.3 828.3 383.3 857 480 866 C576.7 875 696.7 889.3 800 884 C903.3 878.7 1013.3 846.7 1100 834 C1186.7 821.3 1252.5 806.7 1320 808 C1387.5 809.3 1474.2 836.3 1505 842 V1070 H-20Z" fill="#4d5590"/>
+<path d="M-20 926 C30 921 176.7 895.3 280 896 C383.3 896.7 496.7 929 600 930 C703.3 931 800 903 900 902 C1000 901 1099.2 927 1200 924 C1300.8 921 1454.2 890.7 1505 884 V1070 H-20Z" fill="#353a6e"/>
+<g transform="translate(98 928) scale(1.04)">
+<path d="M-10 14 C-6 -14 -12 -34 -2 -60 C4 -78 2 -96 6 -118 L14 -118 C16 -92 16 -76 12 -58 C6 -34 10 -14 13 14Z" fill="#16183a"/>
+<path d="M-26 -118 C-22.6 -140 -2.2 -146.6 8 -140 C21.6 -151 42 -133.4 42 -118 Q8 -110.3 -26 -118Z M-62 -94 C-57.4 -116 -29.8 -122.6 -16 -116 C2.4 -127 30 -109.4 30 -94 Q-16 -86.3 -62 -94Z M-4 -88 C0.4 -110 26.8 -116.6 40 -110 C57.6 -121 84 -103.4 84 -88 Q40 -80.3 -4 -88Z M-70 -66 C-62.6 -90 -18.2 -97.2 4 -90 C33.6 -102 78 -82.8 78 -66 Q4 -57.6 -70 -66Z" fill="#16183a"/>
+</g>
+<path d="M-20 938 C11.7 934.7 100 914 170 918 C240 922 308.3 949.7 400 962 C491.7 974.3 611.7 990.7 720 992 C828.3 993.3 951.7 977.7 1050 970 C1148.3 962.3 1234.2 946.7 1310 946 C1385.8 945.3 1472.5 962.7 1505 966 V1070 H-20Z" fill="#16183a"/>
+<g transform="translate(290 940) scale(1)">
+<path d="M0 6 Q-4 -26 -22 -44 M2 6 Q2 -30 -6 -58 M4 6 Q8 -30 22 -52 M6 6 Q16 -14 34 -26 M-2 6 Q-14 -10 -30 -18" fill="none" stroke="#16183a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g transform="translate(380 956) scale(0.8)">
+<path d="M0 6 Q-4 -26 -22 -44 M2 6 Q2 -30 -6 -58 M4 6 Q8 -30 22 -52 M6 6 Q16 -14 34 -26 M-2 6 Q-14 -10 -30 -18" fill="none" stroke="#16183a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g transform="translate(1080 966) scale(0.9)">
+<path d="M0 6 Q-4 -26 -22 -44 M2 6 Q2 -30 -6 -58 M4 6 Q8 -30 22 -52 M6 6 Q16 -14 34 -26 M-2 6 Q-14 -10 -30 -18" fill="none" stroke="#16183a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g transform="translate(1310 946) scale(1.2)">
+<path d="M0 6 Q-4 -26 -22 -44 M2 6 Q2 -30 -6 -58 M4 6 Q8 -30 22 -52 M6 6 Q16 -14 34 -26 M-2 6 Q-14 -10 -30 -18" fill="none" stroke="#16183a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g transform="translate(1410 954) scale(1)">
+<path d="M0 6 Q-4 -26 -22 -44 M2 6 Q2 -30 -6 -58 M4 6 Q8 -30 22 -52 M6 6 Q16 -14 34 -26 M-2 6 Q-14 -10 -30 -18" fill="none" stroke="#16183a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g transform="translate(1230 954) scale(0.8)">
+<path d="M0 6 Q-4 -26 -22 -44 M2 6 Q2 -30 -6 -58 M4 6 Q8 -30 22 -52 M6 6 Q16 -14 34 -26 M-2 6 Q-14 -10 -30 -18" fill="none" stroke="#16183a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g transform="translate(36 932) scale(0.8)">
+<path d="M0 6 Q-4 -26 -22 -44 M2 6 Q2 -30 -6 -58 M4 6 Q8 -30 22 -52 M6 6 Q16 -14 34 -26 M-2 6 Q-14 -10 -30 -18" fill="none" stroke="#16183a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</svg>

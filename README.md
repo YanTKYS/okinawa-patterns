@@ -1,14 +1,14 @@
 # 沖縄文様集　Okinawa Patterns
 
-沖縄の建築や織物、糸満の海辺の暮らしから生まれた **24題材・108通り** の図案。広報誌の余白に、発表の表紙に、Webページの背景に。SVGとPNGで使えます。
+沖縄の建築や織物、海辺の暮らし、季節の草花や行事から生まれた **36題材・162通り** の図案。広報誌の余白に、発表の表紙に、Webページの背景に。SVGとPNGで使えます。
 
-[ギャラリーを開く](https://yantkys.github.io/okinawa-patterns/)　·　[全24点の見本](docs/gallery.png)　·　[最新リリース（SVG一括）](https://github.com/YanTKYS/okinawa-patterns/releases/latest)　·　[利用条件](LICENSE.md)
+[ギャラリーを開く](https://yantkys.github.io/okinawa-patterns/)　·　[全36点の見本](docs/gallery.png)　·　[最新リリース（SVG一括）](https://github.com/YanTKYS/okinawa-patterns/releases/latest)　·　[利用条件](LICENSE.md)
 
 ![「帆の向こう」で作った海の講座の表紙と「花ブロックの風」を使った観察会の案内](docs/examples.png)
 
 ## 紙面に合わせて選ぶ
 
-| 文様　12点 | 罫線・帯　6点 | 背景　6点 |
+| 文様　18点 | 罫線・帯　9点 | 背景　9点 |
 | --- | --- | --- |
 | [花ブロックの風](assets/breeze.svg) など。上下左右に繰り返して、表紙の端や欄外に。 | [大綱の結び](assets/knot.svg) など。背景が透ける横長の帯を、見出しや章の区切りに。 | [帆の向こう](assets/lagoon.svg) など。16:9・A4縦・A4横から選び、余白に文字を。 |
 
@@ -18,7 +18,7 @@
 
 ![A4縦の講座案内とA4横の白黒印刷向け配布資料の配置例](docs/paper.png)
 
-[配色見本・最初の12題材](docs/palettes.png)　·　[配色見本・追加の12題材](docs/palettes-2.png)　·　[デイゴ・浅瀬・サトウキビ畑の紙面例](docs/paper-2.png)
+[配色見本・最初の12題材](docs/palettes.png)　·　[配色見本・第2弾](docs/palettes-2.png)　·　[配色見本・第3弾](docs/palettes-3.png)　·　紙面例　[デイゴ・浅瀬・サトウキビ畑](docs/paper-2.png)、[寒緋桜・夏雲・月夜](docs/paper-3.png)
 
 ## 画像を保存する
 
@@ -30,7 +30,7 @@
 
 [敷き詰め例のSVG](docs/samples/current-repeat-1920x1080-200pct.svg)　·　[同じ設定のPNG](docs/samples/current-repeat-1920x1080-200pct.png)　·　[サイズ・印刷・WordとPowerPointでの配置](docs/guide.md)
 
-**SVGをまとめて保存する**　[最新リリース](https://github.com/YanTKYS/okinawa-patterns/releases/latest)の **Assets** から、末尾が `-svg.zip` のファイルをダウンロードしてください。原色・淡色・単色を各36点、計108点収録しています。GitHubの「Source code (zip)」は開発用のファイル一式です。
+**SVGをまとめて保存する**　[最新リリース](https://github.com/YanTKYS/okinawa-patterns/releases/latest)の **Assets** から、末尾が `-svg.zip` のファイルをダウンロードしてください。v0.1.0は原色・淡色・単色を各36点、計108点収録しています。第3弾の12題材を加えた計162点は、次のリリースから収録します。GitHubの「Source code (zip)」は開発用のファイル一式です。
 
 ## 利用条件
 
