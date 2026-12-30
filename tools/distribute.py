@@ -23,21 +23,34 @@ def read(name):
 
 
 def catalog(terms):
-    # Read the gallery rows, then require the same IDs and drawings in the scope table.
-    items = re.findall(r"^  \['([a-z0-9-]+)', '([^']+)', (tiles|bands|covers),", read('gallery.js').decode(), re.M)
-    # Let Node read the actual JS data, including comments and trailing commas.
-    script = read('palettes.js') + b'\nconsole.log(JSON.stringify(palettes));'
-    palettes = json.loads(subprocess.check_output(['node', '-'], input=script))
-    if not items or [slug for slug, _, _ in items] != list(palettes) or 'mark' in palettes:
+    # Load the same data as the browser, without executing DOM code.
+    definitions, boundary, _ = read('gallery.js').partition('// ここから画面処理'.encode())
+    if not boundary:
+        raise ValueError('Missing gallery.js catalog boundary')
+    script = definitions + read('palettes.js') + b'\nconsole.log(JSON.stringify([items, palettes]));'
+    items, palettes = json.loads(subprocess.check_output(['node', '-'], input=script))
+    if not items or [item['id'] for item in items] != list(palettes) or 'mark' in palettes:
         raise ValueError('gallery.js and palettes.js disagree')
     scope = re.findall(r'^\| `([a-z0-9-]+)` \| (.+)$', terms, re.M)
     if sorted(slug for slug, _ in scope) != sorted(palettes):
         raise ValueError('Check the material IDs in LICENSE.md')
     table = dict(scope)
     originals = {}
-    for slug, title, group in items:
+    for item in items:
+        slug, title, group = item['id'], item['title'], item['type']
+        if not all(isinstance(item.get(k), str) and item[k].strip() for k in ('title', 'area', 'note')):
+            raise ValueError(f'Missing gallery metadata: {slug}')
+        if group not in ('文様', '罫線・帯', '背景') or table[slug].split('|')[1].strip() != group:
+            raise ValueError(f'Check the category in LICENSE.md: {slug}')
         paths = [f'assets/{slug}.svg']
-        if group == 'covers':
+        if group == '背景':
+            info = item.get('background')
+            if not isinstance(info, dict) or not isinstance(info.get('dark'), bool):
+                raise ValueError(f'Missing background dark flag: {slug}')
+            required = ('a4', 'variantNote') if info['dark'] else ('a4',)
+            for key in required:
+                if not isinstance(info.get(key), str) or not info[key].strip():
+                    raise ValueError(f'Missing {key}: {slug}')
             paths += [f'assets/a4/{slug}-{paper}.svg' for paper in ('portrait', 'landscape')]
         links = re.findall(r'\]\(([^)]+)\)', table[slug])
         if sorted(links) != sorted(paths) or f'[{title}]({paths[0]})' not in table[slug]:
@@ -48,7 +61,13 @@ def catalog(terms):
             raise ValueError(f'Invalid palette: {slug}')
         used = set()
         for path in paths:
-            used.update(re.findall(r'#[0-9a-f]{6}', read(path).decode()))
+            data = read(path)
+            if group == '文様':
+                root = ET.fromstring(data)
+                dimensions = [int(root.attrib[axis]) for axis in ('width', 'height')]
+                if any(n <= 0 or n % 4 for n in dimensions):
+                    raise ValueError(f'Tile dimensions must be multiples of 4: {path}')
+            used.update(re.findall(r'#[0-9a-f]{6}', data.decode()))
             originals[path] = slug
         if sorted(used) != sorted(colors):
             raise ValueError(f'Palette does not match originals: {slug}')
