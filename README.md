@@ -2,7 +2,7 @@
 
 沖縄の建築や織物、糸満の海辺の暮らしから生まれた **24題材・108通り** の図案。広報誌の余白に、発表の表紙に、Webページの背景に。SVGとPNGで使えます。
 
-[ギャラリー（公開予定）](https://yantkys.github.io/okinawa-patterns/)　·　[全24点の見本](docs/gallery.png)　·　[SVG一括配布先](https://github.com/YanTKYS/okinawa-patterns/releases)　·　[利用条件](LICENSE.md)
+[ギャラリーを開く](https://yantkys.github.io/okinawa-patterns/)　·　[全24点の見本](docs/gallery.png)　·　[最新リリース（SVG一括）](https://github.com/YanTKYS/okinawa-patterns/releases/latest)　·　[利用条件](LICENSE.md)
 
 ![「帆の向こう」で作った海の講座の表紙と「花ブロックの風」を使った観察会の案内](docs/examples.png)
 
@@ -22,7 +22,7 @@
 
 ## 画像を保存する
 
-1. ギャラリーで図案を押し、配色と構図を選びます。一覧の矢印からは原色の原本SVGを直接保存できます。
+1. [ギャラリー](https://yantkys.github.io/okinawa-patterns/)で図案を押し、配色と構図を選びます。一覧の矢印からは原色の原本SVGを直接保存できます。
 2. 文様を広い面に使うときは「繰り返し（敷き詰め）」をオンにし、出力サイズと柄の大きさを調整します。
 3. 拡大して使うなら **SVG**、貼り付け先での見え方を揃えるなら **PNG** を保存します。変換はブラウザー内で完結します。
 
@@ -30,7 +30,7 @@
 
 [敷き詰め例のSVG](docs/samples/current-repeat-1920x1080-200pct.svg)　·　[同じ設定のPNG](docs/samples/current-repeat-1920x1080-200pct.png)　·　[サイズ・印刷・WordとPowerPointでの配置](docs/guide.md)
 
-**まとめて使う場合**　初回リリース v0.1.0 では、[Releases](https://github.com/YanTKYS/okinawa-patterns/releases) の Assets に `okinawa-patterns-v0.1.0-svg.zip` を掲載予定です。原色36点と淡色・単色各36点を収録します。公開前に試すには[ローカルで開く手順](docs/release.md#ローカルで開く)をご覧ください。
+**SVGをまとめて保存する**　[最新リリース](https://github.com/YanTKYS/okinawa-patterns/releases/latest)の **Assets** から、末尾が `-svg.zip` のファイルをダウンロードしてください。原色・淡色・単色を各36点、計108点収録しています。GitHubの「Source code (zip)」は開発用のファイル一式です。
 
 ## 利用条件
 
@@ -38,4 +38,4 @@
 
 沖縄文様集は非公式の創作です。伝統意匠の復元や公的な認定を示すものではありません。
 
-[配布条件と素材一覧](LICENSE.md)　·　[図案の設計](docs/design.md)　·　[出典と権利の調査](docs/rights.md)　·　[開発・検証・公開手順](docs/release.md)
+[配布条件と素材一覧](LICENSE.md)　·　[図案の設計](docs/design.md)　·　[出典と権利の調査](docs/rights.md)　·　[ローカルで開く](docs/release.md#ローカルで開く)　·　[開発・検証・公開手順](docs/release.md)

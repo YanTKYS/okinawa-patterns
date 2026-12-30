@@ -1,17 +1,21 @@
 # 沖縄文様集の公開と配布
 
-## 管理者の手順
+2026年12月30日に[ギャラリー](https://yantkys.github.io/okinawa-patterns/)を公開し、初回リリース [v0.1.0](https://github.com/YanTKYS/okinawa-patterns/releases/tag/v0.1.0) に素材ZIPを添付しました。配布先を案内するときは、[最新リリース](https://github.com/YanTKYS/okinawa-patterns/releases/latest)へのリンクを使います。
+
+## 更新時の手順
 
 レビューを終えて `main` にマージした後、[Actions](https://github.com/YanTKYS/okinawa-patterns/actions) から必要な処理だけを手動で実行します。マージやPRの作成だけで公開されることはありません。
 
-1. 初回は **Settings → Pages → Build and deployment → Source** で **GitHub Actions** を選びます。環境 `github-pages` のデプロイ元も `main` に限定します。
-2. **サイトを公開 → Run workflow** で `main` を選びます。完了後、[ギャラリー](https://yantkys.github.io/okinawa-patterns/) の一覧・保存・利用条件を確認します。
-3. **リリースを作成 → Run workflow** で `main` を選び、初回は `v0.1.0` を入力します。以降は未使用の `v数字.数字.数字` を使います。両方の処理を同じ版に揃えるときは、間にマージを挟まず、実行履歴のコミットを照合します。
-4. [Releases](https://github.com/YanTKYS/okinawa-patterns/releases) でタグの対象コミット、説明と添付の `okinawa-patterns-v0.1.0-svg.zip` を確認します。GitHub標準の Source code はリポジトリ全体です。初回公開後はREADMEの予定表記を更新します。
+1. **サイトを公開 → Run workflow** で `main` を選びます。完了後、[ギャラリー](https://yantkys.github.io/okinawa-patterns/) の一覧・保存・利用条件を確認します。
+2. **リリースを作成 → Run workflow** で `main` を選び、未使用の版番号を `v数字.数字.数字` の形式で入力します。両方の処理を同じ版に揃えるときは、間にマージを挟まず、実行履歴のコミットを照合します。
+3. [Releases](https://github.com/YanTKYS/okinawa-patterns/releases) で作成した版を開き、タグの対象コミット、説明、Assets の `okinawa-patterns-<版番号>-svg.zip` を確認します。GitHub標準の Source code はリポジトリ全体です。
 
 各処理は実行時の `main` のコミットを使います。サイトは公開用ディレクトリのみを配信します。リリースは読取専用ジョブで検証したZIPと説明を引き継ぎ、書込ジョブで注釈付きタグとReleaseを作り、添付ZIPを再取得して照合します。
 
-**失敗した場合**　Pagesは設定とログを確認し、修正後に再実行します。リリースはまず Tags と Releases（下書き含む）を確認します。どちらもなければ再実行できます。どちらかがあれば同じ版での作成は停止します。タグの指すコミットと添付内容を確認し、途中まで作成された場合は同じ実行の `release` 成果物（保持7日）を使って不足分だけを手動で補うか、新しい版を選んでください。公開済みの版を上書きしないでください。
+### 失敗した場合
+
+- **Pages**　実行ログを確認します。**Settings → Pages → Build and deployment → Source** には **GitHub Actions** を指定し、環境 `github-pages` のデプロイ元は `main` に限定します。問題を修正してから再実行します。
+- **リリース**　まず Tags と Releases（下書き含む）を確認します。どちらもなければ再実行できます。どちらかがあれば同じ版での作成は停止します。タグの指すコミットと添付内容を確認し、途中まで作成された場合は同じ実行の `release` 成果物（保持7日）を使って不足分だけを手動で補うか、新しい版を選んでください。公開済みの版を上書きしないでください。
 
 ## ローカルで開く
 
