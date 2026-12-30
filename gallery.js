@@ -35,6 +35,9 @@ const size = select('#size');
 const widthInput = select('#width');
 const heightInput = select('#height');
 const sheet = select('#sheet');
+const save = select('#save');
+const paper = select('#paper');
+const paperSizes = { portrait: [2480, 3508], landscape: [3508, 2480] };
 const png = select('#png');
 const error = select('#error');
 let current;
@@ -63,12 +66,8 @@ function dimensions() {
 }
 
 // 原本の描画要素だけを一度格納し、左上を基点に同じ比率で反復する。
-function makeSheet(source, { width, height, tileWidth, tileHeight }) {
-  const doc = new DOMParser().parseFromString(source, 'image/svg+xml');
-  const root = doc.documentElement;
-  if (root.localName !== 'svg' || !root.hasAttribute('viewBox')) {
-    throw new Error('文様のSVGを解析できませんでした。');
-  }
+function makeSheet(root, { width, height, tileWidth, tileHeight }) {
+  const doc = root.ownerDocument;
   const pattern = doc.createElementNS(root.namespaceURI, 'pattern');
   pattern.id = 'tile';
   pattern.setAttribute('patternUnits', 'userSpaceOnUse');
@@ -90,7 +89,7 @@ function makeSheet(source, { width, height, tileWidth, tileHeight }) {
   const base = rect.cloneNode();
   base.setAttribute('fill', pattern.querySelector('rect').getAttribute('fill'));
   root.replaceChildren(defs, base, rect);
-  return new Blob([new XMLSerializer().serializeToString(root)], { type: 'image/svg+xml' });
+  return root;
 }
 
 function clearOutput() {
@@ -98,39 +97,99 @@ function clearOutput() {
   png.disabled = true;
   png.textContent = 'PNGを保存';
   error.textContent = '';
-  if (art.src.startsWith('blob:')) URL.revokeObjectURL(art.src);
+  for (const url of new Set([art.src, save.href])) {
+    if (url?.startsWith('blob:')) URL.revokeObjectURL(url);
+  }
   sheet.removeAttribute('href');
+  save.removeAttribute('href');
   art.removeAttribute('src');
 }
 
-async function loadTile(url) {
+async function loadDrawing(url, tone, id) {
   const response = await fetch(url);
-  if (!response.ok) throw new Error('文様の原本を読み込めませんでした。');
-  return response.text();
+  if (!response.ok) throw new Error('原本を読み込めませんでした。');
+  const doc = new DOMParser().parseFromString(await response.text(), 'image/svg+xml');
+  const root = doc.documentElement;
+  if (root.localName !== 'svg' || !root.hasAttribute('viewBox')) {
+    throw new Error('SVGを解析できませんでした。');
+  }
+  if (tone !== 'original') {
+    const colors = new Map(palettes[id].map(([source, light, mono]) =>
+      [source, tone === 'light' ? light : mono]));
+    for (const node of root.querySelectorAll('[fill], [stroke]')) {
+      for (const key of ['fill', 'stroke']) {
+        const paint = node.getAttribute(key);
+        if (!paint || paint === 'none') continue;
+        if (!colors.has(paint)) throw new Error('配色の定義が見つかりません。');
+        node.setAttribute(key, colors.get(paint));
+      }
+    }
+  }
+  return root;
+}
+
+function svgUrl(root) {
+  const blob = new Blob([new XMLSerializer().serializeToString(root)], { type: 'image/svg+xml' });
+  return URL.createObjectURL(blob);
+}
+
+function setDescription(tone, a4) {
+  let note = current.note;
+  if (a4) {
+    note = {
+      lagoon: '舟と島影を下端に寄せ、鳥の下から水平線の上までを本文のために空けました。',
+      grove: 'フクギの葉を対角の余白にまとめ、中央に見出しや図表を置けるようにしました。',
+      reef: '珊瑚の枝を用紙の端に沿わせました。中央に見出しと本文を配置できます。',
+    }[current.id];
+  }
+  if (current.id === 'reef' && tone !== 'original') {
+    note = '枝分かれする珊瑚を明るい地色に描き直しました。中央に濃い文字を載せられます。';
+  } else if (a4 && current.id === 'reef') {
+    note += ' 白い文字がおすすめです。';
+  }
+  select('#description').textContent = note;
 }
 
 async function updatePreview() {
   clearOutput();
   const token = revision;
   const tiled = repeat.checked;
+  const tone = select('[name=tone]:checked').value;
+  const a4 = paper.value !== 'wide';
+  const variant = tone !== 'original';
+  const source = a4 ? `assets/a4/${current.id}-${paper.value}.svg` : current.url;
+  const stem = current.id + (a4 ? '-a4-' + paper.value : '') + (variant ? '-' + tone : '');
   select('#layout').hidden = sheet.hidden = !tiled;
-  select('#resolution').hidden = tiled;
+  select('#resolution').hidden = tiled || a4;
   select('#custom').hidden = preset.value !== 'custom';
-  select('#a4').hidden = preset.value === 'custom' || preset.value === '1920x1080';
+  select('#a4').hidden = !(a4 || (tiled && ['2480x3508', '3508x2480'].includes(preset.value)));
   select('#percent').value = scale.value + '%';
-  select('#save').textContent = tiled ? '単体の原本SVGを保存' : '原本SVGを保存';
+  save.textContent = (tiled ? '単体の' : '') + (variant || a4 ? 'SVGを保存' : '原本SVGを保存');
+  save.download = stem + '.svg';
+  setDescription(tone, a4);
 
   try {
+    if (!variant) save.href = source;
+    // 同じ構図・配色は再利用し、敷き詰めの際だけ複製した図形を加工する。
+    let drawing;
+    if (variant || tiled) {
+      if (current.drawingUrl !== source || current.tone !== tone) {
+        drawing = await loadDrawing(source, tone, current.id);
+        if (token !== revision) return;
+        current.drawingUrl = source;
+        current.tone = tone;
+        current.drawing = drawing;
+      } else {
+        drawing = current.drawing;
+      }
+      if (variant) save.href = svgUrl(drawing);
+    }
     if (tiled) {
       const dims = dimensions();
-      current.source ??= loadTile(current.url);
-      const source = await current.source;
-      if (token !== revision) return;
-      const url = URL.createObjectURL(makeSheet(source, dims));
-      sheet.download = `${current.id}-repeat-${dims.width}x${dims.height}-${dims.percent}pct.svg`;
-      art.src = url;
+      sheet.download = `${stem}-repeat-${dims.width}x${dims.height}-${dims.percent}pct.svg`;
+      art.src = svgUrl(makeSheet(drawing.cloneNode(true), dims));
     } else {
-      art.src = current.url;
+      art.src = save.href;
     }
     await art.decode();
     if (token !== revision) return;
@@ -138,7 +197,6 @@ async function updatePreview() {
     png.disabled = false;
   } catch (e) {
     if (token !== revision) return;
-    current.source = null;
     error.textContent = e.name === 'Error' ? e.message : '画像の読み込みに失敗しました。ページを再読み込みしてください。';
   }
 }
@@ -152,7 +210,7 @@ async function savePng() {
   try {
     const [width, height] = repeat.checked
       ? [art.naturalWidth, art.naturalHeight]
-      : size.value.split('x').map(Number);
+      : paperSizes[paper.value] ?? size.value.split('x').map(Number);
     canvas.width = width;
     canvas.height = height;
     // プレビューの背景色を含めず、表示中のSVGだけを原寸で描画する。
@@ -164,7 +222,7 @@ async function savePng() {
     link.href = URL.createObjectURL(blob);
     link.download = repeat.checked
       ? sheet.download.replace(/\.svg$/, '.png')
-      : `${current.id}-single-${width}x${height}.png`;
+      : `${save.download.slice(0, -4)}-single-${width}x${height}.png`;
     link.click();
     setTimeout(() => URL.revokeObjectURL(link.href), 30000);
   } catch {
@@ -191,7 +249,13 @@ async function openItem(item) {
   select('#name').textContent = item.title;
   select('#meta').textContent = item.type + '　／　' + item.area;
   select('#description').textContent = item.note;
-  select('#save').href = item.url;
+  save.href = item.url;
+  save.download = item.id + '.svg';
+  select('[value=original]').checked = true;
+  paper.value = 'wide';
+  select('#paperChoice').hidden = item.type !== covers;
+  select('#a4').hidden = true;
+  select('#tones').disabled = paper.disabled = true;
   repeat.parentElement.hidden = item.type !== tiles;
   repeat.checked = dark.checked = false;
   preview.classList.remove('dark');
@@ -199,7 +263,7 @@ async function openItem(item) {
   scale.value = 200;
   select('#layout').hidden = sheet.hidden = true;
   select('#resolution').hidden = false;
-  select('#save').textContent = '原本SVGを保存';
+  save.textContent = '原本SVGを保存';
   size.replaceChildren();
   repeat.disabled = true;
   viewer.showModal();
@@ -222,11 +286,11 @@ async function openItem(item) {
   }
   size.selectedIndex = item.type === tiles ? 1 : 0;
   [widthInput.value, heightInput.value] = preset.value.split('x');
-  repeat.disabled = png.disabled = false;
+  select('#tones').disabled = paper.disabled = repeat.disabled = png.disabled = false;
 }
 
 dark.onchange = () => preview.classList.toggle('dark', dark.checked);
-repeat.onchange = updatePreview;
+select('#tones').onchange = paper.onchange = repeat.onchange = updatePreview;
 preset.onchange = setPreset;
 widthInput.oninput = heightInput.oninput = scale.oninput = updatePreview;
 png.onclick = savePng;
