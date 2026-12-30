@@ -6,7 +6,7 @@
 
 ## 素材と出力画像（CC0 1.0）
 
-下表の36題材とその出力に [CC0 1.0 Universal](LICENSES/CC0-1.0.txt) を適用します。商用利用・改変・無記名での利用ができ、独自の条件は加えません。
+下表の48題材とその出力に [CC0 1.0 Universal](LICENSES/CC0-1.0.txt) を適用します。商用利用・改変・無記名での利用ができ、独自の条件は加えません。
 
 | 素材ID | 題材と原本SVG | 分類 | 構図 |
 | --- | --- | --- | --- |
@@ -46,9 +46,21 @@
 | `sakura` | [寒緋桜の春](assets/sakura.svg) | 背景 | 16:9・[A4縦](assets/a4/sakura-portrait.svg)・[A4横](assets/a4/sakura-landscape.svg) |
 | `summercloud` | [夏雲の空](assets/summercloud.svg) | 背景 | 16:9・[A4縦](assets/a4/summercloud-portrait.svg)・[A4横](assets/a4/summercloud-landscape.svg) |
 | `moonhill` | [月夜の丘](assets/moonhill.svg) | 背景 | 16:9・[A4縦](assets/a4/moonhill-portrait.svg)・[A4横](assets/a4/moonhill-landscape.svg) |
+| `seagrapes` | [海ぶどうの粒](assets/seagrapes.svg) | 文様 | タイル |
+| `adan` | [アダンの実](assets/adan.svg) | 文様 | タイル |
+| `pineapple` | [島のパイナップル](assets/pineapple.svg) | 文様 | タイル |
+| `reeffish` | [サンゴ礁の魚たち](assets/reeffish.svg) | 文様 | タイル |
+| `turtle` | [ウミガメの遊泳](assets/turtle.svg) | 文様 | タイル |
+| `net` | [漁網の格子](assets/net.svg) | 文様 | タイル |
+| `shisa` | [シーサーの見守り](assets/shisa.svg) | 罫線・帯 | 横帯 |
+| `sandals` | [島ぞうりの足あと](assets/sandals.svg) | 罫線・帯 | 横帯 |
+| `market` | [島の市場](assets/market.svg) | 罫線・帯 | 横帯 |
+| `mangrove` | [マングローブの水辺](assets/mangrove.svg) | 背景 | 16:9・[A4縦](assets/a4/mangrove-portrait.svg)・[A4横](assets/a4/mangrove-landscape.svg) |
+| `ridges` | [島の山並み](assets/ridges.svg) | 背景 | 16:9・[A4縦](assets/a4/ridges-portrait.svg)・[A4横](assets/a4/ridges-landscape.svg) |
+| `village` | [赤瓦の集落](assets/village.svg) | 背景 | 16:9・[A4縦](assets/a4/village-portrait.svg)・[A4横](assets/a4/village-landscape.svg) |
 
-- **単体162通り**。原本36点とA4縦横18構図のそれぞれに原色・淡色・単色があります。原本と、ギャラリーで生成した全配色・構図のSVGおよびPNGが対象です。
-- **敷き詰め**。文様18点の全配色について、寸法や密度を問わず、出力したSVGとPNGが対象です。SVG内の反復用記述（`pattern` など）も画像の一部として対象に含みます。
+- **単体216通り**。原本48点とA4縦横24構図のそれぞれに原色・淡色・単色があります。原本と、ギャラリーで生成した全配色・構図のSVGおよびPNGが対象です。
+- **敷き詰め**。文様24点の全配色について、寸法や密度を問わず、出力したSVGとPNGが対象です。SVG内の反復用記述（`pattern` など）も画像の一部として対象に含みます。
 - **出力見本**。[潮のうねりのSVG](docs/samples/current-repeat-1920x1080-200pct.svg) と[同じ設定のPNG](docs/samples/current-repeat-1920x1080-200pct.png) は、生成画像と同じ扱いです。
 
 ## コード・文書（MIT）

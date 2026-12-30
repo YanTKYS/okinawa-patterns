@@ -53,11 +53,11 @@ GALLERY_URL=http://127.0.0.1:3100/okinawa-patterns/ python3 tests/check.py
 
 ## ファイルと検証
 
-- `assets/` に36題材の原本SVGとサイト用の `mark.svg`、`assets/a4/` に背景の縦横18構図を収録しています。原本36通り、その淡色・単色72通り、A4背景54通りの計162通りが選べます。
+- `assets/` に48題材の原本SVGとサイト用の `mark.svg`、`assets/a4/` に背景の縦横24構図を収録しています。原本48通り、その淡色・単色96通り、A4背景72通りの計216通りが選べます。
 - `palettes.js` が派生色の対応表です。ファイル名の `-light` は淡色、`-mono` は単色、色の接尾辞がないものは原色です。ギャラリーから保存したA4背景には `-a4-portrait` または `-a4-landscape` が付きます。ZIPでは原本のパスに合わせて `a4/` 配下で `-portrait` または `-landscape` を使います。
 - `index.html` と `gallery.css` が一覧と使用例を構成します。`gallery.js` 冒頭の一覧にID、題名、分類、地域、着想をまとめ、表示とダウンロードで共有しています。
 - ブラウザー検証には Python 3.10 以上、Playwright、Pillow、Chromium が必要です。ギャラリーのローカルサーバーを起動したまま別の端末で `python3 tests/check.py` を実行します。時間を短くしたいときは `python3 tests/check.py base`、`export:1/2`、`export:2/2`、`variants:1/2`、`variants:2/2` のように分け、別々の端末で同時に実行できます。引数なしなら全項目を順に検査します。Chromium は PATH 上の `chromium` を優先し、なければ Playwright のインストール先を使います。
 
 配布条件の日本語表示と素材一覧・条文へのリンク、SVG構造・外部依存、一覧との対応、幅320〜1360pxの6条件、原本の取得、PNGの寸法・色・透明部分、文様の継ぎ目、配色表の過不足、敷き詰めの周期・端・プレビューとの対応、入力上限と生成失敗の表示を検査します。配色切り替え、A4の比率と本文領域も確認します。敷き詰めSVGをオフラインで単独描画し、同じ設定のPNGと画素比較します。
 
-LibreOffice Impress では、最初の12題材の単体PNG12点・敷き詰めSVGとPNG各6点・A4背景18通りのSVGとPNG、第2弾と第3弾の各12題材についてそれぞれ単体と敷き詰めのSVG・PNG計36点・A4背景18通りのSVGとPNGを挿入し、PDF出力を確認しました。Microsoft Word・PowerPoint での実機動作と紙への印刷は未検証です。
+LibreOffice Impress では、最初の12題材の単体PNG12点・敷き詰めSVGとPNG各6点・A4背景18通りのSVGとPNG、第2弾から第4弾の各12題材についてそれぞれ単体と敷き詰めのSVG・PNG計36点・A4背景18通りのSVGとPNGを挿入し、PDF出力を確認しました。Microsoft Word・PowerPoint での実機動作と紙への印刷は未検証です。
