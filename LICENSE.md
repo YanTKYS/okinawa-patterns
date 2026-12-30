@@ -43,6 +43,7 @@
 
 次の自作部分に [MIT License](LICENSES/MIT.txt) を適用します。著作権表示は `Copyright (c) 2026 YanTKYS` です。
 
+- 紹介画像の編集用原稿（`docs/social-preview.html`）
 - ギャラリー・利用条件ページのHTML、CSS、JavaScriptと、`tools/` の配布処理、Workflow、`tests/` のテスト
 - README、設計資料、調査記録などの文章・表、題材の説明やメタデータ、配色表の記述
 

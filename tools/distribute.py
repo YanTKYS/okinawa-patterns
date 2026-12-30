@@ -9,6 +9,7 @@ from zipfile import ZIP_DEFLATED, ZipFile, ZipInfo
 
 LICENSES = ('LICENSES/CC0-1.0.txt', 'LICENSES/MIT.txt')
 SITE = ('index.html', 'license.html', 'gallery.css', 'gallery.js', 'palettes.js', 'assets/mark.svg',
+        'docs/social-preview.png',
         'docs/samples/current-repeat-1920x1080-200pct.svg', 'docs/samples/current-repeat-1920x1080-200pct.png')
 REPO = 'https://github.com/YanTKYS/okinawa-patterns'
 ET.register_namespace('', 'http://www.w3.org/2000/svg')
@@ -131,6 +132,8 @@ def package(output, version, terms, originals, palettes):
     # Keep the scope and exclusions. Unlink references to files absent from the archive.
     terms = re.sub(r'\n\n\[[^]]+\]\(docs/rights\.md#approval\)', '', terms)
     terms = re.sub(r'\[([^]]+)\]\((?:docs/samples/[^)]+|assets/mark\.svg)\)', r'\1', terms)
+    # Omit the preview HTML source from the offline scope notes.
+    terms = terms.replace("- 紹介画像の編集用原稿（`docs/social-preview.html`）\n", "")
     files.update({path: read(path) for path in LICENSES})
     files.update({'LICENSE.md': terms.encode(), 'README.md': guide.encode()})
     check_links(files)

@@ -3,7 +3,7 @@ on:
   workflow_dispatch:
     inputs:
       version:
-        description: 版番号（初回は v0.1.0）
+        description: 未使用の版番号（v数字.数字.数字）
         type: string
         required: true
 

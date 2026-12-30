@@ -222,14 +222,14 @@ def check_license(page, urls):
         assert terms.evaluate('document.documentElement.scrollWidth') == width
     assert all(word in terms.inner_text('main') for word in ('CC0 1.0', 'MIT', 'サイト印', '非公式'))
     links = terms.locator('a').evaluate_all("links => links.map(a => a.getAttribute('href'))")
-    assert {'LICENSE.md', 'LICENSES/CC0-1.0.txt', 'LICENSES/MIT.txt'} <= set(links)
+    assert {'https://github.com/YanTKYS/okinawa-patterns/blob/main/LICENSE.md', 'LICENSES/CC0-1.0.txt', 'LICENSES/MIT.txt'} <= set(links)
     for link in links:
         if not link.startswith('https://'):
             assert page.request.get(urljoin(terms.url, link)).ok
-    response = terms.goto(URL + 'LICENSE.md')
-    assert response.ok
-    text = terms.inner_text('body')
     terms.close()
+    # The public link opens GitHub. Verify scope from the local copy offline.
+    assert page.request.get(URL + 'LICENSE.md').ok
+    text = Path('LICENSE.md').read_text(encoding='utf-8-sig')
     assert '沖縄文様集' in text and 'マージ前' not in text
     copyright_line = 'Copyright (c) 2026 YanTKYS'
     assert copyright_line in text and copyright_line in Path('LICENSES/MIT.txt').read_text()
@@ -267,11 +267,20 @@ def share(part, pairs):
 
 
 def check_base(page, offline, pairs, urls):
+    repo = 'https://github.com/YanTKYS/okinawa-patterns'
+    assert page.locator('header .bundle').get_attribute('href') == repo + '/releases/latest'
+    assert page.locator(f'footer a[href="{repo}/blob/main/docs/guide.md"]').is_visible()
+    public = 'https://yantkys.github.io/okinawa-patterns/'
+    assert page.get_attribute('meta[property="og:url"]', 'content') == public
+    assert page.get_attribute('meta[property="og:image"]', 'content') == public + 'docs/social-preview.png'
+    assert page.request.get(URL + 'docs/social-preview.png').ok
     check_license(page, urls)
     check_palettes(page, urls)
     for width in [320, 360, 720, 768, 1024, 1360]:
         page.set_viewport_size({'width': width, 'height': 800})
         assert page.evaluate('document.documentElement.scrollWidth') == width
+        assert page.locator('header .bundle').is_visible()
+        assert page.locator('.hero p').evaluate('p => p.offsetHeight <= 2 * parseFloat(getComputedStyle(p).lineHeight) + 1')
         for btn, count in zip(page.locator('#filters button').all(), [24, 12, 6, 6], strict=True):
             btn.click()
             assert page.locator('article:visible').count() == count

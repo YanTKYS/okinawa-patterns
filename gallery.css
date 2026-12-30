@@ -23,6 +23,9 @@ header .wrap { height: 78px }
 .brand { font: bold 22px var(--serif); gap: 12px; letter-spacing: .08em }
 .brand img { border-radius: 8px }
 nav { gap: 32px; font-size: 14px; font-weight: 500 }
+nav .bundle { background: var(--sea); color: white; border-radius: 24px; padding: 8px 16px; font-weight: 600 }
+nav .bundle:hover { background: var(--ink); color: white; text-decoration: none }
+#about span:last-child { display: none }
 nav :hover, #info a { color: var(--sea); text-decoration: underline }
 .hero {
   background: #e4f4f0 url(assets/lagoon.svg) center bottom / max(1120px, 100%) auto no-repeat;
@@ -70,7 +73,7 @@ h2 { font-size: 28px; margin: 6px 0 20px }
 .slide strong { display: block; font: bold 7cqw/2 var(--serif); letter-spacing: .07em }
 .sea { background: url(assets/lagoon.svg) center/cover }
 .town { background: linear-gradient(to right, #fff6e6 67%, transparent 67%), url(assets/breeze.svg) right/15% }
-footer { border-top: 1px solid #ccd3d2; padding: 30px 0 }
+footer { display: flex; flex-wrap: wrap; gap: 12px 32px; border-top: 1px solid #ccd3d2; padding: 30px 0 }
 dialog { width: min(92%,780px); border: none; border-radius: 16px; background: var(--paper);
   padding: clamp(20px,4vw,36px); color: inherit }
 dialog::backdrop { background: #061f32a8 }
@@ -144,6 +147,10 @@ select, input[type=number] {
 @media(max-width:720px) {
   .wrap { width: 90% }
   header .wrap { height: 64px }
+  #about span:first-child, .bundle span { display: none }
+  #about span:last-child { display: inline }
+  nav .bundle { padding: 7px 10px }
+  footer { flex-direction: column }
   nav { gap: 14px; font-size: 12px }
   .brand { font-size: 17px; gap: 7px; letter-spacing: .02em }
   .brand img { width: 28px; height: 28px }
