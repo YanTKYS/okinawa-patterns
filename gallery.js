@@ -303,7 +303,7 @@ for (const item of items) {
     <span class="sample" style="background-image:url(${item.url})"></span>
     <span class="caption">${item.title}<small>${item.type}</small></span>
     </button>
-    <a download href="${item.url}" aria-label="${item.title}のSVGをダウンロード" title="試作SVGをダウンロード">${downloadIcon}</a>`;
+    <a download href="${item.url}" aria-label="${item.title}のSVGをダウンロード" title="原本SVGをダウンロード">${downloadIcon}</a>`;
   card.querySelector('button').onclick = () => openItem(item);
   select('#gallery').append(card);
 }

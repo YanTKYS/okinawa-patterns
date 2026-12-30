@@ -169,12 +169,17 @@ def check_variants(page, offline, cards, urls):
 def check_license(page, urls):
     for location in ('footer', '#info', '#viewer'):
         assert page.locator(f'{location} a[href="LICENSE.md"]').count() == 1
+        notice = page.locator(location).text_content()
+        assert all(word in notice for word in ('管理者', 'PR #10', 'マージ'))
     # Check Japanese decoding even when the local server omits the charset.
     with page.expect_popup() as popup:
         page.locator('footer a[href="LICENSE.md"]').click()
     text = popup.value.locator('body').inner_text()
     popup.value.close()
     assert '沖縄文様集' in text
+    assert 'https://github.com/YanTKYS/okinawa-patterns/pull/10' in text
+    copyright_line = 'Copyright (c) 2026 YanTKYS'
+    assert copyright_line in text and copyright_line in Path('LICENSES/MIT.txt').read_text()
     rows = [line for line in text.splitlines() if line.startswith('| ')]
     listed = re.findall(r'\]\((assets/[^)]+\.svg)\)', '\n'.join(rows))
     assert sorted(listed) == sorted(urls + [str(path) for path in a4_files])
