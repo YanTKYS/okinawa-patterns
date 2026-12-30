@@ -1,0 +1,73 @@
+name: リリースを作成
+on:
+  workflow_dispatch:
+    inputs:
+      version:
+        description: 版番号（初回は v0.1.0）
+        type: string
+        required: true
+
+permissions: {}
+concurrency:
+  group: release
+  cancel-in-progress: false
+
+env:
+  VERSION: ${{ inputs.version }}
+
+jobs:
+  build:
+    name: 素材ZIPの作成と検証
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - run: python3 tools/distribute.py "$RUNNER_TEMP/release" --version "$VERSION"
+      - uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7.0.1
+        with:
+          name: release
+          path: ${{ runner.temp }}/release
+          if-no-files-found: error
+          retention-days: 7
+
+  release:
+    name: タグとReleaseの作成
+    needs: build
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: release
+          path: release
+      - name: 重複を確認し、実行時のコミットにタグを付けて公開
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          repo="repos/$GITHUB_REPOSITORY"
+          zip="release/okinawa-patterns-$VERSION-svg.zip"
+          test -s "$zip" && test -s release/release-notes.md || exit 1
+          existing=$(gh api "$repo/releases" --paginate --jq '.[].tag_name')
+          tags=$(gh api "$repo/git/matching-refs/tags/$VERSION" --jq '.[].ref')
+          if grep -Fxq "$VERSION" <<< "$existing" || grep -Fxq "refs/tags/$VERSION" <<< "$tags"; then
+            echo "::error::$VERSION のタグまたはRelease（下書きを含む）が既にあります。"
+            exit 1
+          fi
+
+          # Create only. If the ref was created concurrently, the POST fails.
+          sha=$(gh api "$repo/git/tags" -f tag="$VERSION" -f message="okinawa-patterns $VERSION" \
+            -f object="$GITHUB_SHA" -f type=commit --jq .sha)
+          gh api "$repo/git/refs" -f ref="refs/tags/$VERSION" -f sha="$sha" --silent
+          gh release create "$VERSION" "$zip" --repo "$GITHUB_REPOSITORY" --verify-tag \
+            --title "okinawa-patterns $VERSION" --notes-file release/release-notes.md
+          gh release download "$VERSION" --repo "$GITHUB_REPOSITORY" --pattern "${zip##*/}" --output check.zip
+          cmp "$zip" check.zip

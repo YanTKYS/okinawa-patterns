@@ -4,6 +4,8 @@ With no arguments every part runs. Name parts to run them in separate processes:
 base, export:1/2, export:2/2, variants:1/2, variants:2/2, ...
 """
 from pathlib import Path
+from urllib.parse import urljoin
+import os
 import re
 import shutil
 import sys
@@ -13,7 +15,7 @@ from io import BytesIO
 from PIL import Image, ImageChops, ImageColor, ImageFilter
 from playwright.sync_api import sync_playwright
 
-URL = 'http://127.0.0.1:3000/'
+URL = os.environ.get('GALLERY_URL', 'http://127.0.0.1:3000/').rstrip('/') + '/'
 assets = set(Path('assets').glob('*.svg'))
 a4_files = set(Path('assets/a4').glob('*.svg'))
 assert len(a4_files) == 12
@@ -209,16 +211,26 @@ def check_variants(page, offline, pairs):
 
 def check_license(page, urls):
     for location in ('footer', '#info', '#viewer'):
-        assert page.locator(f'{location} a[href="LICENSE.md"]').count() == 1
+        assert page.locator(f'{location} a[href="license.html"]').count() == 1
         notice = page.locator(location).text_content()
-        assert all(word in notice for word in ('管理者', 'PR #10', 'マージ'))
-    # Check Japanese decoding even when the local server omits the charset.
+        assert 'CC0 1.0' in notice and 'マージ' not in notice
     with page.expect_popup() as popup:
-        page.locator('footer a[href="LICENSE.md"]').click()
-    text = popup.value.locator('body').inner_text()
-    popup.value.close()
-    assert '沖縄文様集' in text
-    assert 'https://github.com/YanTKYS/okinawa-patterns/pull/10' in text
+        page.locator('footer a[href="license.html"]').click()
+    terms = popup.value
+    for width in [320, 1360]:
+        terms.set_viewport_size({'width': width, 'height': 800})
+        assert terms.evaluate('document.documentElement.scrollWidth') == width
+    assert all(word in terms.inner_text('main') for word in ('CC0 1.0', 'MIT', 'サイト印', '非公式'))
+    links = terms.locator('a').evaluate_all("links => links.map(a => a.getAttribute('href'))")
+    assert {'LICENSE.md', 'LICENSES/CC0-1.0.txt', 'LICENSES/MIT.txt'} <= set(links)
+    for link in links:
+        if not link.startswith('https://'):
+            assert page.request.get(urljoin(terms.url, link)).ok
+    response = terms.goto(URL + 'LICENSE.md')
+    assert response.ok
+    text = terms.inner_text('body')
+    terms.close()
+    assert '沖縄文様集' in text and 'マージ前' not in text
     copyright_line = 'Copyright (c) 2026 YanTKYS'
     assert copyright_line in text and copyright_line in Path('LICENSES/MIT.txt').read_text()
     rows = [line for line in text.splitlines() if line.startswith('| ')]
@@ -346,27 +358,37 @@ with sync_playwright() as pw:
     browser = pw.chromium.launch(executable_path=shutil.which('chromium'))
     offline = browser.new_page()
     offline.context.set_offline(True)
-    page = browser.new_page()
+    def open_gallery():
+        page = browser.new_page()
+        page.on('pageerror', lambda e: errors.append(str(e)))
+        page.on('response', lambda r: errors.append(r.url) if not r.ok else None)
+        allowed = (URL, 'blob:' + urljoin(URL, '/'))
+        page.on('request', lambda r: errors.append(r.url) if not r.url.startswith(allowed) else None)
+        assert page.goto(URL).ok
+        return page
+
     errors = []
-    page.on('pageerror', lambda e: errors.append(str(e)))
-    page.on('response', lambda r: errors.append(r.url) if not r.ok else None)
-    page.on('request', lambda r: errors.append(r.url) if not r.url.startswith((URL, 'blob:' + URL)) else None)
-    assert page.goto(URL).ok
+    page = open_gallery()
     cards = page.locator('article')
     urls = page.locator('article a').evaluate_all("links => links.map(a => a.getAttribute('href'))")
     assert len(urls) == len(set(urls)) == 24
     assert {Path(u) for u in urls} == assets - {Path('assets/mark.svg')}
-    pairs = list(zip(cards.all(), urls, strict=True))
     for part in PARTS:
         if part == 'base':
-            check_base(page, offline, pairs, urls)
-        elif part.startswith('export'):
-            check_exports(page, offline, share(part, pairs), urls)
-        else:
-            check_variants(page, offline, share(part, pairs))
-    if 'base' in PARTS:
-        # Last, because it replaces the PNG encoder with one that always fails.
-        check_failures(page, cards, urls)
+            check_base(page, offline, list(zip(cards.all(), urls, strict=True)), urls)
+            check_failures(page, cards, urls)
+            continue
+        # Bound the number of downloads per browser context. Each background
+        # exercises eight variants in both formats.
+        indices = share(part, list(range(len(urls))))
+        for start in range(0, len(indices), 5):
+            batch = open_gallery()
+            pairs = [(batch.locator('article').nth(i), urls[i]) for i in indices[start:start+5]]
+            if part.startswith('export'):
+                check_exports(batch, offline, pairs, urls)
+            else:
+                check_variants(batch, offline, pairs)
+            batch.context.close()
     assert not errors, errors
     browser.close()
     if sys.argv[1:]:

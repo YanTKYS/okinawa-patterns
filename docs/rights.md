@@ -1,6 +1,6 @@
 # 出典・権利の調査記録と配布方針
 
-**[配布条件](../LICENSE.md) は管理者本人が [PR #10](https://github.com/YanTKYS/okinawa-patterns/pull/10) を `main` にマージした時点から適用する。マージ前は未発効。**
+**[配布条件](../LICENSE.md)　素材・出力画像はCC0 1.0、自作コード・文書等はMIT。** [適用の経緯](#approval)と[追加12題材](#additions)も参照。
 
 自治体や関係団体の公式素材・認定品ではない。調査日は **2026年12月30日（日本時間）**。対象は [main の 6977ec6](https://github.com/YanTKYS/okinawa-patterns/tree/6977ec6cf67e0fffef2da8f4f335e78a938f0871)。[Issue #7](https://github.com/YanTKYS/okinawa-patterns/issues/7) に対する判断材料であり、法的な鑑定ではない。
 
@@ -105,7 +105,7 @@
 | 配色と構図 | 12原本＋淡色・単色24通り＋背景3題材×縦横×3配色の18通り＝単体54通り。[配色表](../palettes.js) は色のみを置換。A4では舟・海岸、葉、枝を配置し直している。配色変更・再配置で元の懸念は解消しない。 |
 | ブラウザー出力 | [生成処理](../gallery.js) は同梱SVGを使い、敷き詰めは内部のパターン参照、PNGは同じ図形の描画。外部画像・外部フォント・スクリプトを保存SVGに混入させない。[出力見本](samples/) のSVG・PNGは再取得して一致。 |
 | サイト印 | `mark.svg` はヘッダーとfaviconで使用。`breeze.svg` と中央のグループが一致し、タイルの隅の円を省いた形。サイト印ファイルだけ除外しても、素材から同じ図形を切り出せる。識別性を重視するなら、素材と別の印に変更して再調査する。 |
-| ギャラリーと使用例 | [一覧](gallery.png) は印と12題材、[調査時の出力画面](https://github.com/YanTKYS/okinawa-patterns/blob/6977ec6cf67e0fffef2da8f4f335e78a938f0871/docs/export.png) は潮、[スライド例](examples.png) は舟と花ブロック、[配色比較](palettes.png) は全題材、[紙面例](paper.png) は舟とフクギを使用。制作時の画面・保存画像から調査時の5見本を再現しバイト一致。[PR #10で更新した出力画面](export.png) は配布条件の案内のみ変更。講座等は架空の設定。外部写真や実在団体の認定表示は見当たらない。画面の組版・文言・フォントの条件は別途確認する。 |
+| ギャラリーと使用例 | [一覧](gallery.png) は印と12題材、[調査時の出力画面](https://github.com/YanTKYS/okinawa-patterns/blob/6977ec6cf67e0fffef2da8f4f335e78a938f0871/docs/export.png) は潮、[スライド例](examples.png) は舟と花ブロック、[配色比較](palettes.png) は全題材、[紙面例](paper.png) は舟とフクギを使用。制作時の画面・保存画像から調査時の5見本を再現しバイト一致。[PR #10で更新した出力画面](https://github.com/YanTKYS/okinawa-patterns/blob/9c373733eae12c6c03d610c1f58e703921e2894d/docs/export.png) は配布条件の案内のみ変更。講座等は架空の設定。外部写真や実在団体の認定表示は見当たらない。画面の組版・文言・フォントの条件は別途確認する。 |
 
 <a id="scope"></a>
 
@@ -119,7 +119,7 @@
 
 ### Issue #9 の適用範囲
 
-素材IDと対象ファイルは [LICENSE.md](../LICENSE.md) に記載した。以下は[発効条件](#approval)を満たした時点から、AI支援制作分を含めて管理者が実際に処分できる権利に限って適用する。
+素材IDと対象ファイルは [LICENSE.md](../LICENSE.md) に記載した。次の表は[PR #10のマージ時点](#approval)の範囲。AI支援制作分を含めて管理者が実際に処分できる権利に限って適用する。[追加12題材の記録](#additions)も参照。
 
 | 対象 | 適用範囲 |
 | --- | --- |
@@ -135,7 +135,8 @@
 
 - [PR #8](https://github.com/YanTKYS/okinawa-patterns/pull/8) のマージは調査記録の採用。素材と生成処理の基準版は [a228867](https://github.com/YanTKYS/okinawa-patterns/tree/a22886708eb90031d77028af6aa9f9292d05e650)。
 - 2026年12月30日、[PR #10 のレビュー](https://github.com/YanTKYS/okinawa-patterns/pull/10#issuecomment-8211737523) では準備案 [42b3093](https://github.com/YanTKYS/okinawa-patterns/commit/42b30939d1ca64b540c7c1f6fa3ccde2b1544dbe) に必須修正なしとの判断が示された。
-- 同日の [YanTKYS のコメント](https://github.com/YanTKYS/okinawa-patterns/pull/10#issuecomment-8211809754) で、上記方針を承認する意向と、管理者本人によるPR #10のマージを正式適用の条件とする指示が示された。適用開始の判断は[同PRのマージ記録](https://github.com/YanTKYS/okinawa-patterns/pull/10)による。
+- 同日の [YanTKYS のコメント](https://github.com/YanTKYS/okinawa-patterns/pull/10#issuecomment-8211809754) で、上記方針を承認する意向と、管理者本人によるPR #10のマージを正式適用の条件とする指示が示された。
+- 2026年12月30日、管理者YanTKYSが [PR #10](https://github.com/YanTKYS/okinawa-patterns/pull/10) を `main` にマージし、最初の12題材とコード・文書等に適用を開始した（`9c37373`）。同日、同管理者が [PR #12](https://github.com/YanTKYS/okinawa-patterns/pull/12) をマージし、追加12題材にも同じ条件を適用した（`3520d5b`）。
 - この意向は個々の権利帰属や処分権限を確認済みとする証明ではない。権利の存在・帰属・無侵害を保証しない。第三者の権利は対象外とする。
 
 <a id="notice"></a>
