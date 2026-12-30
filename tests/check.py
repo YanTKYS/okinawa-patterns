@@ -1,5 +1,6 @@
 """Run against a local server from the repository root with Python Playwright."""
 from pathlib import Path
+import re
 import shutil
 import xml.etree.ElementTree as ET
 from io import BytesIO
@@ -165,6 +166,24 @@ def check_variants(page, offline, cards, urls):
         page.keyboard.press('Escape')
 
 
+def check_license(page, urls):
+    for location in ('footer', '#info', '#viewer'):
+        assert page.locator(f'{location} a[href="LICENSE.md"]').count() == 1
+    # Check Japanese decoding even when the local server omits the charset.
+    with page.expect_popup() as popup:
+        page.locator('footer a[href="LICENSE.md"]').click()
+    text = popup.value.locator('body').inner_text()
+    popup.value.close()
+    assert '沖縄文様集' in text
+    rows = [line for line in text.splitlines() if line.startswith('| ')]
+    listed = re.findall(r'\]\((assets/[^)]+\.svg)\)', '\n'.join(rows))
+    assert sorted(listed) == sorted(urls + [str(path) for path in a4_files])
+    samples = list(Path('docs/samples').glob('*'))
+    assert {path.suffix for path in samples} == {'.svg', '.png'}
+    for path in [*samples, Path('LICENSES/CC0-1.0.txt'), Path('LICENSES/MIT.txt')]:
+        assert path.is_file() and f']({path})' in text
+
+
 def check_limits(page):
     page.select_option('#preset', 'custom')
     for w, h, message in [('', '640', '整数'), ('0', '640', '整数'), ('1.5', '640', '整数'),
@@ -196,6 +215,7 @@ with sync_playwright() as pw:
     urls = page.locator('article a').evaluate_all("links => links.map(a => a.getAttribute('href'))")
     assert len(urls) == len(set(urls)) == 12
     assert {Path(u) for u in urls} == assets - {Path('assets/mark.svg')}
+    check_license(page, urls)
     for width in [320, 360, 720, 768, 1024, 1360]:
         page.set_viewport_size({'width': width, 'height': 800})
         assert page.evaluate('document.documentElement.scrollWidth') == width
