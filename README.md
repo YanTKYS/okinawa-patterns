@@ -30,7 +30,7 @@
 
 [敷き詰め例のSVG](docs/samples/current-repeat-1920x1080-200pct.svg)　·　[同じ設定のPNG](docs/samples/current-repeat-1920x1080-200pct.png)　·　[サイズ・印刷・WordとPowerPointでの配置](docs/guide.md)
 
-**SVGをまとめて保存する**　[最新リリース](https://github.com/YanTKYS/okinawa-patterns/releases/latest)の **Assets** から、末尾が `-svg.zip` のファイルをダウンロードしてください。v0.1.0は原色・淡色・単色を各36点、計108点収録しています。第3弾の12題材を加えた計162点は、次のリリースから収録します。GitHubの「Source code (zip)」は開発用のファイル一式です。
+**SVGをまとめて保存する**　[最新リリース](https://github.com/YanTKYS/okinawa-patterns/releases/latest)の **Assets** から、末尾が `-svg.zip` のファイルをダウンロードしてください。リリース時点の全題材を原色・淡色・単色で収録し、背景はA4縦横も含みます。リリース後に追加した図案は含まれません。GitHubの「Source code (zip)」は開発用のファイル一式です。
 
 ## 利用条件
 
