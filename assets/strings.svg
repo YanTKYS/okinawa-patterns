@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="96" viewBox="0 0 960 96">
+<title>三線の調べ</title>
+<path d="M50 28 Q150 10 250 28 Q150 46 50 28Z M50 28 Q150 19 250 28 Q150 37 50 28Z" fill="none" stroke="#53b7b6" stroke-width="1.5"/>
+<path d="M530 28 Q630 10 730 28 Q630 46 530 28Z M530 28 Q630 19 730 28 Q630 37 530 28Z" fill="none" stroke="#53b7b6" stroke-width="1.5"/>
+<path d="M12 28 H948" fill="none" stroke="#176593" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M250 48 Q330 32 410 48 Q330 64 250 48Z M250 48 Q330 40 410 48 Q330 56 250 48Z" fill="none" stroke="#53b7b6" stroke-width="1.5"/>
+<path d="M730 48 Q810 32 890 48 Q810 64 730 48Z M730 48 Q810 40 890 48 Q810 56 730 48Z" fill="none" stroke="#53b7b6" stroke-width="1.5"/>
+<path d="M12 48 H948" fill="none" stroke="#176593" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M420 68 Q480 54 540 68 Q480 82 420 68Z M420 68 Q480 61 540 68 Q480 75 420 68Z" fill="none" stroke="#53b7b6" stroke-width="1.5"/>
+<path d="M40 68 Q90 56 140 68 Q90 80 40 68Z M40 68 Q90 62 140 68 Q90 74 40 68Z" fill="none" stroke="#53b7b6" stroke-width="1.5"/>
+<path d="M860 68 Q900 56 940 68 Q900 80 860 68Z M860 68 Q900 62 940 68 Q900 74 860 68Z" fill="none" stroke="#53b7b6" stroke-width="1.5"/>
+<path d="M12 68 H948" fill="none" stroke="#176593" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="translate(150 28)">
+<path d="M0 -14 C5 -7 6 5 0 14 C-6 5 -5 -7 0 -14Z" fill="#d95b3e"/>
+</g>
+<circle cx="212" cy="48" r="7" fill="#f7b643"/>
+<g transform="translate(330 48)">
+<path d="M0 -14 C5 -7 6 5 0 14 C-6 5 -5 -7 0 -14Z" fill="#d95b3e"/>
+</g>
+<circle cx="392" cy="28" r="7" fill="#f7b643"/>
+<circle cx="414" cy="68" r="5" fill="#176593"/>
+<g transform="translate(480 68)">
+<path d="M0 -14 C5 -7 6 5 0 14 C-6 5 -5 -7 0 -14Z" fill="#d95b3e"/>
+</g>
+<g transform="translate(630 28)">
+<path d="M0 -14 C5 -7 6 5 0 14 C-6 5 -5 -7 0 -14Z" fill="#d95b3e"/>
+</g>
+<circle cx="692" cy="48" r="7" fill="#f7b643"/>
+<g transform="translate(810 48)">
+<path d="M0 -14 C5 -7 6 5 0 14 C-6 5 -5 -7 0 -14Z" fill="#d95b3e"/>
+</g>
+<circle cx="852" cy="28" r="7" fill="#f7b643"/>
+<circle cx="900" cy="68" r="5" fill="#176593"/>
+<circle cx="90" cy="68" r="5" fill="#176593"/>
+<circle cx="560" cy="48" r="5" fill="#176593"/>
+</svg>

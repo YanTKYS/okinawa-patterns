@@ -1,17 +1,22 @@
-"""Run against a local server from the repository root with Python Playwright."""
+"""Run against a local server from the repository root with Python Playwright.
+
+With no arguments every part runs. Name parts to run them in separate processes:
+base, export:1/2, export:2/2, variants:1/2, variants:2/2, ...
+"""
 from pathlib import Path
 import re
 import shutil
+import sys
 import xml.etree.ElementTree as ET
 from io import BytesIO
 
-from PIL import Image, ImageChops, ImageColor
+from PIL import Image, ImageChops, ImageColor, ImageFilter
 from playwright.sync_api import sync_playwright
 
 URL = 'http://127.0.0.1:3000/'
 assets = set(Path('assets').glob('*.svg'))
 a4_files = set(Path('assets/a4').glob('*.svg'))
-assert len(a4_files) == 6
+assert len(a4_files) == 12
 for file in assets | a4_files:
     data = file.read_text()
     assert '<!' not in data and '<?' not in data
@@ -84,6 +89,40 @@ def paints(root):
             for value in node.attrib.values() if value.startswith('#')}
 
 
+def check_palettes(page, urls):
+    # Every paint in the originals, wide and A4, has exactly one row, and no row is unused.
+    tables = page.evaluate('palettes')
+    assert list(tables) == [Path(url).stem for url in urls]
+    for url in urls:
+        slug = Path(url).stem
+        files = [Path(url), *Path('assets/a4').glob(f'{slug}-*.svg')]
+        rows = [row[0] for row in tables[slug]]
+        assert len(rows) == len(set(rows)), slug
+        for file in files:
+            used = set(re.findall('#[0-9a-f]{6}', file.read_text()))
+            assert used <= set(rows), file
+        assert set(rows) == set(re.findall('#[0-9a-f]{6}', ''.join(f.read_text() for f in files))), slug
+
+
+def check_seams(page, url):
+    # Shapes cut at an edge must continue on the opposite one: drawing the eight
+    # neighbouring tiles without clipping may not add anything but antialiasing.
+    text = Path(url).read_text()
+    root = ET.fromstring(text)
+    w, h = int(root.get('width')), int(root.get('height'))
+    ground, body = re.search(r'</title>\s*(<rect[^>]*>)(.*)</svg>', text, re.S).groups()
+    around = ''.join(f'<g transform="translate({x*w} {y*h})">{body}</g>'
+                     for x in (-1, 0, 1) for y in (-1, 0, 1) if x or y)
+    page.set_viewport_size({'width': w*3, 'height': h*3})
+    images = []
+    for shapes in (body, around + body):
+        page.set_content(f'<style>*{{margin:0}}svg{{display:block}}</style><svg xmlns="http://www.w3.org/2000/svg" '
+                         f'width="{w*3}" height="{h*3}" viewBox="0 0 {w} {h}">{ground}{shapes}</svg>')
+        images.append(Image.open(BytesIO(page.screenshot())).convert('RGB'))
+    diff = ImageChops.difference(*images).convert('L').point(lambda v: 255 if v > 40 else 0)
+    assert not diff.filter(ImageFilter.MinFilter(3)).getbbox(), url
+
+
 def check_variant(page, url, tone, paper):
     slug = Path(url).stem
     is_a4 = paper != 'wide'
@@ -133,8 +172,8 @@ def check_variant(page, url, tone, paper):
     return drawing
 
 
-def check_variants(page, offline, cards, urls):
-    for card, url in zip(cards.all(), urls, strict=True):
+def check_variants(page, offline, pairs):
+    for card, url in pairs:
         card.locator('button').click()
         page.wait_for_selector('#png:enabled')
         assert page.is_checked('[value=original]') and not page.is_checked('#repeat')
@@ -144,6 +183,8 @@ def check_variants(page, offline, cards, urls):
         for paper in (['wide', 'portrait', 'landscape'] if cover else ['wide']):
             if cover:
                 page.select_option('#paper', paper)
+                note = page.inner_text('#description')
+                assert note and 'undefined' not in note, url
             for tone in (['light', 'mono', 'original'] if paper != 'wide' else ['light', 'mono']):
                 drawing = check_variant(page, url, tone, paper)
                 if page.is_visible('#repeat'):
@@ -206,31 +247,32 @@ def check_limits(page):
     assert not page.inner_text('#error')
 
 
-with sync_playwright() as pw:
-    browser = pw.chromium.launch(executable_path=shutil.which('chromium'))
-    offline = browser.new_page()
-    offline.context.set_offline(True)
-    page = browser.new_page()
-    errors = []
-    page.on('pageerror', lambda e: errors.append(str(e)))
-    page.on('response', lambda r: errors.append(r.url) if not r.ok else None)
-    page.on('request', lambda r: errors.append(r.url) if not r.url.startswith((URL, 'blob:' + URL)) else None)
-    assert page.goto(URL).ok
-    cards = page.locator('article')
-    urls = page.locator('article a').evaluate_all("links => links.map(a => a.getAttribute('href'))")
-    assert len(urls) == len(set(urls)) == 12
-    assert {Path(u) for u in urls} == assets - {Path('assets/mark.svg')}
+def share(part, pairs):
+    """'name:2/3' takes every third card, starting from the second."""
+    index, count = map(int, (part.partition(':')[2] or '1/1').split('/'))
+    assert 1 <= index <= count
+    return pairs[index-1::count]
+
+
+def check_base(page, offline, pairs, urls):
     check_license(page, urls)
+    check_palettes(page, urls)
     for width in [320, 360, 720, 768, 1024, 1360]:
         page.set_viewport_size({'width': width, 'height': 800})
         assert page.evaluate('document.documentElement.scrollWidth') == width
-        for btn, count in zip(page.locator('#filters button').all(), [12, 6, 3, 3], strict=True):
+        for btn, count in zip(page.locator('#filters button').all(), [24, 12, 6, 6], strict=True):
             btn.click()
             assert page.locator('article:visible').count() == count
         page.locator('#filters button').first.click()
+    for card, url in pairs:
+        if card.get_attribute('data-type') == '文様':
+            check_seams(offline, url)
+
+
+def check_exports(page, offline, pairs, urls):
     for width in [360, 1360]:
         page.set_viewport_size({'width': width, 'height': 860})
-        for card, url in zip(cards.all(), urls, strict=True):
+        for card, url in pairs:
             svg = ET.parse(url).getroot()
             card.locator('button').click()
             assert page.locator('#name').inner_text() == svg[0].text
@@ -273,7 +315,9 @@ with sync_playwright() as pw:
             assert original.value.path().read_bytes() == Path(url).read_bytes()
             page.keyboard.press('Escape')
             assert not page.locator('#viewer').is_visible()
-    check_variants(page, offline, cards, urls)
+
+
+def check_failures(page, cards, urls):
     # A late response from a previous palette must not replace the final preview.
     page.set_viewport_size({'width': 320, 'height': 780})
     page.locator('article[data-type="背景"] button').first.click()
@@ -294,6 +338,38 @@ with sync_playwright() as pw:
     page.click('#png')
     assert '生成できません' in page.inner_text('#error')
     assert page.get_attribute('#save', 'href') == urls[0]
+
+
+PARTS = sys.argv[1:] or ['base', 'export', 'variants']
+assert all(re.fullmatch(r'base|(export|variants)(:\d+/\d+)?', part) for part in PARTS), PARTS
+with sync_playwright() as pw:
+    browser = pw.chromium.launch(executable_path=shutil.which('chromium'))
+    offline = browser.new_page()
+    offline.context.set_offline(True)
+    page = browser.new_page()
+    errors = []
+    page.on('pageerror', lambda e: errors.append(str(e)))
+    page.on('response', lambda r: errors.append(r.url) if not r.ok else None)
+    page.on('request', lambda r: errors.append(r.url) if not r.url.startswith((URL, 'blob:' + URL)) else None)
+    assert page.goto(URL).ok
+    cards = page.locator('article')
+    urls = page.locator('article a').evaluate_all("links => links.map(a => a.getAttribute('href'))")
+    assert len(urls) == len(set(urls)) == 24
+    assert {Path(u) for u in urls} == assets - {Path('assets/mark.svg')}
+    pairs = list(zip(cards.all(), urls, strict=True))
+    for part in PARTS:
+        if part == 'base':
+            check_base(page, offline, pairs, urls)
+        elif part.startswith('export'):
+            check_exports(page, offline, share(part, pairs), urls)
+        else:
+            check_variants(page, offline, share(part, pairs))
+    if 'base' in PARTS:
+        # Last, because it replaces the PNG encoder with one that always fails.
+        check_failures(page, cards, urls)
     assert not errors, errors
     browser.close()
-    print('PASS: 12 assets, 6 viewport widths, 24 originals, 12 single PNGs, 42 single variants, 26 repeat SVG/PNG pairs')
+    if sys.argv[1:]:
+        print('PASS:', *PARTS)
+    else:
+        print('PASS: 24 assets, 6 viewport widths, 12 seams, 48 originals, 24 single PNGs, 84 single variants, 50 repeat SVG/PNG pairs')
