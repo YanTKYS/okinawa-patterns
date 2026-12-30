@@ -37,9 +37,13 @@ with TemporaryDirectory() as tmp:
     texts = {Path('LICENSES/CC0-1.0.txt'), Path('LICENSES/MIT.txt')}
     samples = set(Path('docs/samples').iterdir())
     public = {Path(p) for p in ('index.html', 'license.html', 'gallery.js', 'gallery.css', 'palettes.js')}
-    assert paths(site) == originals | texts | samples | public | {mark, Path('LICENSE.md')}
+    preview = Path('docs/social-preview.png')
+    assert (site / preview).read_bytes() == preview.read_bytes()
+    assert paths(site) == {preview} | originals | texts | samples | public | {mark, Path('LICENSE.md')}
     with ZipFile(release / name) as archive:
         archive.extractall(unpacked)
+    assert 'docs/social-preview.html' in (site / 'LICENSE.md').read_text()
+    assert 'docs/social-preview.html' not in (unpacked / 'LICENSE.md').read_text()
     variants = {p.with_stem(p.stem + suffix) for p in originals for suffix in ('-light', '-mono')}
     assert paths(unpacked) == originals | variants | texts | {Path('README.md'), Path('LICENSE.md')}
     for path in originals | texts:
