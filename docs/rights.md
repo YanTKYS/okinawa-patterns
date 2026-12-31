@@ -137,6 +137,7 @@
 - 2026年12月30日、[PR #10 のレビュー](https://github.com/YanTKYS/okinawa-patterns/pull/10#issuecomment-8211737523) では準備案 [42b3093](https://github.com/YanTKYS/okinawa-patterns/commit/42b30939d1ca64b540c7c1f6fa3ccde2b1544dbe) に必須修正なしとの判断が示された。
 - 同日の [YanTKYS のコメント](https://github.com/YanTKYS/okinawa-patterns/pull/10#issuecomment-8211809754) で、上記方針を承認する意向と、管理者本人によるPR #10のマージを正式適用の条件とする指示が示された。
 - 2026年12月30日、管理者YanTKYSが [PR #10](https://github.com/YanTKYS/okinawa-patterns/pull/10) を `main` にマージし、最初の12題材とコード・文書等に適用を開始した（`9c37373`）。同日、同管理者が [PR #12](https://github.com/YanTKYS/okinawa-patterns/pull/12) をマージし、追加12題材にも同じ条件を適用した（`3520d5b`）。
+- 2026年12月31日、[PR #33 のコメント](https://github.com/YanTKYS/okinawa-patterns/pull/33#issuecomment-8247144934) で、管理者がIssue #32の紙面見本11案へのCC0 1.0の適用を承認した。範囲は[紙面見本の記録](#designs)のとおり。
 - この意向は個々の権利帰属や処分権限を確認済みとする証明ではない。権利の存在・帰属・無侵害を保証しない。第三者の権利は対象外とする。
 
 <a id="notice"></a>
@@ -339,3 +340,21 @@ ID 26（沖縄の野菜）と09補（フクギ）も参照した。ウミガメ�
 - 既存48題材との違いは一覧と配色比較で目視した。外部のアイコン集との比較と、商標・意匠の登録検索は行っていない。
 - 作図にはAIコーディング支援を使った。権利の存在・帰属・無侵害を保証しない点は従来と同じ。
 - 配布条件は [LICENSE.md](../LICENSE.md) による。`palettes-5.png`、`paper-5.png`、`mobile-columns.png` は他の合成見本と同じくCC0の対象外。
+
+<a id="designs"></a>
+
+## 紙面見本11案への適用（Issue #32）
+
+[Issue #32](https://github.com/YanTKYS/okinawa-patterns/issues/32) で加えた [紙面見本](designs/README.md) の記録。[管理者の承認](https://github.com/YanTKYS/okinawa-patterns/pull/33#issuecomment-8247144934) に基づき、[PR #33](https://github.com/YanTKYS/okinawa-patterns/pull/33) の `main` へのマージをもって適用する。
+
+| 対象 | 適用範囲 |
+| --- | --- |
+| `docs/designs/` の編集用SVG 11点、完成形PNG 11点、文字なしPNG 11点、一覧画像1点 | CC0 1.0。紙面の配置、枠や表、架空の文章を含む。管理者が実際に処分できる権利に限る |
+| `docs/designs/README.md` | MIT |
+| `docs/` 直下の合成見本、サイト印・名称、第三者の権利、書体、利用者の追加物 | 従来どおり対象外 |
+
+- 素材は両リポジトリの `v0.4.0` に固定した。文様集14題材は [96baf31](https://github.com/YanTKYS/okinawa-patterns/tree/96baf31df08bc5025c200e0937390cbc81f04895)、沖縄アイコン25題材は [04c3c4b](https://github.com/YanTKYS/okinawa-icons/tree/04c3c4badf61cd7ffa9b02298506a21ca694829d) を参照し、いずれもCC0 1.0。アイコンは同版の `metadata.json` で収録済み（`included`）かつ個別の出典表示（`attribution`）がないものに限った。
+- 町名、催し、人名、連絡先、数値は架空。公式の標章、写真、地理データは使っていない。給食だよりのサトウキビの説明は、出典ID 16の沖縄県の資料で2026年12月31日に確認した。
+- SVGはフォントを埋め込まず、書体名だけを指定する。PNGの文字はNotoの書体で描画した画像で、フォントファイルは配布しない。
+- 作図と文章にはAIコーディング支援を使った。権利の存在・帰属・無侵害を保証しない。既存の広報物との類似や商標・意匠の登録検索は行っていない。
+- 素材の60題材・270通り、公開サイト、配布ZIPの収録範囲は変わらない。
