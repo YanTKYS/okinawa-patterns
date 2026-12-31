@@ -1,0 +1,277 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="338.667mm" height="190.5mm" viewBox="0 0 1600 900">
+<title>工芸を紹介する発表の表紙</title>
+<defs>
+<pattern id="pattern-brush-original-150" data-source="okinawa-patterns@v0.4.0 assets/brush.svg (original)" patternUnits="userSpaceOnUse" width="252" height="252" viewBox="0 0 168 168">
+<rect x="0" y="0" width="168" height="168" fill="#fbf3e0"/>
+<g transform="translate(42 42)">
+<path d="M-36.9 17.2 L-41.2 7.5 -42.7 -3.2 -41.1 -14.1 -36.6 -24.3 -29.5 -33.1 -20.3 -39.6 -9.6 -43.4 1.7 -44.2 12.7 -42 22.7 -37 30.7 -29.5 38.1 -21.3 41.4 -10.7 42 0.1 39.8 10.5 35.1 19.8 28.4 27.4 20.1 33 10.8 36.2 1.3 37.5 1.3 36.5 10.4 34.7 18.4 30.2 24.8 24 29.4 16.5 31.8 8.4 32 0.1 30.2 -7.8 26.5 -14.8 22.6 -21.7 16 -26.1 8.7 -28.8 1.1 -29.7 -6.4 -28.8 -13.4 -26.3 -19.8 -22.1 -25 -16.6 -28.9 -9.9 -31.1 -2.3 -31.6 5.8 -30.2 14.1Z" fill="#1d557f" stroke="#1d557f" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M4.9 -34.7 A35 35 0 0 1 27.4 23.9" fill="none" stroke="#fbf3e0" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M26.6 -28.3 A38.8 38.8 0 0 1 19.5 32.1" fill="none" stroke="#fbf3e0" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M19.9 -3.5 L20.9 1.3 20.5 6.3 18.8 11.2 15.9 15.5 11.9 19 7.1 21.3 1.9 22.4 -3.4 22.1 -8.4 20.5 -12.8 17.7 -16.3 13.9 -19.6 9.9 -20.9 4.9 -21 -0.1 -19.9 -5 -17.7 -9.3 -14.7 -12.8 -10.9 -15.5 -6.8 -17.2 -2.6 -18.3 -2.4 -17.3 -6.4 -16.3 -9.8 -13.9 -12.4 -10.9 -14.2 -7.4 -15.1 -3.8 -15 -0.1 -14.1 3.3 -12.5 6.3 -11.1 9.5 -8.3 11.5 -5.3 12.8 -2.1 13.5 1.1 13.5 4.3 12.8 7.2 11.5 9.9 9.7 12.1 7.2 13.9 4.3 15 0.9 15.5 -2.7Z" fill="#b0633a" stroke="#b0633a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g transform="translate(210 42)">
+<path d="M-36.9 17.2 L-41.2 7.5 -42.7 -3.2 -41.1 -14.1 -36.6 -24.3 -29.5 -33.1 -20.3 -39.6 -9.6 -43.4 1.7 -44.2 12.7 -42 22.7 -37 30.7 -29.5 38.1 -21.3 41.4 -10.7 42 0.1 39.8 10.5 35.1 19.8 28.4 27.4 20.1 33 10.8 36.2 1.3 37.5 1.3 36.5 10.4 34.7 18.4 30.2 24.8 24 29.4 16.5 31.8 8.4 32 0.1 30.2 -7.8 26.5 -14.8 22.6 -21.7 16 -26.1 8.7 -28.8 1.1 -29.7 -6.4 -28.8 -13.4 -26.3 -19.8 -22.1 -25 -16.6 -28.9 -9.9 -31.1 -2.3 -31.6 5.8 -30.2 14.1Z" fill="#1d557f" stroke="#1d557f" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M4.9 -34.7 A35 35 0 0 1 27.4 23.9" fill="none" stroke="#fbf3e0" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M26.6 -28.3 A38.8 38.8 0 0 1 19.5 32.1" fill="none" stroke="#fbf3e0" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M19.9 -3.5 L20.9 1.3 20.5 6.3 18.8 11.2 15.9 15.5 11.9 19 7.1 21.3 1.9 22.4 -3.4 22.1 -8.4 20.5 -12.8 17.7 -16.3 13.9 -19.6 9.9 -20.9 4.9 -21 -0.1 -19.9 -5 -17.7 -9.3 -14.7 -12.8 -10.9 -15.5 -6.8 -17.2 -2.6 -18.3 -2.4 -17.3 -6.4 -16.3 -9.8 -13.9 -12.4 -10.9 -14.2 -7.4 -15.1 -3.8 -15 -0.1 -14.1 3.3 -12.5 6.3 -11.1 9.5 -8.3 11.5 -5.3 12.8 -2.1 13.5 1.1 13.5 4.3 12.8 7.2 11.5 9.9 9.7 12.1 7.2 13.9 4.3 15 0.9 15.5 -2.7Z" fill="#b0633a" stroke="#b0633a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g transform="translate(42 210)">
+<path d="M-36.9 17.2 L-41.2 7.5 -42.7 -3.2 -41.1 -14.1 -36.6 -24.3 -29.5 -33.1 -20.3 -39.6 -9.6 -43.4 1.7 -44.2 12.7 -42 22.7 -37 30.7 -29.5 38.1 -21.3 41.4 -10.7 42 0.1 39.8 10.5 35.1 19.8 28.4 27.4 20.1 33 10.8 36.2 1.3 37.5 1.3 36.5 10.4 34.7 18.4 30.2 24.8 24 29.4 16.5 31.8 8.4 32 0.1 30.2 -7.8 26.5 -14.8 22.6 -21.7 16 -26.1 8.7 -28.8 1.1 -29.7 -6.4 -28.8 -13.4 -26.3 -19.8 -22.1 -25 -16.6 -28.9 -9.9 -31.1 -2.3 -31.6 5.8 -30.2 14.1Z" fill="#1d557f" stroke="#1d557f" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M4.9 -34.7 A35 35 0 0 1 27.4 23.9" fill="none" stroke="#fbf3e0" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M26.6 -28.3 A38.8 38.8 0 0 1 19.5 32.1" fill="none" stroke="#fbf3e0" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M19.9 -3.5 L20.9 1.3 20.5 6.3 18.8 11.2 15.9 15.5 11.9 19 7.1 21.3 1.9 22.4 -3.4 22.1 -8.4 20.5 -12.8 17.7 -16.3 13.9 -19.6 9.9 -20.9 4.9 -21 -0.1 -19.9 -5 -17.7 -9.3 -14.7 -12.8 -10.9 -15.5 -6.8 -17.2 -2.6 -18.3 -2.4 -17.3 -6.4 -16.3 -9.8 -13.9 -12.4 -10.9 -14.2 -7.4 -15.1 -3.8 -15 -0.1 -14.1 3.3 -12.5 6.3 -11.1 9.5 -8.3 11.5 -5.3 12.8 -2.1 13.5 1.1 13.5 4.3 12.8 7.2 11.5 9.9 9.7 12.1 7.2 13.9 4.3 15 0.9 15.5 -2.7Z" fill="#b0633a" stroke="#b0633a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g transform="translate(210 210)">
+<path d="M-36.9 17.2 L-41.2 7.5 -42.7 -3.2 -41.1 -14.1 -36.6 -24.3 -29.5 -33.1 -20.3 -39.6 -9.6 -43.4 1.7 -44.2 12.7 -42 22.7 -37 30.7 -29.5 38.1 -21.3 41.4 -10.7 42 0.1 39.8 10.5 35.1 19.8 28.4 27.4 20.1 33 10.8 36.2 1.3 37.5 1.3 36.5 10.4 34.7 18.4 30.2 24.8 24 29.4 16.5 31.8 8.4 32 0.1 30.2 -7.8 26.5 -14.8 22.6 -21.7 16 -26.1 8.7 -28.8 1.1 -29.7 -6.4 -28.8 -13.4 -26.3 -19.8 -22.1 -25 -16.6 -28.9 -9.9 -31.1 -2.3 -31.6 5.8 -30.2 14.1Z" fill="#1d557f" stroke="#1d557f" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M4.9 -34.7 A35 35 0 0 1 27.4 23.9" fill="none" stroke="#fbf3e0" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M26.6 -28.3 A38.8 38.8 0 0 1 19.5 32.1" fill="none" stroke="#fbf3e0" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M19.9 -3.5 L20.9 1.3 20.5 6.3 18.8 11.2 15.9 15.5 11.9 19 7.1 21.3 1.9 22.4 -3.4 22.1 -8.4 20.5 -12.8 17.7 -16.3 13.9 -19.6 9.9 -20.9 4.9 -21 -0.1 -19.9 -5 -17.7 -9.3 -14.7 -12.8 -10.9 -15.5 -6.8 -17.2 -2.6 -18.3 -2.4 -17.3 -6.4 -16.3 -9.8 -13.9 -12.4 -10.9 -14.2 -7.4 -15.1 -3.8 -15 -0.1 -14.1 3.3 -12.5 6.3 -11.1 9.5 -8.3 11.5 -5.3 12.8 -2.1 13.5 1.1 13.5 4.3 12.8 7.2 11.5 9.9 9.7 12.1 7.2 13.9 4.3 15 0.9 15.5 -2.7Z" fill="#b0633a" stroke="#b0633a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g transform="translate(-42 -42) rotate(150)">
+<path d="M-36.9 17.2 L-41.2 7.5 -42.7 -3.2 -41.1 -14.1 -36.6 -24.3 -29.5 -33.1 -20.3 -39.6 -9.6 -43.4 1.7 -44.2 12.7 -42 22.7 -37 30.7 -29.5 38.1 -21.3 41.4 -10.7 42 0.1 39.8 10.5 35.1 19.8 28.4 27.4 20.1 33 10.8 36.2 1.3 37.5 1.3 36.5 10.4 34.7 18.4 30.2 24.8 24 29.4 16.5 31.8 8.4 32 0.1 30.2 -7.8 26.5 -14.8 22.6 -21.7 16 -26.1 8.7 -28.8 1.1 -29.7 -6.4 -28.8 -13.4 -26.3 -19.8 -22.1 -25 -16.6 -28.9 -9.9 -31.1 -2.3 -31.6 5.8 -30.2 14.1Z" fill="#1d557f" stroke="#1d557f" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M4.9 -34.7 A35 35 0 0 1 27.4 23.9" fill="none" stroke="#fbf3e0" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M26.6 -28.3 A38.8 38.8 0 0 1 19.5 32.1" fill="none" stroke="#fbf3e0" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M19.9 -3.5 L20.9 1.3 20.5 6.3 18.8 11.2 15.9 15.5 11.9 19 7.1 21.3 1.9 22.4 -3.4 22.1 -8.4 20.5 -12.8 17.7 -16.3 13.9 -19.6 9.9 -20.9 4.9 -21 -0.1 -19.9 -5 -17.7 -9.3 -14.7 -12.8 -10.9 -15.5 -6.8 -17.2 -2.6 -18.3 -2.4 -17.3 -6.4 -16.3 -9.8 -13.9 -12.4 -10.9 -14.2 -7.4 -15.1 -3.8 -15 -0.1 -14.1 3.3 -12.5 6.3 -11.1 9.5 -8.3 11.5 -5.3 12.8 -2.1 13.5 1.1 13.5 4.3 12.8 7.2 11.5 9.9 9.7 12.1 7.2 13.9 4.3 15 0.9 15.5 -2.7Z" fill="#b0633a" stroke="#b0633a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g transform="translate(126 -42) rotate(150)">
+<path d="M-36.9 17.2 L-41.2 7.5 -42.7 -3.2 -41.1 -14.1 -36.6 -24.3 -29.5 -33.1 -20.3 -39.6 -9.6 -43.4 1.7 -44.2 12.7 -42 22.7 -37 30.7 -29.5 38.1 -21.3 41.4 -10.7 42 0.1 39.8 10.5 35.1 19.8 28.4 27.4 20.1 33 10.8 36.2 1.3 37.5 1.3 36.5 10.4 34.7 18.4 30.2 24.8 24 29.4 16.5 31.8 8.4 32 0.1 30.2 -7.8 26.5 -14.8 22.6 -21.7 16 -26.1 8.7 -28.8 1.1 -29.7 -6.4 -28.8 -13.4 -26.3 -19.8 -22.1 -25 -16.6 -28.9 -9.9 -31.1 -2.3 -31.6 5.8 -30.2 14.1Z" fill="#1d557f" stroke="#1d557f" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M4.9 -34.7 A35 35 0 0 1 27.4 23.9" fill="none" stroke="#fbf3e0" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M26.6 -28.3 A38.8 38.8 0 0 1 19.5 32.1" fill="none" stroke="#fbf3e0" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M19.9 -3.5 L20.9 1.3 20.5 6.3 18.8 11.2 15.9 15.5 11.9 19 7.1 21.3 1.9 22.4 -3.4 22.1 -8.4 20.5 -12.8 17.7 -16.3 13.9 -19.6 9.9 -20.9 4.9 -21 -0.1 -19.9 -5 -17.7 -9.3 -14.7 -12.8 -10.9 -15.5 -6.8 -17.2 -2.6 -18.3 -2.4 -17.3 -6.4 -16.3 -9.8 -13.9 -12.4 -10.9 -14.2 -7.4 -15.1 -3.8 -15 -0.1 -14.1 3.3 -12.5 6.3 -11.1 9.5 -8.3 11.5 -5.3 12.8 -2.1 13.5 1.1 13.5 4.3 12.8 7.2 11.5 9.9 9.7 12.1 7.2 13.9 4.3 15 0.9 15.5 -2.7Z" fill="#b0633a" stroke="#b0633a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g transform="translate(-42 126) rotate(150)">
+<path d="M-36.9 17.2 L-41.2 7.5 -42.7 -3.2 -41.1 -14.1 -36.6 -24.3 -29.5 -33.1 -20.3 -39.6 -9.6 -43.4 1.7 -44.2 12.7 -42 22.7 -37 30.7 -29.5 38.1 -21.3 41.4 -10.7 42 0.1 39.8 10.5 35.1 19.8 28.4 27.4 20.1 33 10.8 36.2 1.3 37.5 1.3 36.5 10.4 34.7 18.4 30.2 24.8 24 29.4 16.5 31.8 8.4 32 0.1 30.2 -7.8 26.5 -14.8 22.6 -21.7 16 -26.1 8.7 -28.8 1.1 -29.7 -6.4 -28.8 -13.4 -26.3 -19.8 -22.1 -25 -16.6 -28.9 -9.9 -31.1 -2.3 -31.6 5.8 -30.2 14.1Z" fill="#1d557f" stroke="#1d557f" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M4.9 -34.7 A35 35 0 0 1 27.4 23.9" fill="none" stroke="#fbf3e0" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M26.6 -28.3 A38.8 38.8 0 0 1 19.5 32.1" fill="none" stroke="#fbf3e0" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M19.9 -3.5 L20.9 1.3 20.5 6.3 18.8 11.2 15.9 15.5 11.9 19 7.1 21.3 1.9 22.4 -3.4 22.1 -8.4 20.5 -12.8 17.7 -16.3 13.9 -19.6 9.9 -20.9 4.9 -21 -0.1 -19.9 -5 -17.7 -9.3 -14.7 -12.8 -10.9 -15.5 -6.8 -17.2 -2.6 -18.3 -2.4 -17.3 -6.4 -16.3 -9.8 -13.9 -12.4 -10.9 -14.2 -7.4 -15.1 -3.8 -15 -0.1 -14.1 3.3 -12.5 6.3 -11.1 9.5 -8.3 11.5 -5.3 12.8 -2.1 13.5 1.1 13.5 4.3 12.8 7.2 11.5 9.9 9.7 12.1 7.2 13.9 4.3 15 0.9 15.5 -2.7Z" fill="#b0633a" stroke="#b0633a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g transform="translate(126 126) rotate(150)">
+<path d="M-36.9 17.2 L-41.2 7.5 -42.7 -3.2 -41.1 -14.1 -36.6 -24.3 -29.5 -33.1 -20.3 -39.6 -9.6 -43.4 1.7 -44.2 12.7 -42 22.7 -37 30.7 -29.5 38.1 -21.3 41.4 -10.7 42 0.1 39.8 10.5 35.1 19.8 28.4 27.4 20.1 33 10.8 36.2 1.3 37.5 1.3 36.5 10.4 34.7 18.4 30.2 24.8 24 29.4 16.5 31.8 8.4 32 0.1 30.2 -7.8 26.5 -14.8 22.6 -21.7 16 -26.1 8.7 -28.8 1.1 -29.7 -6.4 -28.8 -13.4 -26.3 -19.8 -22.1 -25 -16.6 -28.9 -9.9 -31.1 -2.3 -31.6 5.8 -30.2 14.1Z" fill="#1d557f" stroke="#1d557f" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M4.9 -34.7 A35 35 0 0 1 27.4 23.9" fill="none" stroke="#fbf3e0" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M26.6 -28.3 A38.8 38.8 0 0 1 19.5 32.1" fill="none" stroke="#fbf3e0" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M19.9 -3.5 L20.9 1.3 20.5 6.3 18.8 11.2 15.9 15.5 11.9 19 7.1 21.3 1.9 22.4 -3.4 22.1 -8.4 20.5 -12.8 17.7 -16.3 13.9 -19.6 9.9 -20.9 4.9 -21 -0.1 -19.9 -5 -17.7 -9.3 -14.7 -12.8 -10.9 -15.5 -6.8 -17.2 -2.6 -18.3 -2.4 -17.3 -6.4 -16.3 -9.8 -13.9 -12.4 -10.9 -14.2 -7.4 -15.1 -3.8 -15 -0.1 -14.1 3.3 -12.5 6.3 -11.1 9.5 -8.3 11.5 -5.3 12.8 -2.1 13.5 1.1 13.5 4.3 12.8 7.2 11.5 9.9 9.7 12.1 7.2 13.9 4.3 15 0.9 15.5 -2.7Z" fill="#b0633a" stroke="#b0633a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g transform="translate(-42 42) rotate(-52)">
+<g transform="translate(-4 -19) scale(0.72)">
+<path d="M-34 5 C-24 -7 -2 -10 36 -4 C10 0 -8 7 -22 11 C-31 13 -38 10 -34 5Z" fill="#7ea9bb"/>
+</g>
+<g transform="translate(2 0) scale(1)">
+<path d="M-34 5 C-24 -7 -2 -10 36 -4 C10 0 -8 7 -22 11 C-31 13 -38 10 -34 5Z" fill="#1d557f"/>
+</g>
+<g transform="translate(-2 20) scale(0.72)">
+<path d="M-34 5 C-24 -7 -2 -10 36 -4 C10 0 -8 7 -22 11 C-31 13 -38 10 -34 5Z" fill="#7ea9bb"/>
+</g>
+<g transform="translate(6 -43) rotate(20) scale(.62)">
+<path d="M-6 -9 C2 -14 9 -8 7 1 C6 9 0 14 -4 11 C-9 7 -11 -5 -6 -9Z" fill="#b0633a"/>
+</g>
+<g transform="translate(-8 43) rotate(50) scale(.62)">
+<path d="M-6 -9 C2 -14 9 -8 7 1 C6 9 0 14 -4 11 C-9 7 -11 -5 -6 -9Z" fill="#b0633a"/>
+</g>
+</g>
+<g transform="translate(126 42) rotate(-52)">
+<g transform="translate(-4 -19) scale(0.72)">
+<path d="M-34 5 C-24 -7 -2 -10 36 -4 C10 0 -8 7 -22 11 C-31 13 -38 10 -34 5Z" fill="#7ea9bb"/>
+</g>
+<g transform="translate(2 0) scale(1)">
+<path d="M-34 5 C-24 -7 -2 -10 36 -4 C10 0 -8 7 -22 11 C-31 13 -38 10 -34 5Z" fill="#1d557f"/>
+</g>
+<g transform="translate(-2 20) scale(0.72)">
+<path d="M-34 5 C-24 -7 -2 -10 36 -4 C10 0 -8 7 -22 11 C-31 13 -38 10 -34 5Z" fill="#7ea9bb"/>
+</g>
+<g transform="translate(6 -43) rotate(20) scale(.62)">
+<path d="M-6 -9 C2 -14 9 -8 7 1 C6 9 0 14 -4 11 C-9 7 -11 -5 -6 -9Z" fill="#b0633a"/>
+</g>
+<g transform="translate(-8 43) rotate(50) scale(.62)">
+<path d="M-6 -9 C2 -14 9 -8 7 1 C6 9 0 14 -4 11 C-9 7 -11 -5 -6 -9Z" fill="#b0633a"/>
+</g>
+</g>
+<g transform="translate(-42 210) rotate(-52)">
+<g transform="translate(-4 -19) scale(0.72)">
+<path d="M-34 5 C-24 -7 -2 -10 36 -4 C10 0 -8 7 -22 11 C-31 13 -38 10 -34 5Z" fill="#7ea9bb"/>
+</g>
+<g transform="translate(2 0) scale(1)">
+<path d="M-34 5 C-24 -7 -2 -10 36 -4 C10 0 -8 7 -22 11 C-31 13 -38 10 -34 5Z" fill="#1d557f"/>
+</g>
+<g transform="translate(-2 20) scale(0.72)">
+<path d="M-34 5 C-24 -7 -2 -10 36 -4 C10 0 -8 7 -22 11 C-31 13 -38 10 -34 5Z" fill="#7ea9bb"/>
+</g>
+<g transform="translate(6 -43) rotate(20) scale(.62)">
+<path d="M-6 -9 C2 -14 9 -8 7 1 C6 9 0 14 -4 11 C-9 7 -11 -5 -6 -9Z" fill="#b0633a"/>
+</g>
+<g transform="translate(-8 43) rotate(50) scale(.62)">
+<path d="M-6 -9 C2 -14 9 -8 7 1 C6 9 0 14 -4 11 C-9 7 -11 -5 -6 -9Z" fill="#b0633a"/>
+</g>
+</g>
+<g transform="translate(126 210) rotate(-52)">
+<g transform="translate(-4 -19) scale(0.72)">
+<path d="M-34 5 C-24 -7 -2 -10 36 -4 C10 0 -8 7 -22 11 C-31 13 -38 10 -34 5Z" fill="#7ea9bb"/>
+</g>
+<g transform="translate(2 0) scale(1)">
+<path d="M-34 5 C-24 -7 -2 -10 36 -4 C10 0 -8 7 -22 11 C-31 13 -38 10 -34 5Z" fill="#1d557f"/>
+</g>
+<g transform="translate(-2 20) scale(0.72)">
+<path d="M-34 5 C-24 -7 -2 -10 36 -4 C10 0 -8 7 -22 11 C-31 13 -38 10 -34 5Z" fill="#7ea9bb"/>
+</g>
+<g transform="translate(6 -43) rotate(20) scale(.62)">
+<path d="M-6 -9 C2 -14 9 -8 7 1 C6 9 0 14 -4 11 C-9 7 -11 -5 -6 -9Z" fill="#b0633a"/>
+</g>
+<g transform="translate(-8 43) rotate(50) scale(.62)">
+<path d="M-6 -9 C2 -14 9 -8 7 1 C6 9 0 14 -4 11 C-9 7 -11 -5 -6 -9Z" fill="#b0633a"/>
+</g>
+</g>
+<g transform="translate(42 -42) rotate(128)">
+<g transform="translate(-4 -19) scale(0.72)">
+<path d="M-34 5 C-24 -7 -2 -10 36 -4 C10 0 -8 7 -22 11 C-31 13 -38 10 -34 5Z" fill="#7ea9bb"/>
+</g>
+<g transform="translate(2 0) scale(1)">
+<path d="M-34 5 C-24 -7 -2 -10 36 -4 C10 0 -8 7 -22 11 C-31 13 -38 10 -34 5Z" fill="#1d557f"/>
+</g>
+<g transform="translate(-2 20) scale(0.72)">
+<path d="M-34 5 C-24 -7 -2 -10 36 -4 C10 0 -8 7 -22 11 C-31 13 -38 10 -34 5Z" fill="#7ea9bb"/>
+</g>
+<g transform="translate(6 -43) rotate(20) scale(.62)">
+<path d="M-6 -9 C2 -14 9 -8 7 1 C6 9 0 14 -4 11 C-9 7 -11 -5 -6 -9Z" fill="#b0633a"/>
+</g>
+<g transform="translate(-8 43) rotate(50) scale(.62)">
+<path d="M-6 -9 C2 -14 9 -8 7 1 C6 9 0 14 -4 11 C-9 7 -11 -5 -6 -9Z" fill="#b0633a"/>
+</g>
+</g>
+<g transform="translate(210 -42) rotate(128)">
+<g transform="translate(-4 -19) scale(0.72)">
+<path d="M-34 5 C-24 -7 -2 -10 36 -4 C10 0 -8 7 -22 11 C-31 13 -38 10 -34 5Z" fill="#7ea9bb"/>
+</g>
+<g transform="translate(2 0) scale(1)">
+<path d="M-34 5 C-24 -7 -2 -10 36 -4 C10 0 -8 7 -22 11 C-31 13 -38 10 -34 5Z" fill="#1d557f"/>
+</g>
+<g transform="translate(-2 20) scale(0.72)">
+<path d="M-34 5 C-24 -7 -2 -10 36 -4 C10 0 -8 7 -22 11 C-31 13 -38 10 -34 5Z" fill="#7ea9bb"/>
+</g>
+<g transform="translate(6 -43) rotate(20) scale(.62)">
+<path d="M-6 -9 C2 -14 9 -8 7 1 C6 9 0 14 -4 11 C-9 7 -11 -5 -6 -9Z" fill="#b0633a"/>
+</g>
+<g transform="translate(-8 43) rotate(50) scale(.62)">
+<path d="M-6 -9 C2 -14 9 -8 7 1 C6 9 0 14 -4 11 C-9 7 -11 -5 -6 -9Z" fill="#b0633a"/>
+</g>
+</g>
+<g transform="translate(42 126) rotate(128)">
+<g transform="translate(-4 -19) scale(0.72)">
+<path d="M-34 5 C-24 -7 -2 -10 36 -4 C10 0 -8 7 -22 11 C-31 13 -38 10 -34 5Z" fill="#7ea9bb"/>
+</g>
+<g transform="translate(2 0) scale(1)">
+<path d="M-34 5 C-24 -7 -2 -10 36 -4 C10 0 -8 7 -22 11 C-31 13 -38 10 -34 5Z" fill="#1d557f"/>
+</g>
+<g transform="translate(-2 20) scale(0.72)">
+<path d="M-34 5 C-24 -7 -2 -10 36 -4 C10 0 -8 7 -22 11 C-31 13 -38 10 -34 5Z" fill="#7ea9bb"/>
+</g>
+<g transform="translate(6 -43) rotate(20) scale(.62)">
+<path d="M-6 -9 C2 -14 9 -8 7 1 C6 9 0 14 -4 11 C-9 7 -11 -5 -6 -9Z" fill="#b0633a"/>
+</g>
+<g transform="translate(-8 43) rotate(50) scale(.62)">
+<path d="M-6 -9 C2 -14 9 -8 7 1 C6 9 0 14 -4 11 C-9 7 -11 -5 -6 -9Z" fill="#b0633a"/>
+</g>
+</g>
+<g transform="translate(210 126) rotate(128)">
+<g transform="translate(-4 -19) scale(0.72)">
+<path d="M-34 5 C-24 -7 -2 -10 36 -4 C10 0 -8 7 -22 11 C-31 13 -38 10 -34 5Z" fill="#7ea9bb"/>
+</g>
+<g transform="translate(2 0) scale(1)">
+<path d="M-34 5 C-24 -7 -2 -10 36 -4 C10 0 -8 7 -22 11 C-31 13 -38 10 -34 5Z" fill="#1d557f"/>
+</g>
+<g transform="translate(-2 20) scale(0.72)">
+<path d="M-34 5 C-24 -7 -2 -10 36 -4 C10 0 -8 7 -22 11 C-31 13 -38 10 -34 5Z" fill="#7ea9bb"/>
+</g>
+<g transform="translate(6 -43) rotate(20) scale(.62)">
+<path d="M-6 -9 C2 -14 9 -8 7 1 C6 9 0 14 -4 11 C-9 7 -11 -5 -6 -9Z" fill="#b0633a"/>
+</g>
+<g transform="translate(-8 43) rotate(50) scale(.62)">
+<path d="M-6 -9 C2 -14 9 -8 7 1 C6 9 0 14 -4 11 C-9 7 -11 -5 -6 -9Z" fill="#b0633a"/>
+</g>
+</g>
+</pattern>
+</defs>
+<g id="background">
+<rect x="0" y="0" width="1600" height="900" fill="#fbf3e0"/>
+<rect x="0" y="0" width="1600" height="900" fill="url(#pattern-brush-original-150)"/>
+</g>
+<g id="panels">
+<rect x="150" y="130" width="1300" height="640" fill="#153954"/>
+<rect x="150" y="566" width="1300" height="236" fill="#fffdf8"/>
+</g>
+<g id="icons">
+<g id="icon-yachimun" data-source="okinawa-icons@v0.4.0 icons/color/yachimun.svg" transform="translate(244 594) scale(1.9167)" fill="none">
+<path fill="#B06E38" d="M37.6 18 38.6 9.6H42L43.6 18Z"/>
+  <ellipse fill="#C08050" cx="40.3" cy="9.6" rx="2.4" ry="1.4"/>
+  <path fill="#B06E38" d="M2 18.6C2 34 3 38.4 5.4 40.4 10.4 44.2 17 45.8 24 45.8S37.6 44.2 42.6 40.4C45 38.4 46 34 46 18.6Z"/>
+  <path fill="#B06E38" d="M2 18.6C2 16 5.4 15 9 15.2 13.6 16 19 16.4 24 16.4S34.4 16 39 15.2C42.6 15 46 16 46 18.6V21H2Z"/>
+  <path fill="#7D4926" d="M4.2 18.2C5.4 17 7.4 16.8 9.2 17 14 17.8 19 18 24 18S34 17.8 38.8 17C40.6 16.8 42.6 17 43.8 18.2 39.6 21.6 32.6 23.4 24 23.4S8.4 21.6 4.2 18.2Z"/>
+  <path fill="#FBF3E3" d="M3.8 21.6C9 25.2 16 27 24 27S39 25.2 44.2 21.6C44 32.6 43.4 36.8 41.4 38.4 36.8 41.4 30.6 42.6 24 42.6S11.2 41.4 6.6 38.4C4.6 36.8 4 32.6 3.8 21.6Z"/>
+  <path fill="#B06E38" d="M18.8 7.6H29.2L31 20.6Q24 23 17 20.6Z"/>
+  <path fill="#C08050" d="M14.4 6.2C14.4 1.2 33.6 1.2 33.6 6.2S14.4 11.2 14.4 6.2Z"/>
+  <path fill="#7D4926" d="M18.4 5.8C18.4 3.8 29.6 3.8 29.6 5.8S18.4 7.8 18.4 5.8Z"/>
+  <g stroke="#B06E38" stroke-width="1.7"><ellipse cx="9" cy="29.6" rx="1.7" ry="2.3"/><ellipse cx="39" cy="29.6" rx="1.7" ry="2.3"/></g>
+  <path fill="#3F6FA3" d="M13.2 34.8C16.6 29.8 24 30 29.2 34L34.8 30.2V39.2L29.2 35.6C24 39.6 16.6 39.8 13.2 34.8Z"/>
+  <path stroke="#FBF3E3" stroke-width="1.1" stroke-linecap="round" d="M19.8 32.4Q21.6 34.8 19.8 37.2M23.4 32.8Q24.8 34.8 23.4 36.8"/>
+  <circle fill="#FBF3E3" cx="16.8" cy="34.1" r=".9"/>
+</g>
+<g id="icon-ryukyu-glass" data-source="okinawa-icons@v0.4.0 icons/color/ryukyu-glass.svg" transform="translate(499 594) scale(1.9167)" fill="none">
+<path fill="#17899B" d="M5 10 C5 1 43 1 43 10 L40 37 C39 47 9 47 8 37Z"/>
+  <path fill="#3F6FA3" d="M7 28 Q24 33 42 18 L40 37 C39 47 9 47 8 37Z"/>
+  <path fill="#BFE0E6" d="M8.5 31 Q22 34 40.5 21 Q25 38 8.8 34Z"/>
+  <path fill="#17899B" d="M10 36 Q22 42 38.5 32 L38 37 Q25 46 10 38Z"/>
+  <ellipse fill="#BFE0E6" cx="24" cy="10" rx="17" ry="4.7"/>
+  <ellipse fill="#3F6FA3" cx="24" cy="10" rx="14" ry="3"/>
+  <path fill="#FFFFFF" d="M9 14 Q10 15 12 15.5 L13 27 L11 26Z"/>
+  <g stroke="#FFFFFF" stroke-width="1.6">
+    <circle cx="19" cy="23" r="3"/><circle cx="28" cy="19" r="1.6"/>
+    <circle cx="31" cy="33" r="2.3"/>
+  </g>
+  <g fill="#BFE0E6">
+    <circle cx="27" cy="24" r="1.3"/><circle cx="34" cy="18" r="1.1"/>
+    <circle cx="16" cy="18" r="1"/><circle cx="23" cy="37" r="1.2"/>
+  </g>
+</g>
+<g id="icon-bingata" data-source="okinawa-icons@v0.4.0 icons/color/bingata.svg" transform="translate(754 594) scale(1.9167)" fill="none">
+<path fill="#3F6FA3" d="M4 4 C18 10 30 -1 44 4 V44 C30 38 18 49 4 44Z"/>
+  <path fill="#F0B23A" d="M6 6 C18 12 31 1 42 6 V41 C30 36 18 47 6 42Z"/>
+  <g stroke="#FBF3E3" stroke-width="1.6" stroke-linejoin="round">
+    <path fill="#17899B" d="M26 37 Q36 38 42 25 Q31 25 26 37Z M29 7 Q33 17 41 15 Q39 7 29 7Z M7 32 Q16 33 17 42 Q8 41 7 32Z"/>
+    <path fill="#DD3C41" d="M18 18 C14 9 28 7 26 17 C35 12 37 28 28 26 C35 33 22 39 22 30 C18 40 8 30 16 26 C6 27 9 13 18 18Z"/>
+  </g>
+  <path fill="#B02A33" d="M22 14 L24 21 L31 20 L25 24 L27 30 L22 26 L17 31 L19 24 L13 21 L20 21Z"/>
+  <circle fill="#FBF3E3" cx="22" cy="23" r="3.5"/>
+  <circle fill="#3F6FA3" cx="22" cy="23" r="2"/>
+  <path d="M27 36 L37 29 M31 9 L37 13 M10 35 L15 40" stroke="#3F6FA3" stroke-width="1.5"/>
+</g>
+<g id="icon-bashofu" data-source="okinawa-icons@v0.4.0 icons/color/bashofu.svg" transform="translate(1009 594) scale(1.9167)" fill="none">
+<path fill="#3E8E4E" d="M24 24Q2 26 4 4Q26 3 24 24Z"/>
+  <path fill="#2C6B3A" d="M4 4Q2 26 24 24Z"/>
+  <path stroke="#BFE0E6" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" d="M11 11 25 25M18 18V11M15 15H10"/>
+  <path fill="#B06E38" d="M25 9H37A7 7 0 0 1 44 16V36H30V16Z"/>
+  <path fill="#C08050" d="M25 9H37Q31 10 30 17L30 35H11L19 16Q21 9 25 9Z"/>
+  <path fill="#C08050" d="M19 16H30V36Q30 42 37 43H10L6 41Z"/>
+  <path fill="#E9C58C" d="M21.3 16Q26 14 30 16V36Q30 39 32 41H11L8.8 40Z"/>
+  <path fill="#B06E38" d="M16 22H30V25H14.5ZM10 34H30V38H8ZM12 30H30V31H11.5Z"/>
+  <path fill="#FBF3E3" d="M21 16 9 40H11L23 16Z"/>
+  <circle fill="#B06E38" cx="37" cy="36" r="7"/>
+  <circle fill="#E9C58C" cx="37" cy="36" r="4"/>
+  <circle fill="#7D4926" cx="37" cy="36" r="2"/>
+</g>
+<g id="icon-yaeyama-minsa" data-source="okinawa-icons@v0.4.0 icons/color/yaeyama-minsa.svg" transform="translate(1264 594) scale(1.9167)" fill="none">
+<rect fill="#3F6FA3" x="3" y="10" width="42" height="28" rx="1"/>
+  <path fill="#F0B23A" d="M3 13H45V15H3ZM3 33H45V35H3Z"/>
+  <path fill="#FBF3E3" d="M8 16h4v4h-4ZM18 16h4v4h-4ZM13.0 22h4v4h-4ZM8 28h4v4h-4ZM18 28h4v4h-4ZM28 18h4v4h-4ZM36 18h4v4h-4ZM28 26h4v4h-4ZM36 26h4v4h-4Z"/>
+  <path fill="#BFE0E6" d="M4 11H44V12H4ZM4 36H44V37H4Z"/>
+</g>
+</g>
+<g id="text">
+<text x="800" y="236" font-family="'BIZ UDPGothic','Yu Gothic','Hiragino Sans','Noto Sans CJK JP',sans-serif" font-size="30" fill="#f3d59a" font-weight="700" text-anchor="middle" letter-spacing="3">地域の工芸を知る　第 1 回</text>
+<text x="806" y="398" font-family="'BIZ UDPMincho','Yu Mincho','Hiragino Mincho ProN','Noto Serif CJK JP',serif" font-size="132" fill="#ffffff" font-weight="700" text-anchor="middle" letter-spacing="12">手しごとの島</text>
+<text x="800" y="492" font-family="'BIZ UDPGothic','Yu Gothic','Hiragino Sans','Noto Sans CJK JP',sans-serif" font-size="33" fill="#ffffff" text-anchor="middle">土、砂、糸、木。身近な素材から生まれる道具と布</text>
+<text x="290" y="730" font-family="'BIZ UDPGothic','Yu Gothic','Hiragino Sans','Noto Sans CJK JP',sans-serif" font-size="25" fill="#153954" font-weight="700" text-anchor="middle">やちむん</text>
+<text x="545" y="730" font-family="'BIZ UDPGothic','Yu Gothic','Hiragino Sans','Noto Sans CJK JP',sans-serif" font-size="25" fill="#153954" font-weight="700" text-anchor="middle">琉球ガラス</text>
+<text x="800" y="730" font-family="'BIZ UDPGothic','Yu Gothic','Hiragino Sans','Noto Sans CJK JP',sans-serif" font-size="25" fill="#153954" font-weight="700" text-anchor="middle">紅型</text>
+<text x="1055" y="730" font-family="'BIZ UDPGothic','Yu Gothic','Hiragino Sans','Noto Sans CJK JP',sans-serif" font-size="25" fill="#153954" font-weight="700" text-anchor="middle">芭蕉布</text>
+<text x="1310" y="730" font-family="'BIZ UDPGothic','Yu Gothic','Hiragino Sans','Noto Sans CJK JP',sans-serif" font-size="25" fill="#153954" font-weight="700" text-anchor="middle">ミンサー織</text>
+<text x="800" y="780" font-family="'BIZ UDPGothic','Yu Gothic','Hiragino Sans','Noto Sans CJK JP',sans-serif" font-size="18" fill="#5d7180" text-anchor="middle">架空の内容で作った見本です</text>
+</g>
+</svg>

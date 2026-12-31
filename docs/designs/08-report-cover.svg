@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="338.667mm" height="190.5mm" viewBox="0 0 1600 900">
+<title>業務報告の表紙</title>
+<defs>
+<pattern id="pattern-indigo-original-125" data-source="okinawa-patterns@v0.4.0 assets/indigo.svg (original)" patternUnits="userSpaceOnUse" width="160" height="160" viewBox="0 0 128 128">
+<rect x="0" y="0" width="128" height="128" fill="#153954"/>
+<rect x="10" y="27" width="4" height="12" fill="#fff7e4"/>
+<rect x="15" y="20" width="4" height="22" fill="#fff7e4"/>
+<rect x="20" y="17" width="4" height="32" fill="#fff7e4"/>
+<rect x="25" y="10" width="4" height="42" fill="#f7b643"/>
+<rect x="30" y="7" width="4" height="52" fill="#f7b643"/>
+<rect x="35" y="10" width="4" height="42" fill="#f7b643"/>
+<rect x="40" y="17" width="4" height="32" fill="#fff7e4"/>
+<rect x="45" y="20" width="4" height="22" fill="#fff7e4"/>
+<rect x="50" y="27" width="4" height="12" fill="#fff7e4"/>
+<rect x="74" y="91" width="4" height="12" fill="#fff7e4"/>
+<rect x="79" y="84" width="4" height="22" fill="#fff7e4"/>
+<rect x="84" y="81" width="4" height="32" fill="#fff7e4"/>
+<rect x="89" y="74" width="4" height="42" fill="#f7b643"/>
+<rect x="94" y="71" width="4" height="52" fill="#f7b643"/>
+<rect x="99" y="74" width="4" height="42" fill="#f7b643"/>
+<rect x="104" y="81" width="4" height="32" fill="#fff7e4"/>
+<rect x="109" y="84" width="4" height="22" fill="#fff7e4"/>
+<rect x="114" y="91" width="4" height="12" fill="#fff7e4"/>
+<rect x="10" y="91" width="4" height="12" fill="#46879b"/>
+<rect x="15" y="84" width="4" height="22" fill="#46879b"/>
+<rect x="20" y="81" width="4" height="32" fill="#46879b"/>
+<rect x="25" y="74" width="4" height="42" fill="#fff7e4"/>
+<rect x="30" y="71" width="4" height="52" fill="#fff7e4"/>
+<rect x="35" y="74" width="4" height="42" fill="#fff7e4"/>
+<rect x="40" y="81" width="4" height="32" fill="#46879b"/>
+<rect x="45" y="84" width="4" height="22" fill="#46879b"/>
+<rect x="50" y="91" width="4" height="12" fill="#46879b"/>
+<rect x="74" y="27" width="4" height="12" fill="#46879b"/>
+<rect x="79" y="20" width="4" height="22" fill="#46879b"/>
+<rect x="84" y="17" width="4" height="32" fill="#46879b"/>
+<rect x="89" y="10" width="4" height="42" fill="#fff7e4"/>
+<rect x="94" y="7" width="4" height="52" fill="#fff7e4"/>
+<rect x="99" y="10" width="4" height="42" fill="#fff7e4"/>
+<rect x="104" y="17" width="4" height="32" fill="#46879b"/>
+<rect x="109" y="20" width="4" height="22" fill="#46879b"/>
+<rect x="114" y="27" width="4" height="12" fill="#46879b"/>
+<rect x="0" y="62" width="128" height="1" fill="#69919b"/>
+<rect x="62" y="0" width="1" height="128" fill="#69919b"/>
+</pattern>
+</defs>
+<g id="background">
+<rect x="0" y="0" width="1600" height="900" fill="#ffffff"/>
+<rect x="1160" y="0" width="440" height="900" fill="#153954"/>
+<rect x="1160" y="0" width="440" height="900" fill="url(#pattern-indigo-original-125)"/>
+</g>
+<g id="panels">
+<rect x="1144" y="0" width="16" height="900" fill="#086e70"/>
+<rect x="120" y="610" width="120" height="6" fill="#086e70"/>
+</g>
+<g id="bands">
+<g id="band-strings" data-source="okinawa-patterns@v0.4.0 assets/strings.svg (light)" transform="translate(120 176) scale(0.6875)">
+<path d="M50 28 Q150 10 250 28 Q150 46 50 28Z M50 28 Q150 19 250 28 Q150 37 50 28Z" fill="none" stroke="#bfe0dd" stroke-width="1.5"/>
+<path d="M530 28 Q630 10 730 28 Q630 46 530 28Z M530 28 Q630 19 730 28 Q630 37 530 28Z" fill="none" stroke="#bfe0dd" stroke-width="1.5"/>
+<path d="M12 28 H948" fill="none" stroke="#aac8da" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M250 48 Q330 32 410 48 Q330 64 250 48Z M250 48 Q330 40 410 48 Q330 56 250 48Z" fill="none" stroke="#bfe0dd" stroke-width="1.5"/>
+<path d="M730 48 Q810 32 890 48 Q810 64 730 48Z M730 48 Q810 40 890 48 Q810 56 730 48Z" fill="none" stroke="#bfe0dd" stroke-width="1.5"/>
+<path d="M12 48 H948" fill="none" stroke="#aac8da" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M420 68 Q480 54 540 68 Q480 82 420 68Z M420 68 Q480 61 540 68 Q480 75 420 68Z" fill="none" stroke="#bfe0dd" stroke-width="1.5"/>
+<path d="M40 68 Q90 56 140 68 Q90 80 40 68Z M40 68 Q90 62 140 68 Q90 74 40 68Z" fill="none" stroke="#bfe0dd" stroke-width="1.5"/>
+<path d="M860 68 Q900 56 940 68 Q900 80 860 68Z M860 68 Q900 62 940 68 Q900 74 860 68Z" fill="none" stroke="#bfe0dd" stroke-width="1.5"/>
+<path d="M12 68 H948" fill="none" stroke="#aac8da" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="translate(150 28)">
+<path d="M0 -14 C5 -7 6 5 0 14 C-6 5 -5 -7 0 -14Z" fill="#e9b2a0"/>
+</g>
+<circle cx="212" cy="48" r="7" fill="#f0d6a0"/>
+<g transform="translate(330 48)">
+<path d="M0 -14 C5 -7 6 5 0 14 C-6 5 -5 -7 0 -14Z" fill="#e9b2a0"/>
+</g>
+<circle cx="392" cy="28" r="7" fill="#f0d6a0"/>
+<circle cx="414" cy="68" r="5" fill="#aac8da"/>
+<g transform="translate(480 68)">
+<path d="M0 -14 C5 -7 6 5 0 14 C-6 5 -5 -7 0 -14Z" fill="#e9b2a0"/>
+</g>
+<g transform="translate(630 28)">
+<path d="M0 -14 C5 -7 6 5 0 14 C-6 5 -5 -7 0 -14Z" fill="#e9b2a0"/>
+</g>
+<circle cx="692" cy="48" r="7" fill="#f0d6a0"/>
+<g transform="translate(810 48)">
+<path d="M0 -14 C5 -7 6 5 0 14 C-6 5 -5 -7 0 -14Z" fill="#e9b2a0"/>
+</g>
+<circle cx="852" cy="28" r="7" fill="#f0d6a0"/>
+<circle cx="900" cy="68" r="5" fill="#aac8da"/>
+<circle cx="90" cy="68" r="5" fill="#aac8da"/>
+<circle cx="560" cy="48" r="5" fill="#aac8da"/>
+</g>
+</g>
+<g id="icons">
+<g id="icon-hana-block" data-source="okinawa-icons@v0.4.0 icons/outline/hana-block.svg" transform="translate(120 88) scale(2.5000)" fill="none" stroke="#086e70" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+<rect x="2.5" y="2.5" width="19" height="19" rx="1"/>
+  <path d="M2.5 12H21.5M12 2.5V21.5M3 3Q11 3 12 12Q3 11 3 3ZM21 3Q13 3 12 12Q21 11 21 3ZM3 21Q11 21 12 12Q3 13 3 21ZM21 21Q13 21 12 12Q21 13 21 21Z"/>
+</g>
+</g>
+<g id="text">
+<text x="200" y="128" font-family="'BIZ UDPGothic','Yu Gothic','Hiragino Sans','Noto Sans CJK JP',sans-serif" font-size="28" fill="#086e70" font-weight="700" letter-spacing="1">しまかぜ町　業務改善チーム</text>
+<text font-family="'BIZ UDPGothic','Yu Gothic','Hiragino Sans','Noto Sans CJK JP',sans-serif" font-size="94" fill="#153954" font-weight="700"><tspan x="116" y="396">窓口の待ち時間を</tspan><tspan x="116" y="532.3">短くする取り組み</tspan></text>
+<text x="120" y="690" font-family="'BIZ UDPGothic','Yu Gothic','Hiragino Sans','Noto Sans CJK JP',sans-serif" font-size="38" fill="#153954" font-weight="700">2026 年度　中間報告</text>
+<text x="120" y="748" font-family="'BIZ UDPGothic','Yu Gothic','Hiragino Sans','Noto Sans CJK JP',sans-serif" font-size="28" fill="#153954">庁内報告会　2026 年 11 月 18 日</text>
+<text x="120" y="840" font-family="'BIZ UDPGothic','Yu Gothic','Hiragino Sans','Noto Sans CJK JP',sans-serif" font-size="19" fill="#5d7180">架空の内容で作った見本です</text>
+</g>
+</svg>
