@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
+<title>三線の調べ</title>
+<!--
+沖縄文様集 スライド背景「三線の調べ」（16:9、文字なし）
+https://github.com/YanTKYS/okinawa-patterns/tree/main/docs/slide-backgrounds
+
+この背景の自作部分は次のMIT Licenseです。コピーを配るときは、この表示を残してください。
+組み込んだ沖縄文様集・沖縄アイコン v0.4.0 の素材（data-source で示した図形）は
+CC0 1.0 のままで、MITには変わりません。
+https://creativecommons.org/publicdomain/zero/1.0/
+
+MIT License
+
+Copyright (c) 2026 YanTKYS
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and
+associated documentation files (the "Software"), to deal in the Software without restriction, including
+without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the
+following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial
+portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT
+LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO
+EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER
+IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE
+USE OR OTHER DEALINGS IN THE SOFTWARE.
+-->
+<g id="ground">
+<rect x="0" y="0" width="1920" height="1080" fill="#fdfcf8"/>
+</g>
+<g id="decoration">
+<g data-source="okinawa-patterns@v0.4.0 assets/strings.svg (light)" transform="translate(735 -6) scale(1.25)">
+<path d="M50 28 Q150 10 250 28 Q150 46 50 28Z M50 28 Q150 19 250 28 Q150 37 50 28Z" fill="none" stroke="#bfe0dd" stroke-width="1.5"/>
+<path d="M530 28 Q630 10 730 28 Q630 46 530 28Z M530 28 Q630 19 730 28 Q630 37 530 28Z" fill="none" stroke="#bfe0dd" stroke-width="1.5"/>
+<path d="M12 28 H948" fill="none" stroke="#aac8da" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M250 48 Q330 32 410 48 Q330 64 250 48Z M250 48 Q330 40 410 48 Q330 56 250 48Z" fill="none" stroke="#bfe0dd" stroke-width="1.5"/>
+<path d="M730 48 Q810 32 890 48 Q810 64 730 48Z M730 48 Q810 40 890 48 Q810 56 730 48Z" fill="none" stroke="#bfe0dd" stroke-width="1.5"/>
+<path d="M12 48 H948" fill="none" stroke="#aac8da" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M420 68 Q480 54 540 68 Q480 82 420 68Z M420 68 Q480 61 540 68 Q480 75 420 68Z" fill="none" stroke="#bfe0dd" stroke-width="1.5"/>
+<path d="M40 68 Q90 56 140 68 Q90 80 40 68Z M40 68 Q90 62 140 68 Q90 74 40 68Z" fill="none" stroke="#bfe0dd" stroke-width="1.5"/>
+<path d="M860 68 Q900 56 940 68 Q900 80 860 68Z M860 68 Q900 62 940 68 Q900 74 860 68Z" fill="none" stroke="#bfe0dd" stroke-width="1.5"/>
+<path d="M12 68 H948" fill="none" stroke="#aac8da" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="translate(150 28)">
+<path d="M0 -14 C5 -7 6 5 0 14 C-6 5 -5 -7 0 -14Z" fill="#e9b2a0"/>
+</g>
+<circle cx="212" cy="48" r="7" fill="#f0d6a0"/>
+<g transform="translate(330 48)">
+<path d="M0 -14 C5 -7 6 5 0 14 C-6 5 -5 -7 0 -14Z" fill="#e9b2a0"/>
+</g>
+<circle cx="392" cy="28" r="7" fill="#f0d6a0"/>
+<circle cx="414" cy="68" r="5" fill="#aac8da"/>
+<g transform="translate(480 68)">
+<path d="M0 -14 C5 -7 6 5 0 14 C-6 5 -5 -7 0 -14Z" fill="#e9b2a0"/>
+</g>
+<g transform="translate(630 28)">
+<path d="M0 -14 C5 -7 6 5 0 14 C-6 5 -5 -7 0 -14Z" fill="#e9b2a0"/>
+</g>
+<circle cx="692" cy="48" r="7" fill="#f0d6a0"/>
+<g transform="translate(810 48)">
+<path d="M0 -14 C5 -7 6 5 0 14 C-6 5 -5 -7 0 -14Z" fill="#e9b2a0"/>
+</g>
+<circle cx="852" cy="28" r="7" fill="#f0d6a0"/>
+<circle cx="900" cy="68" r="5" fill="#aac8da"/>
+<circle cx="90" cy="68" r="5" fill="#aac8da"/>
+<circle cx="560" cy="48" r="5" fill="#aac8da"/>
+</g>
+<rect x="0" y="1064" width="1920" height="4" fill="#aac8da"/>
+<rect x="0" y="1072" width="1920" height="2" fill="#bfe0dd"/>
+</g>
+</svg>
