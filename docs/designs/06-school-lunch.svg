@@ -1,0 +1,482 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="210mm" height="297mm" viewBox="0 0 1050 1485">
+<title>給食だより</title>
+<defs>
+<pattern id="pattern-citrus-light-70" data-source="okinawa-patterns@v0.4.0 assets/citrus.svg (light)" patternUnits="userSpaceOnUse" width="123.2" height="123.2" viewBox="0 0 176 176">
+<rect x="0" y="0" width="176" height="176" fill="#fbfdf3"/>
+<g transform="translate(44 48) rotate(-28)">
+<g transform="rotate(-30) translate(0 -24) scale(0.86)">
+<path d="M0 0 C-13 -9 -16 -32 0 -48 C16 -32 13 -9 0 0Z" fill="#b6d3c3"/>
+<path d="M0 -3 V-38" fill="none" stroke="#e6f1d2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g transform="rotate(30) translate(0 -24) scale(0.72)">
+<path d="M0 0 C-13 -9 -16 -32 0 -48 C16 -32 13 -9 0 0Z" fill="#b6d3c3"/>
+<path d="M0 -3 V-38" fill="none" stroke="#e6f1d2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<circle cx="0" cy="0" r="27" fill="#cbe2bd"/>
+<path d="M-17 -6 A18 18 0 0 1 -4 -18" fill="none" stroke="#e6f1d2" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="0" cy="-24" r="4" fill="#b6d3c3"/>
+<circle cx="8" cy="-8" r="1.5" fill="#e6f1d2"/>
+<circle cx="14" cy="4" r="1.5" fill="#e6f1d2"/>
+<circle cx="3" cy="6" r="1.5" fill="#e6f1d2"/>
+<circle cx="-8" cy="10" r="1.5" fill="#e6f1d2"/>
+<circle cx="6" cy="17" r="1.5" fill="#e6f1d2"/>
+<circle cx="-14" cy="4" r="1.5" fill="#e6f1d2"/>
+</g>
+<g transform="translate(220 48) rotate(-28)">
+<g transform="rotate(-30) translate(0 -24) scale(0.86)">
+<path d="M0 0 C-13 -9 -16 -32 0 -48 C16 -32 13 -9 0 0Z" fill="#b6d3c3"/>
+<path d="M0 -3 V-38" fill="none" stroke="#e6f1d2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g transform="rotate(30) translate(0 -24) scale(0.72)">
+<path d="M0 0 C-13 -9 -16 -32 0 -48 C16 -32 13 -9 0 0Z" fill="#b6d3c3"/>
+<path d="M0 -3 V-38" fill="none" stroke="#e6f1d2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<circle cx="0" cy="0" r="27" fill="#cbe2bd"/>
+<path d="M-17 -6 A18 18 0 0 1 -4 -18" fill="none" stroke="#e6f1d2" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="0" cy="-24" r="4" fill="#b6d3c3"/>
+<circle cx="8" cy="-8" r="1.5" fill="#e6f1d2"/>
+<circle cx="14" cy="4" r="1.5" fill="#e6f1d2"/>
+<circle cx="3" cy="6" r="1.5" fill="#e6f1d2"/>
+<circle cx="-8" cy="10" r="1.5" fill="#e6f1d2"/>
+<circle cx="6" cy="17" r="1.5" fill="#e6f1d2"/>
+<circle cx="-14" cy="4" r="1.5" fill="#e6f1d2"/>
+</g>
+<g transform="translate(44 224) rotate(-28)">
+<g transform="rotate(-30) translate(0 -24) scale(0.86)">
+<path d="M0 0 C-13 -9 -16 -32 0 -48 C16 -32 13 -9 0 0Z" fill="#b6d3c3"/>
+<path d="M0 -3 V-38" fill="none" stroke="#e6f1d2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g transform="rotate(30) translate(0 -24) scale(0.72)">
+<path d="M0 0 C-13 -9 -16 -32 0 -48 C16 -32 13 -9 0 0Z" fill="#b6d3c3"/>
+<path d="M0 -3 V-38" fill="none" stroke="#e6f1d2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<circle cx="0" cy="0" r="27" fill="#cbe2bd"/>
+<path d="M-17 -6 A18 18 0 0 1 -4 -18" fill="none" stroke="#e6f1d2" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="0" cy="-24" r="4" fill="#b6d3c3"/>
+<circle cx="8" cy="-8" r="1.5" fill="#e6f1d2"/>
+<circle cx="14" cy="4" r="1.5" fill="#e6f1d2"/>
+<circle cx="3" cy="6" r="1.5" fill="#e6f1d2"/>
+<circle cx="-8" cy="10" r="1.5" fill="#e6f1d2"/>
+<circle cx="6" cy="17" r="1.5" fill="#e6f1d2"/>
+<circle cx="-14" cy="4" r="1.5" fill="#e6f1d2"/>
+</g>
+<g transform="translate(220 224) rotate(-28)">
+<g transform="rotate(-30) translate(0 -24) scale(0.86)">
+<path d="M0 0 C-13 -9 -16 -32 0 -48 C16 -32 13 -9 0 0Z" fill="#b6d3c3"/>
+<path d="M0 -3 V-38" fill="none" stroke="#e6f1d2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g transform="rotate(30) translate(0 -24) scale(0.72)">
+<path d="M0 0 C-13 -9 -16 -32 0 -48 C16 -32 13 -9 0 0Z" fill="#b6d3c3"/>
+<path d="M0 -3 V-38" fill="none" stroke="#e6f1d2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<circle cx="0" cy="0" r="27" fill="#cbe2bd"/>
+<path d="M-17 -6 A18 18 0 0 1 -4 -18" fill="none" stroke="#e6f1d2" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="0" cy="-24" r="4" fill="#b6d3c3"/>
+<circle cx="8" cy="-8" r="1.5" fill="#e6f1d2"/>
+<circle cx="14" cy="4" r="1.5" fill="#e6f1d2"/>
+<circle cx="3" cy="6" r="1.5" fill="#e6f1d2"/>
+<circle cx="-8" cy="10" r="1.5" fill="#e6f1d2"/>
+<circle cx="6" cy="17" r="1.5" fill="#e6f1d2"/>
+<circle cx="-14" cy="4" r="1.5" fill="#e6f1d2"/>
+</g>
+<g transform="translate(-44 -40) rotate(152)">
+<g transform="rotate(-30) translate(0 -24) scale(0.86)">
+<path d="M0 0 C-13 -9 -16 -32 0 -48 C16 -32 13 -9 0 0Z" fill="#b6d3c3"/>
+<path d="M0 -3 V-38" fill="none" stroke="#e6f1d2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g transform="rotate(30) translate(0 -24) scale(0.72)">
+<path d="M0 0 C-13 -9 -16 -32 0 -48 C16 -32 13 -9 0 0Z" fill="#b6d3c3"/>
+<path d="M0 -3 V-38" fill="none" stroke="#e6f1d2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<circle cx="0" cy="0" r="27" fill="#cbe2bd"/>
+<path d="M-17 -6 A18 18 0 0 1 -4 -18" fill="none" stroke="#e6f1d2" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="0" cy="-24" r="4" fill="#b6d3c3"/>
+<circle cx="8" cy="-8" r="1.5" fill="#e6f1d2"/>
+<circle cx="14" cy="4" r="1.5" fill="#e6f1d2"/>
+<circle cx="3" cy="6" r="1.5" fill="#e6f1d2"/>
+<circle cx="-8" cy="10" r="1.5" fill="#e6f1d2"/>
+<circle cx="6" cy="17" r="1.5" fill="#e6f1d2"/>
+<circle cx="-14" cy="4" r="1.5" fill="#e6f1d2"/>
+</g>
+<g transform="translate(132 -40) rotate(152)">
+<g transform="rotate(-30) translate(0 -24) scale(0.86)">
+<path d="M0 0 C-13 -9 -16 -32 0 -48 C16 -32 13 -9 0 0Z" fill="#b6d3c3"/>
+<path d="M0 -3 V-38" fill="none" stroke="#e6f1d2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g transform="rotate(30) translate(0 -24) scale(0.72)">
+<path d="M0 0 C-13 -9 -16 -32 0 -48 C16 -32 13 -9 0 0Z" fill="#b6d3c3"/>
+<path d="M0 -3 V-38" fill="none" stroke="#e6f1d2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<circle cx="0" cy="0" r="27" fill="#cbe2bd"/>
+<path d="M-17 -6 A18 18 0 0 1 -4 -18" fill="none" stroke="#e6f1d2" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="0" cy="-24" r="4" fill="#b6d3c3"/>
+<circle cx="8" cy="-8" r="1.5" fill="#e6f1d2"/>
+<circle cx="14" cy="4" r="1.5" fill="#e6f1d2"/>
+<circle cx="3" cy="6" r="1.5" fill="#e6f1d2"/>
+<circle cx="-8" cy="10" r="1.5" fill="#e6f1d2"/>
+<circle cx="6" cy="17" r="1.5" fill="#e6f1d2"/>
+<circle cx="-14" cy="4" r="1.5" fill="#e6f1d2"/>
+</g>
+<g transform="translate(-44 136) rotate(152)">
+<g transform="rotate(-30) translate(0 -24) scale(0.86)">
+<path d="M0 0 C-13 -9 -16 -32 0 -48 C16 -32 13 -9 0 0Z" fill="#b6d3c3"/>
+<path d="M0 -3 V-38" fill="none" stroke="#e6f1d2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g transform="rotate(30) translate(0 -24) scale(0.72)">
+<path d="M0 0 C-13 -9 -16 -32 0 -48 C16 -32 13 -9 0 0Z" fill="#b6d3c3"/>
+<path d="M0 -3 V-38" fill="none" stroke="#e6f1d2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<circle cx="0" cy="0" r="27" fill="#cbe2bd"/>
+<path d="M-17 -6 A18 18 0 0 1 -4 -18" fill="none" stroke="#e6f1d2" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="0" cy="-24" r="4" fill="#b6d3c3"/>
+<circle cx="8" cy="-8" r="1.5" fill="#e6f1d2"/>
+<circle cx="14" cy="4" r="1.5" fill="#e6f1d2"/>
+<circle cx="3" cy="6" r="1.5" fill="#e6f1d2"/>
+<circle cx="-8" cy="10" r="1.5" fill="#e6f1d2"/>
+<circle cx="6" cy="17" r="1.5" fill="#e6f1d2"/>
+<circle cx="-14" cy="4" r="1.5" fill="#e6f1d2"/>
+</g>
+<g transform="translate(132 136) rotate(152)">
+<g transform="rotate(-30) translate(0 -24) scale(0.86)">
+<path d="M0 0 C-13 -9 -16 -32 0 -48 C16 -32 13 -9 0 0Z" fill="#b6d3c3"/>
+<path d="M0 -3 V-38" fill="none" stroke="#e6f1d2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g transform="rotate(30) translate(0 -24) scale(0.72)">
+<path d="M0 0 C-13 -9 -16 -32 0 -48 C16 -32 13 -9 0 0Z" fill="#b6d3c3"/>
+<path d="M0 -3 V-38" fill="none" stroke="#e6f1d2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<circle cx="0" cy="0" r="27" fill="#cbe2bd"/>
+<path d="M-17 -6 A18 18 0 0 1 -4 -18" fill="none" stroke="#e6f1d2" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="0" cy="-24" r="4" fill="#b6d3c3"/>
+<circle cx="8" cy="-8" r="1.5" fill="#e6f1d2"/>
+<circle cx="14" cy="4" r="1.5" fill="#e6f1d2"/>
+<circle cx="3" cy="6" r="1.5" fill="#e6f1d2"/>
+<circle cx="-8" cy="10" r="1.5" fill="#e6f1d2"/>
+<circle cx="6" cy="17" r="1.5" fill="#e6f1d2"/>
+<circle cx="-14" cy="4" r="1.5" fill="#e6f1d2"/>
+</g>
+<g transform="translate(132 44) rotate(10)">
+<circle cx="0" cy="0" r="30" fill="#d3e6b8"/>
+<circle cx="0" cy="0" r="26" fill="#fffffa"/>
+<path d="M4.7 1.7 L20 1.4 Q23.5 8.6 16.2 11.8Z M2.5 4.3 L14.4 13.9 Q12.5 21.7 4.8 19.4Z M-0.9 4.9 L2.1 19.9 Q-4.3 24.6 -8.8 18Z M-3.8 3.2 L-11.2 16.6 Q-19.2 16.1 -18.3 8.1Z M-5 0 L-19.2 5.5 Q-25 0 -19.2 -5.5Z M-3.8 -3.2 L-18.3 -8.1 Q-19.2 -16.1 -11.2 -16.6Z M-0.9 -4.9 L-8.8 -18 Q-4.3 -24.6 2.1 -19.9Z M2.5 -4.3 L4.8 -19.4 Q12.5 -21.7 14.4 -13.9Z M4.7 -1.7 L16.2 -11.8 Q23.5 -8.6 20 -1.4Z" fill="#f8e6b0" stroke="#f8e6b0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g transform="translate(44 132) rotate(30)">
+<circle cx="0" cy="0" r="30" fill="#d3e6b8"/>
+<circle cx="0" cy="0" r="26" fill="#fffffa"/>
+<path d="M4.7 1.7 L20 1.4 Q23.5 8.6 16.2 11.8Z M2.5 4.3 L14.4 13.9 Q12.5 21.7 4.8 19.4Z M-0.9 4.9 L2.1 19.9 Q-4.3 24.6 -8.8 18Z M-3.8 3.2 L-11.2 16.6 Q-19.2 16.1 -18.3 8.1Z M-5 0 L-19.2 5.5 Q-25 0 -19.2 -5.5Z M-3.8 -3.2 L-18.3 -8.1 Q-19.2 -16.1 -11.2 -16.6Z M-0.9 -4.9 L-8.8 -18 Q-4.3 -24.6 2.1 -19.9Z M2.5 -4.3 L4.8 -19.4 Q12.5 -21.7 14.4 -13.9Z M4.7 -1.7 L16.2 -11.8 Q23.5 -8.6 20 -1.4Z" fill="#f8e6b0" stroke="#f8e6b0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g transform="translate(88 4) rotate(12)">
+<g transform="rotate(0)">
+<path d="M0 0 C-7 -4 -7 -14 0 -17 C7 -14 7 -4 0 0Z" fill="#fefefe" stroke="#e6f1d2" stroke-width="1.4"/>
+</g>
+<g transform="rotate(72)">
+<path d="M0 0 C-7 -4 -7 -14 0 -17 C7 -14 7 -4 0 0Z" fill="#fefefe" stroke="#e6f1d2" stroke-width="1.4"/>
+</g>
+<g transform="rotate(144)">
+<path d="M0 0 C-7 -4 -7 -14 0 -17 C7 -14 7 -4 0 0Z" fill="#fefefe" stroke="#e6f1d2" stroke-width="1.4"/>
+</g>
+<g transform="rotate(216)">
+<path d="M0 0 C-7 -4 -7 -14 0 -17 C7 -14 7 -4 0 0Z" fill="#fefefe" stroke="#e6f1d2" stroke-width="1.4"/>
+</g>
+<g transform="rotate(288)">
+<path d="M0 0 C-7 -4 -7 -14 0 -17 C7 -14 7 -4 0 0Z" fill="#fefefe" stroke="#e6f1d2" stroke-width="1.4"/>
+</g>
+<circle cx="0" cy="0" r="3.4" fill="#f8e6b0"/>
+</g>
+<g transform="translate(88 180) rotate(12)">
+<g transform="rotate(0)">
+<path d="M0 0 C-7 -4 -7 -14 0 -17 C7 -14 7 -4 0 0Z" fill="#fefefe" stroke="#e6f1d2" stroke-width="1.4"/>
+</g>
+<g transform="rotate(72)">
+<path d="M0 0 C-7 -4 -7 -14 0 -17 C7 -14 7 -4 0 0Z" fill="#fefefe" stroke="#e6f1d2" stroke-width="1.4"/>
+</g>
+<g transform="rotate(144)">
+<path d="M0 0 C-7 -4 -7 -14 0 -17 C7 -14 7 -4 0 0Z" fill="#fefefe" stroke="#e6f1d2" stroke-width="1.4"/>
+</g>
+<g transform="rotate(216)">
+<path d="M0 0 C-7 -4 -7 -14 0 -17 C7 -14 7 -4 0 0Z" fill="#fefefe" stroke="#e6f1d2" stroke-width="1.4"/>
+</g>
+<g transform="rotate(288)">
+<path d="M0 0 C-7 -4 -7 -14 0 -17 C7 -14 7 -4 0 0Z" fill="#fefefe" stroke="#e6f1d2" stroke-width="1.4"/>
+</g>
+<circle cx="0" cy="0" r="3.4" fill="#f8e6b0"/>
+</g>
+<g transform="translate(0 92) rotate(12)">
+<g transform="rotate(0)">
+<path d="M0 0 C-7 -4 -7 -14 0 -17 C7 -14 7 -4 0 0Z" fill="#fefefe" stroke="#e6f1d2" stroke-width="1.4"/>
+</g>
+<g transform="rotate(72)">
+<path d="M0 0 C-7 -4 -7 -14 0 -17 C7 -14 7 -4 0 0Z" fill="#fefefe" stroke="#e6f1d2" stroke-width="1.4"/>
+</g>
+<g transform="rotate(144)">
+<path d="M0 0 C-7 -4 -7 -14 0 -17 C7 -14 7 -4 0 0Z" fill="#fefefe" stroke="#e6f1d2" stroke-width="1.4"/>
+</g>
+<g transform="rotate(216)">
+<path d="M0 0 C-7 -4 -7 -14 0 -17 C7 -14 7 -4 0 0Z" fill="#fefefe" stroke="#e6f1d2" stroke-width="1.4"/>
+</g>
+<g transform="rotate(288)">
+<path d="M0 0 C-7 -4 -7 -14 0 -17 C7 -14 7 -4 0 0Z" fill="#fefefe" stroke="#e6f1d2" stroke-width="1.4"/>
+</g>
+<circle cx="0" cy="0" r="3.4" fill="#f8e6b0"/>
+</g>
+<g transform="translate(176 92) rotate(12)">
+<g transform="rotate(0)">
+<path d="M0 0 C-7 -4 -7 -14 0 -17 C7 -14 7 -4 0 0Z" fill="#fefefe" stroke="#e6f1d2" stroke-width="1.4"/>
+</g>
+<g transform="rotate(72)">
+<path d="M0 0 C-7 -4 -7 -14 0 -17 C7 -14 7 -4 0 0Z" fill="#fefefe" stroke="#e6f1d2" stroke-width="1.4"/>
+</g>
+<g transform="rotate(144)">
+<path d="M0 0 C-7 -4 -7 -14 0 -17 C7 -14 7 -4 0 0Z" fill="#fefefe" stroke="#e6f1d2" stroke-width="1.4"/>
+</g>
+<g transform="rotate(216)">
+<path d="M0 0 C-7 -4 -7 -14 0 -17 C7 -14 7 -4 0 0Z" fill="#fefefe" stroke="#e6f1d2" stroke-width="1.4"/>
+</g>
+<g transform="rotate(288)">
+<path d="M0 0 C-7 -4 -7 -14 0 -17 C7 -14 7 -4 0 0Z" fill="#fefefe" stroke="#e6f1d2" stroke-width="1.4"/>
+</g>
+<circle cx="0" cy="0" r="3.4" fill="#f8e6b0"/>
+</g>
+<g transform="translate(88 90)">
+<circle cx="0" cy="0" r="5" fill="#d3e6b8"/>
+</g>
+<g transform="translate(90 74)">
+<circle cx="0" cy="0" r="3" fill="#d3e6b8"/>
+</g>
+</pattern>
+</defs>
+<g id="background">
+<rect x="0" y="0" width="1050" height="1485" fill="#fffdf8"/>
+<rect x="0" y="1330" width="1050" height="155" fill="#fbfdf3"/>
+<rect x="0" y="1330" width="1050" height="155" fill="url(#pattern-citrus-light-70)"/>
+</g>
+<g id="bands">
+<g id="band-market" data-source="okinawa-patterns@v0.4.0 assets/market.svg (original)" transform="translate(75 58) scale(0.9375)">
+<path d="M12 90 H948" fill="none" stroke="#96694a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M12 6h39v13a19.5 11 0 0 1 -39 0Z M90 6h39v13a19.5 11 0 0 1 -39 0Z M168 6h39v13a19.5 11 0 0 1 -39 0Z M246 6h39v13a19.5 11 0 0 1 -39 0Z M324 6h39v13a19.5 11 0 0 1 -39 0Z M402 6h39v13a19.5 11 0 0 1 -39 0Z M480 6h39v13a19.5 11 0 0 1 -39 0Z M558 6h39v13a19.5 11 0 0 1 -39 0Z M636 6h39v13a19.5 11 0 0 1 -39 0Z M714 6h39v13a19.5 11 0 0 1 -39 0Z M792 6h39v13a19.5 11 0 0 1 -39 0Z M870 6h39v13a19.5 11 0 0 1 -39 0Z" fill="#d4553f" stroke="#d4553f" stroke-width="1.4"/>
+<path d="M51 6h39v13a19.5 11 0 0 1 -39 0Z M129 6h39v13a19.5 11 0 0 1 -39 0Z M207 6h39v13a19.5 11 0 0 1 -39 0Z M285 6h39v13a19.5 11 0 0 1 -39 0Z M363 6h39v13a19.5 11 0 0 1 -39 0Z M441 6h39v13a19.5 11 0 0 1 -39 0Z M519 6h39v13a19.5 11 0 0 1 -39 0Z M597 6h39v13a19.5 11 0 0 1 -39 0Z M675 6h39v13a19.5 11 0 0 1 -39 0Z M753 6h39v13a19.5 11 0 0 1 -39 0Z M831 6h39v13a19.5 11 0 0 1 -39 0Z M909 6h39v13a19.5 11 0 0 1 -39 0Z" fill="#fff5dd" stroke="#d4553f" stroke-width="1.4"/>
+<g transform="translate(36 87)">
+<g transform="translate(0 -36) rotate(-42)">
+<path d="M-4 2 Q-5 -7 0 -14 Q5 -7 4 2Z" fill="#2f6b4a"/>
+</g>
+<g transform="translate(0 -36) rotate(42)">
+<path d="M-4 2 Q-5 -7 0 -14 Q5 -7 4 2Z" fill="#2f6b4a"/>
+</g>
+<g transform="translate(0 -36) rotate(-20)">
+<path d="M-4 2 Q-5 -9 0 -18 Q5 -9 4 2Z" fill="#2f6b4a"/>
+</g>
+<g transform="translate(0 -36) rotate(20)">
+<path d="M-4 2 Q-5 -9 0 -18 Q5 -9 4 2Z" fill="#2f6b4a"/>
+</g>
+<g transform="translate(0 -36) rotate(0)">
+<path d="M-4 2 Q-5 -10 0 -20 Q5 -10 4 2Z" fill="#6aa84f"/>
+</g>
+<path d="M0 -38 C12 -38 15 -28 15 -18 C15 -6 10 0 0 0 C-10 0 -15 -6 -15 -18 C-15 -28 -12 -38 0 -38Z" fill="#f3c044"/>
+<path d="M-13 -26 L4 -1 M-8 -35 L13 -8 M1 -38 L15 -20 M13 -26 L-4 -1 M8 -35 L-13 -8 M-1 -38 L-15 -20" fill="none" stroke="#e58a35" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g transform="translate(90 87)">
+<g transform="translate(0 -13) rotate(-12)">
+<path d="M-29 2 C-26 -10 -10 -14 4 -12 C18 -11 28 -4 31 1 C26 10 12 13 -2 12 C-16 12 -26 9 -29 2Z" fill="#6aa84f"/>
+<path d="M-29 2 Q-34 0 -36 -5" fill="none" stroke="#2f6b4a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-18 -3h.1 M-9 -6h.1 M0 -7h.1 M9 -6h.1 M18 -3h.1 M-14 3h.1 M-5 1h.1 M4 0h.1 M13 1h.1 M22 2h.1 M-9 7h.1 M0 7h.1 M9 7h.1" fill="none" stroke="#fff5dd" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</g>
+<g transform="translate(154 87)">
+<path d="M-24 -25a9 9 0 1 0 18 0a9 9 0 1 0 -18 0 M-9 -29a9 9 0 1 0 18 0a9 9 0 1 0 -18 0 M6 -25a9 9 0 1 0 18 0a9 9 0 1 0 -18 0" fill="#6aa84f"/>
+<path d="M-17 -19a9 9 0 1 0 18 0a9 9 0 1 0 -18 0 M-1 -19a9 9 0 1 0 18 0a9 9 0 1 0 -18 0" fill="#f3c044"/>
+<path d="M-19 -29q2 -3 5 -3 M-4 -33q2 -3 5 -3 M11 -29q2 -3 5 -3" fill="none" stroke="#fff5dd" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-28 -19 H28 L22 0 H-22Z" fill="#96694a"/>
+<path d="M-25 -10 H25 M-14 -18 L-11 -1 M0 -18 V-1 M14 -18 L11 -1" fill="none" stroke="#fff5dd" stroke-width="1.8"/>
+</g>
+<g transform="translate(230 87)">
+<g transform="translate(-20 -4)">
+<g transform="translate(0 -6) rotate(-78)">
+<path d="M-5 0 Q-9 -14 -6 -24 M0 0 Q0 -14 0 -27 M5 0 Q9 -14 6 -24" fill="none" stroke="#6aa84f" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-7 -2 Q0 -7 7 -2 Q5 16 0 40 Q-5 16 -7 -2Z" fill="#f3c044"/>
+<path d="M-5 6 h5 M4 13 h-4 M-3 20 h3" fill="none" stroke="#e58a35" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</g>
+<g transform="translate(-16 -16)">
+<g transform="translate(0 -6) rotate(-84)">
+<path d="M-5 0 Q-9 -14 -6 -24 M0 0 Q0 -14 0 -27 M5 0 Q9 -14 6 -24" fill="none" stroke="#6aa84f" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-7 -2 Q0 -7 7 -2 Q5 16 0 40 Q-5 16 -7 -2Z" fill="#f3c044"/>
+<path d="M-5 6 h5 M4 13 h-4 M-3 20 h3" fill="none" stroke="#e58a35" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</g>
+</g>
+<g transform="translate(280 87)">
+<path d="M-16 -9 C-18 -26 -4 -37 9 -31 C22 -25 22 -6 9 -1 C-2 2 -14 1 -16 -9Z" fill="#d4553f"/>
+<path d="M-12 -5 C-14 -1 0 2 9 -1 C18 -5 22 -14 19 -21 C15 -10 2 -4 -12 -5Z" fill="#e58a35"/>
+<path d="M7 -31 Q8 -38 13 -40" fill="none" stroke="#96694a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="translate(12 -37) rotate(62)">
+<path d="M-4 2 Q-5 -10 0 -20 Q5 -10 4 2Z" fill="#2f6b4a"/>
+</g>
+<path d="M-9 -17 Q-7 -24 -1 -27" fill="none" stroke="#fff5dd" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g transform="translate(330 87)">
+<path d="M0 -30 C24 -34 34 -22 31 -12 C28 0 14 1 0 0 C-14 1 -28 0 -31 -12 C-34 -22 -24 -34 0 -30Z" fill="#2f6b4a"/>
+<path d="M-11 -30 Q-20 -15 -11 -1 M11 -30 Q20 -15 11 -1 M0 -30 V0" fill="none" stroke="#6aa84f" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-3 -29 Q-3 -37 3 -41 L7 -38 Q3 -35 4 -29Z" fill="#96694a"/>
+</g>
+<g transform="translate(386 87)">
+<path d="M-24 -28 C-24 -8 -6 2 16 -2 C18 -3 18 -7 15 -8 C0 -8 -12 -16 -16 -31Z" fill="#f3c044"/>
+<path d="M-18 -32 C-14 -16 0 -10 20 -13 C23 -14 22 -18 19 -19 C4 -19 -6 -24 -11 -34Z" fill="#f3c044" stroke="#e58a35" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-25 -28 L-22 -37 L-11 -38 L-10 -33Z" fill="#96694a"/>
+</g>
+<g transform="translate(436 87)">
+<g transform="translate(2 -13) rotate(72)">
+<path d="M-7 -24 C-13 -8 -16 8 -10 20 C-5 28 7 28 11 20 C16 8 11 -8 6 -24Z" fill="#7b4a7d"/>
+<path d="M-9 -18 L-11 -27 L-4 -25 L0 -31 L4 -25 L10 -27 L8 -18 L3 -21 L0 -16 L-3 -21Z" fill="#6aa84f"/>
+<path d="M0 -28 V-36" fill="none" stroke="#2f6b4a" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-6 -4 Q-9 8 -5 16" fill="none" stroke="#fff5dd" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</g>
+<g transform="translate(504 87)">
+<g transform="translate(0 -36) rotate(-42)">
+<path d="M-4 2 Q-5 -7 0 -14 Q5 -7 4 2Z" fill="#2f6b4a"/>
+</g>
+<g transform="translate(0 -36) rotate(42)">
+<path d="M-4 2 Q-5 -7 0 -14 Q5 -7 4 2Z" fill="#2f6b4a"/>
+</g>
+<g transform="translate(0 -36) rotate(-20)">
+<path d="M-4 2 Q-5 -9 0 -18 Q5 -9 4 2Z" fill="#2f6b4a"/>
+</g>
+<g transform="translate(0 -36) rotate(20)">
+<path d="M-4 2 Q-5 -9 0 -18 Q5 -9 4 2Z" fill="#2f6b4a"/>
+</g>
+<g transform="translate(0 -36) rotate(0)">
+<path d="M-4 2 Q-5 -10 0 -20 Q5 -10 4 2Z" fill="#6aa84f"/>
+</g>
+<path d="M0 -38 C12 -38 15 -28 15 -18 C15 -6 10 0 0 0 C-10 0 -15 -6 -15 -18 C-15 -28 -12 -38 0 -38Z" fill="#f3c044"/>
+<path d="M-13 -26 L4 -1 M-8 -35 L13 -8 M1 -38 L15 -20 M13 -26 L-4 -1 M8 -35 L-13 -8 M-1 -38 L-15 -20" fill="none" stroke="#e58a35" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g transform="translate(558 87)">
+<g transform="translate(0 -13) rotate(-12)">
+<path d="M-29 2 C-26 -10 -10 -14 4 -12 C18 -11 28 -4 31 1 C26 10 12 13 -2 12 C-16 12 -26 9 -29 2Z" fill="#6aa84f"/>
+<path d="M-29 2 Q-34 0 -36 -5" fill="none" stroke="#2f6b4a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-18 -3h.1 M-9 -6h.1 M0 -7h.1 M9 -6h.1 M18 -3h.1 M-14 3h.1 M-5 1h.1 M4 0h.1 M13 1h.1 M22 2h.1 M-9 7h.1 M0 7h.1 M9 7h.1" fill="none" stroke="#fff5dd" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</g>
+<g transform="translate(622 87)">
+<path d="M-24 -25a9 9 0 1 0 18 0a9 9 0 1 0 -18 0 M-9 -29a9 9 0 1 0 18 0a9 9 0 1 0 -18 0 M6 -25a9 9 0 1 0 18 0a9 9 0 1 0 -18 0" fill="#6aa84f"/>
+<path d="M-17 -19a9 9 0 1 0 18 0a9 9 0 1 0 -18 0 M-1 -19a9 9 0 1 0 18 0a9 9 0 1 0 -18 0" fill="#f3c044"/>
+<path d="M-19 -29q2 -3 5 -3 M-4 -33q2 -3 5 -3 M11 -29q2 -3 5 -3" fill="none" stroke="#fff5dd" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-28 -19 H28 L22 0 H-22Z" fill="#96694a"/>
+<path d="M-25 -10 H25 M-14 -18 L-11 -1 M0 -18 V-1 M14 -18 L11 -1" fill="none" stroke="#fff5dd" stroke-width="1.8"/>
+</g>
+<g transform="translate(698 87)">
+<g transform="translate(-20 -4)">
+<g transform="translate(0 -6) rotate(-78)">
+<path d="M-5 0 Q-9 -14 -6 -24 M0 0 Q0 -14 0 -27 M5 0 Q9 -14 6 -24" fill="none" stroke="#6aa84f" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-7 -2 Q0 -7 7 -2 Q5 16 0 40 Q-5 16 -7 -2Z" fill="#f3c044"/>
+<path d="M-5 6 h5 M4 13 h-4 M-3 20 h3" fill="none" stroke="#e58a35" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</g>
+<g transform="translate(-16 -16)">
+<g transform="translate(0 -6) rotate(-84)">
+<path d="M-5 0 Q-9 -14 -6 -24 M0 0 Q0 -14 0 -27 M5 0 Q9 -14 6 -24" fill="none" stroke="#6aa84f" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-7 -2 Q0 -7 7 -2 Q5 16 0 40 Q-5 16 -7 -2Z" fill="#f3c044"/>
+<path d="M-5 6 h5 M4 13 h-4 M-3 20 h3" fill="none" stroke="#e58a35" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</g>
+</g>
+<g transform="translate(748 87)">
+<path d="M-16 -9 C-18 -26 -4 -37 9 -31 C22 -25 22 -6 9 -1 C-2 2 -14 1 -16 -9Z" fill="#d4553f"/>
+<path d="M-12 -5 C-14 -1 0 2 9 -1 C18 -5 22 -14 19 -21 C15 -10 2 -4 -12 -5Z" fill="#e58a35"/>
+<path d="M7 -31 Q8 -38 13 -40" fill="none" stroke="#96694a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="translate(12 -37) rotate(62)">
+<path d="M-4 2 Q-5 -10 0 -20 Q5 -10 4 2Z" fill="#2f6b4a"/>
+</g>
+<path d="M-9 -17 Q-7 -24 -1 -27" fill="none" stroke="#fff5dd" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g transform="translate(798 87)">
+<path d="M0 -30 C24 -34 34 -22 31 -12 C28 0 14 1 0 0 C-14 1 -28 0 -31 -12 C-34 -22 -24 -34 0 -30Z" fill="#2f6b4a"/>
+<path d="M-11 -30 Q-20 -15 -11 -1 M11 -30 Q20 -15 11 -1 M0 -30 V0" fill="none" stroke="#6aa84f" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-3 -29 Q-3 -37 3 -41 L7 -38 Q3 -35 4 -29Z" fill="#96694a"/>
+</g>
+<g transform="translate(854 87)">
+<path d="M-24 -28 C-24 -8 -6 2 16 -2 C18 -3 18 -7 15 -8 C0 -8 -12 -16 -16 -31Z" fill="#f3c044"/>
+<path d="M-18 -32 C-14 -16 0 -10 20 -13 C23 -14 22 -18 19 -19 C4 -19 -6 -24 -11 -34Z" fill="#f3c044" stroke="#e58a35" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-25 -28 L-22 -37 L-11 -38 L-10 -33Z" fill="#96694a"/>
+</g>
+<g transform="translate(904 87)">
+<g transform="translate(2 -13) rotate(72)">
+<path d="M-7 -24 C-13 -8 -16 8 -10 20 C-5 28 7 28 11 20 C16 8 11 -8 6 -24Z" fill="#7b4a7d"/>
+<path d="M-9 -18 L-11 -27 L-4 -25 L0 -31 L4 -25 L10 -27 L8 -18 L3 -21 L0 -16 L-3 -21Z" fill="#6aa84f"/>
+<path d="M0 -28 V-36" fill="none" stroke="#2f6b4a" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-6 -4 Q-9 8 -5 16" fill="none" stroke="#fff5dd" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</g>
+</g>
+</g>
+<g id="panels">
+<rect x="75" y="428" width="900" height="56" fill="#086e70"/>
+<rect x="75" y="484" width="900" height="78" fill="#ffffff"/>
+<rect x="75" y="562" width="900" height="78" fill="#eef6f2"/>
+<rect x="75" y="640" width="900" height="78" fill="#ffffff"/>
+<rect x="75" y="718" width="900" height="78" fill="#eef6f2"/>
+<rect x="75" y="796" width="900" height="78" fill="#ffffff"/>
+<rect x="75" y="428" width="900" height="446" fill="none" stroke="#086e70" stroke-width="3"/>
+<rect x="75" y="922" width="436" height="340" fill="#ffffff" rx="10" stroke="#c9dccf" stroke-width="3"/>
+<rect x="539" y="922" width="436" height="340" fill="#ffffff" rx="10" stroke="#c9dccf" stroke-width="3"/>
+</g>
+<g id="icons">
+<g id="icon-sugarcane" data-source="okinawa-icons@v0.4.0 icons/color/sugarcane.svg" transform="translate(110 954) scale(2.1667)" fill="none">
+<path fill="#3E8E4E" d="M23 23 Q18 11 4 16 Q12 5 24 13 Q25 4 37 2 Q30 10 29 20
+    Q36 9 46 15 Q36 16 32 26Z"/>
+  <path fill="#2C6B3A" d="M27 20 Q26 11 32 7 Q28 14 27 20Z M23 19 Q17 11 10 13 Q19 8 23 19Z M31 22 Q34 15 41 15 Q36 16 31 22Z"/>
+  <g transform="rotate(-19 11 31)">
+    <rect fill="#B06E38" x="6" y="22" width="10" height="23" rx="2"/>
+    <ellipse fill="#B06E38" cx="11" cy="22" rx="5" ry="2.6"/>
+    <ellipse fill="#FBF3E3" cx="11" cy="22" rx="3.5" ry="1.2"/>
+    <path fill="#7D4926" d="M7 24 Q9 25 10 25 V43 H7Z"/>
+    <path fill="#F0B23A" d="M6.5 31 Q11 33 15.5 31 V33 Q11 35 6.5 33Z"/>
+  </g>
+  <path fill="#3E8E4E" d="M23 20 L33 22 L29 45 H18Z"/>
+  <path fill="#2C6B3A" d="M24 21 L27 22 L23 44 H20Z"/>
+  <path fill="#F0B23A" d="M23 22 L32 24 L31.6 26 L22.5 24Z M21.6 30 L30.9 32 L30.5 34 L21.1 32Z M20 38 L29.6 40 L29.2 42 L19.6 40Z"/>
+  <path fill="#3E8E4E" d="M23 21 Q18 14 12 18 Q18 18 20 24Z M31 23 Q38 16 44 23 Q37 21 32 27Z"/>
+</g>
+<g id="icon-beni-imo" data-source="okinawa-icons@v0.4.0 icons/color/beni-imo.svg" transform="translate(574 954) scale(2.1667)" fill="none">
+<path fill="#DD3C41" d="M3 39 C7 31 2 24 14 17 C24 11 32 3 46 4 C40 9 48 19 33 27 C17 37 13 34 3 39Z"/>
+  <path fill="#B02A33" d="M7 33 C10 19 22 21 33 9 Q38 5 42 5 C29 10 31 25 13 30Z"/>
+  <path stroke="#7D4926" stroke-width="2.4" stroke-linecap="round" d="M12 26 L15 23 M22 20 L24 18 M33 11 L35 10"/>
+  <g transform="rotate(32 33 31)">
+    <ellipse fill="#DD3C41" cx="32" cy="31" rx="12.5" ry="14"/>
+    <ellipse fill="#FBF3E3" cx="33" cy="31" rx="11" ry="12.5"/>
+    <ellipse fill="#995098" cx="33" cy="31" rx="10" ry="11.5"/>
+    <path fill="#FBF3E3" d="M27 31 Q27 23 34 23 Q29 25 27 31 M39 31 Q40 38 33 39 Q37 37 39 31"/>
+  </g>
+</g>
+</g>
+<g id="text">
+<text x="75" y="262" font-family="'BIZ UDPGothic','Yu Gothic','Hiragino Sans','Noto Sans CJK JP',sans-serif" font-size="82" fill="#153954" font-weight="700" letter-spacing="3">給食だより</text>
+<text x="975" y="260" font-family="'BIZ UDPGothic','Yu Gothic','Hiragino Sans','Noto Sans CJK JP',sans-serif" font-size="40" fill="#086e70" font-weight="700" text-anchor="end">2 月号</text>
+<text font-family="'BIZ UDPGothic','Yu Gothic','Hiragino Sans','Noto Sans CJK JP',sans-serif" font-size="25" fill="#153954"><tspan x="75" y="330">寒い日には、温かい汁物を増やしています。</tspan><tspan x="75" y="372.5">よくかんで、ゆっくり味わいましょう。</tspan></text>
+<text x="152" y="465" font-family="'BIZ UDPGothic','Yu Gothic','Hiragino Sans','Noto Sans CJK JP',sans-serif" font-size="24" fill="#ffffff" font-weight="700" text-anchor="middle">日</text>
+<text x="242" y="465" font-family="'BIZ UDPGothic','Yu Gothic','Hiragino Sans','Noto Sans CJK JP',sans-serif" font-size="24" fill="#ffffff" font-weight="700">こんだて</text>
+<text x="800" y="465" font-family="'BIZ UDPGothic','Yu Gothic','Hiragino Sans','Noto Sans CJK JP',sans-serif" font-size="24" fill="#ffffff" font-weight="700" text-anchor="middle">エネルギー</text>
+<text x="152" y="532" font-family="'BIZ UDPGothic','Yu Gothic','Hiragino Sans','Noto Sans CJK JP',sans-serif" font-size="25" fill="#153954" font-weight="700" text-anchor="middle">1（月）</text>
+<text x="242" y="532" font-family="'BIZ UDPGothic','Yu Gothic','Hiragino Sans','Noto Sans CJK JP',sans-serif" font-size="25" fill="#153954">麦ごはん・魚の塩焼き・もずくのみそ汁</text>
+<text x="800" y="532" font-family="'BIZ UDPGothic','Yu Gothic','Hiragino Sans','Noto Sans CJK JP',sans-serif" font-size="24" fill="#153954" text-anchor="middle">612 kcal</text>
+<text x="152" y="610" font-family="'BIZ UDPGothic','Yu Gothic','Hiragino Sans','Noto Sans CJK JP',sans-serif" font-size="25" fill="#153954" font-weight="700" text-anchor="middle">2（火）</text>
+<text x="242" y="610" font-family="'BIZ UDPGothic','Yu Gothic','Hiragino Sans','Noto Sans CJK JP',sans-serif" font-size="25" fill="#153954">沖縄そば・青菜のおひたし・みかん</text>
+<text x="800" y="610" font-family="'BIZ UDPGothic','Yu Gothic','Hiragino Sans','Noto Sans CJK JP',sans-serif" font-size="24" fill="#153954" text-anchor="middle">598 kcal</text>
+<text x="152" y="688" font-family="'BIZ UDPGothic','Yu Gothic','Hiragino Sans','Noto Sans CJK JP',sans-serif" font-size="25" fill="#153954" font-weight="700" text-anchor="middle">3（水）</text>
+<text x="242" y="688" font-family="'BIZ UDPGothic','Yu Gothic','Hiragino Sans','Noto Sans CJK JP',sans-serif" font-size="25" fill="#153954">五目ごはん・いわしの煮つけ・豆</text>
+<text x="800" y="688" font-family="'BIZ UDPGothic','Yu Gothic','Hiragino Sans','Noto Sans CJK JP',sans-serif" font-size="24" fill="#153954" text-anchor="middle">634 kcal</text>
+<text x="152" y="766" font-family="'BIZ UDPGothic','Yu Gothic','Hiragino Sans','Noto Sans CJK JP',sans-serif" font-size="25" fill="#153954" font-weight="700" text-anchor="middle">4（木）</text>
+<text x="242" y="766" font-family="'BIZ UDPGothic','Yu Gothic','Hiragino Sans','Noto Sans CJK JP',sans-serif" font-size="25" fill="#153954">パン・野菜スープ・紅いものサラダ</text>
+<text x="800" y="766" font-family="'BIZ UDPGothic','Yu Gothic','Hiragino Sans','Noto Sans CJK JP',sans-serif" font-size="24" fill="#153954" text-anchor="middle">607 kcal</text>
+<text x="152" y="844" font-family="'BIZ UDPGothic','Yu Gothic','Hiragino Sans','Noto Sans CJK JP',sans-serif" font-size="25" fill="#153954" font-weight="700" text-anchor="middle">5（金）</text>
+<text x="242" y="844" font-family="'BIZ UDPGothic','Yu Gothic','Hiragino Sans','Noto Sans CJK JP',sans-serif" font-size="25" fill="#153954">ごはん・とうふのいためもの・果物</text>
+<text x="800" y="844" font-family="'BIZ UDPGothic','Yu Gothic','Hiragino Sans','Noto Sans CJK JP',sans-serif" font-size="24" fill="#153954" text-anchor="middle">621 kcal</text>
+<text x="234" y="996" font-family="'BIZ UDPGothic','Yu Gothic','Hiragino Sans','Noto Sans CJK JP',sans-serif" font-size="31" fill="#153954" font-weight="700">サトウキビ</text>
+<text x="234" y="1034" font-family="'BIZ UDPGothic','Yu Gothic','Hiragino Sans','Noto Sans CJK JP',sans-serif" font-size="21" fill="#086e70" font-weight="700">収穫の季節です</text>
+<text font-family="'BIZ UDPGothic','Yu Gothic','Hiragino Sans','Noto Sans CJK JP',sans-serif" font-size="23" fill="#153954"><tspan x="103" y="1112">1 月から 3 月ごろ、畑で刈り取り、</tspan><tspan x="103" y="1151.1">工場でしぼって砂糖にします。</tspan><tspan x="103" y="1190.2">しぼりかすも、燃料やたい肥として</tspan><tspan x="103" y="1229.3">役に立っています。</tspan></text>
+<text x="698" y="996" font-family="'BIZ UDPGothic','Yu Gothic','Hiragino Sans','Noto Sans CJK JP',sans-serif" font-size="31" fill="#153954" font-weight="700">紅いも</text>
+<text x="698" y="1034" font-family="'BIZ UDPGothic','Yu Gothic','Hiragino Sans','Noto Sans CJK JP',sans-serif" font-size="21" fill="#086e70" font-weight="700">4 日のサラダに入ります</text>
+<text font-family="'BIZ UDPGothic','Yu Gothic','Hiragino Sans','Noto Sans CJK JP',sans-serif" font-size="23" fill="#153954"><tspan x="567" y="1112">切った面は、どんな色でしょう。</tspan><tspan x="567" y="1151.1">いつものさつまいもと、</tspan><tspan x="567" y="1190.2">味やかおりを比べながら</tspan><tspan x="567" y="1229.3">食べてみましょう。</tspan></text>
+<text x="525" y="1302" font-family="'BIZ UDPGothic','Yu Gothic','Hiragino Sans','Noto Sans CJK JP',sans-serif" font-size="18" fill="#5d7180" text-anchor="middle">しまかぜ町 学校給食センター　｜　架空の内容で作った見本です</text>
+</g>
+</svg>

@@ -20,6 +20,8 @@
 
 [配色見本・最初の12題材](docs/palettes.png)　·　[配色見本・第2弾](docs/palettes-2.png)　·　[配色見本・第3弾](docs/palettes-3.png)　·　[配色見本・第4弾](docs/palettes-4.png)　·　[配色見本・第5弾](docs/palettes-5.png)　·　紙面例　[デイゴ・浅瀬・サトウキビ畑](docs/paper-2.png)、[寒緋桜・夏雲・月夜](docs/paper-3.png)、[マングローブ・山並み・集落](docs/paper-4.png)、[港・岬・平和の空](docs/paper-5.png)
 
+沖縄アイコンと組み合わせた広報・行政・発表資料の例は、[紙面見本11案](docs/designs/README.md)にあります。
+
 ## 画像を保存する
 
 1. [ギャラリー](https://yantkys.github.io/okinawa-patterns/)で図案を押し、配色と構図を選びます。一覧の矢印からは原色の原本SVGを直接保存できます。

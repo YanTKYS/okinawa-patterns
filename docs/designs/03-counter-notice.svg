@@ -1,0 +1,143 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="210mm" height="297mm" viewBox="0 0 1050 1485">
+<title>窓口案内　受付時間の変更</title>
+<defs>
+<pattern id="pattern-indigo-light-65" data-source="okinawa-patterns@v0.4.0 assets/indigo.svg (light)" patternUnits="userSpaceOnUse" width="83.2" height="83.2" viewBox="0 0 128 128">
+<rect x="0" y="0" width="128" height="128" fill="#f5f8fc"/>
+<rect x="10" y="27" width="4" height="12" fill="#c0cfe4"/>
+<rect x="15" y="20" width="4" height="22" fill="#c0cfe4"/>
+<rect x="20" y="17" width="4" height="32" fill="#c0cfe4"/>
+<rect x="25" y="10" width="4" height="42" fill="#ebd5aa"/>
+<rect x="30" y="7" width="4" height="52" fill="#ebd5aa"/>
+<rect x="35" y="10" width="4" height="42" fill="#ebd5aa"/>
+<rect x="40" y="17" width="4" height="32" fill="#c0cfe4"/>
+<rect x="45" y="20" width="4" height="22" fill="#c0cfe4"/>
+<rect x="50" y="27" width="4" height="12" fill="#c0cfe4"/>
+<rect x="74" y="91" width="4" height="12" fill="#c0cfe4"/>
+<rect x="79" y="84" width="4" height="22" fill="#c0cfe4"/>
+<rect x="84" y="81" width="4" height="32" fill="#c0cfe4"/>
+<rect x="89" y="74" width="4" height="42" fill="#ebd5aa"/>
+<rect x="94" y="71" width="4" height="52" fill="#ebd5aa"/>
+<rect x="99" y="74" width="4" height="42" fill="#ebd5aa"/>
+<rect x="104" y="81" width="4" height="32" fill="#c0cfe4"/>
+<rect x="109" y="84" width="4" height="22" fill="#c0cfe4"/>
+<rect x="114" y="91" width="4" height="12" fill="#c0cfe4"/>
+<rect x="10" y="91" width="4" height="12" fill="#d2e4ec"/>
+<rect x="15" y="84" width="4" height="22" fill="#d2e4ec"/>
+<rect x="20" y="81" width="4" height="32" fill="#d2e4ec"/>
+<rect x="25" y="74" width="4" height="42" fill="#c0cfe4"/>
+<rect x="30" y="71" width="4" height="52" fill="#c0cfe4"/>
+<rect x="35" y="74" width="4" height="42" fill="#c0cfe4"/>
+<rect x="40" y="81" width="4" height="32" fill="#d2e4ec"/>
+<rect x="45" y="84" width="4" height="22" fill="#d2e4ec"/>
+<rect x="50" y="91" width="4" height="12" fill="#d2e4ec"/>
+<rect x="74" y="27" width="4" height="12" fill="#d2e4ec"/>
+<rect x="79" y="20" width="4" height="22" fill="#d2e4ec"/>
+<rect x="84" y="17" width="4" height="32" fill="#d2e4ec"/>
+<rect x="89" y="10" width="4" height="42" fill="#c0cfe4"/>
+<rect x="94" y="7" width="4" height="52" fill="#c0cfe4"/>
+<rect x="99" y="10" width="4" height="42" fill="#c0cfe4"/>
+<rect x="104" y="17" width="4" height="32" fill="#d2e4ec"/>
+<rect x="109" y="20" width="4" height="22" fill="#d2e4ec"/>
+<rect x="114" y="27" width="4" height="12" fill="#d2e4ec"/>
+<rect x="0" y="62" width="128" height="1" fill="#dae0e7"/>
+<rect x="62" y="0" width="1" height="128" fill="#dae0e7"/>
+</pattern>
+</defs>
+<g id="background">
+<rect x="0" y="0" width="1050" height="1485" fill="#ffffff"/>
+<rect x="0" y="0" width="84" height="1485" fill="#f5f8fc"/>
+<rect x="0" y="0" width="84" height="1485" fill="url(#pattern-indigo-light-65)"/>
+</g>
+<g id="panels">
+<rect x="154" y="420" width="806" height="124" fill="#153954"/>
+<rect x="154" y="600" width="806" height="74" fill="#e6eef4"/>
+<rect x="154" y="674" width="806" height="276" fill="#ffffff" stroke="#b9c9d5" stroke-width="2"/>
+<path d="M394 600L394 950" fill="none" stroke="#b9c9d5" stroke-width="2"/>
+<path d="M664 600L664 950" fill="none" stroke="#b9c9d5" stroke-width="2"/>
+<path d="M154 766L960 766" fill="none" stroke="#b9c9d5" stroke-width="2"/>
+<path d="M154 858L960 858" fill="none" stroke="#b9c9d5" stroke-width="2"/>
+<rect x="154" y="1220" width="806" height="132" fill="#f3f7f9" rx="8"/>
+<circle cx="178" cy="1070" r="15" fill="#086e70"/>
+<circle cx="178" cy="1120" r="15" fill="#086e70"/>
+<circle cx="178" cy="1170" r="15" fill="#086e70"/>
+</g>
+<g id="bands">
+<g id="band-roof" data-source="okinawa-patterns@v0.4.0 assets/roof.svg (light)" transform="translate(154 1378) scale(0.8396)">
+<path d="M12 70 H948" fill="none" stroke="#e7b7a7" stroke-width="4"/>
+<path d="M9 60 a21 24 0 0 1 42 0Z" fill="#e7b7a7" stroke="none" stroke-width="1"/>
+<path d="M17 60 a13 16 0 0 1 26 0" fill="none" stroke="#fff9ee" stroke-width="4"/>
+<path d="M54 60 a21 24 0 0 1 42 0Z" fill="#e7b7a7" stroke="none" stroke-width="1"/>
+<path d="M62 60 a13 16 0 0 1 26 0" fill="none" stroke="#fff9ee" stroke-width="4"/>
+<path d="M99 60 a21 24 0 0 1 42 0Z" fill="#e7b7a7" stroke="none" stroke-width="1"/>
+<path d="M107 60 a13 16 0 0 1 26 0" fill="none" stroke="#fff9ee" stroke-width="4"/>
+<path d="M144 60 a21 24 0 0 1 42 0Z" fill="#e7b7a7" stroke="none" stroke-width="1"/>
+<path d="M152 60 a13 16 0 0 1 26 0" fill="none" stroke="#fff9ee" stroke-width="4"/>
+<path d="M189 60 a21 24 0 0 1 42 0Z" fill="#e7b7a7" stroke="none" stroke-width="1"/>
+<path d="M197 60 a13 16 0 0 1 26 0" fill="none" stroke="#fff9ee" stroke-width="4"/>
+<path d="M234 60 a21 24 0 0 1 42 0Z" fill="#e7b7a7" stroke="none" stroke-width="1"/>
+<path d="M242 60 a13 16 0 0 1 26 0" fill="none" stroke="#fff9ee" stroke-width="4"/>
+<path d="M279 60 a21 24 0 0 1 42 0Z" fill="#e7b7a7" stroke="none" stroke-width="1"/>
+<path d="M287 60 a13 16 0 0 1 26 0" fill="none" stroke="#fff9ee" stroke-width="4"/>
+<path d="M324 60 a21 24 0 0 1 42 0Z" fill="#e7b7a7" stroke="none" stroke-width="1"/>
+<path d="M332 60 a13 16 0 0 1 26 0" fill="none" stroke="#fff9ee" stroke-width="4"/>
+<path d="M369 60 a21 24 0 0 1 42 0Z" fill="#e7b7a7" stroke="none" stroke-width="1"/>
+<path d="M377 60 a13 16 0 0 1 26 0" fill="none" stroke="#fff9ee" stroke-width="4"/>
+<path d="M414 60 a21 24 0 0 1 42 0Z" fill="#e7b7a7" stroke="none" stroke-width="1"/>
+<path d="M422 60 a13 16 0 0 1 26 0" fill="none" stroke="#fff9ee" stroke-width="4"/>
+<path d="M459 60 a21 24 0 0 1 42 0Z" fill="#e7b7a7" stroke="none" stroke-width="1"/>
+<path d="M467 60 a13 16 0 0 1 26 0" fill="none" stroke="#fff9ee" stroke-width="4"/>
+<path d="M504 60 a21 24 0 0 1 42 0Z" fill="#e7b7a7" stroke="none" stroke-width="1"/>
+<path d="M512 60 a13 16 0 0 1 26 0" fill="none" stroke="#fff9ee" stroke-width="4"/>
+<path d="M549 60 a21 24 0 0 1 42 0Z" fill="#e7b7a7" stroke="none" stroke-width="1"/>
+<path d="M557 60 a13 16 0 0 1 26 0" fill="none" stroke="#fff9ee" stroke-width="4"/>
+<path d="M594 60 a21 24 0 0 1 42 0Z" fill="#e7b7a7" stroke="none" stroke-width="1"/>
+<path d="M602 60 a13 16 0 0 1 26 0" fill="none" stroke="#fff9ee" stroke-width="4"/>
+<path d="M639 60 a21 24 0 0 1 42 0Z" fill="#e7b7a7" stroke="none" stroke-width="1"/>
+<path d="M647 60 a13 16 0 0 1 26 0" fill="none" stroke="#fff9ee" stroke-width="4"/>
+<path d="M684 60 a21 24 0 0 1 42 0Z" fill="#e7b7a7" stroke="none" stroke-width="1"/>
+<path d="M692 60 a13 16 0 0 1 26 0" fill="none" stroke="#fff9ee" stroke-width="4"/>
+<path d="M729 60 a21 24 0 0 1 42 0Z" fill="#e7b7a7" stroke="none" stroke-width="1"/>
+<path d="M737 60 a13 16 0 0 1 26 0" fill="none" stroke="#fff9ee" stroke-width="4"/>
+<path d="M774 60 a21 24 0 0 1 42 0Z" fill="#e7b7a7" stroke="none" stroke-width="1"/>
+<path d="M782 60 a13 16 0 0 1 26 0" fill="none" stroke="#fff9ee" stroke-width="4"/>
+<path d="M819 60 a21 24 0 0 1 42 0Z" fill="#e7b7a7" stroke="none" stroke-width="1"/>
+<path d="M827 60 a13 16 0 0 1 26 0" fill="none" stroke="#fff9ee" stroke-width="4"/>
+<path d="M864 60 a21 24 0 0 1 42 0Z" fill="#e7b7a7" stroke="none" stroke-width="1"/>
+<path d="M872 60 a13 16 0 0 1 26 0" fill="none" stroke="#fff9ee" stroke-width="4"/>
+<path d="M909 60 a21 24 0 0 1 42 0Z" fill="#e7b7a7" stroke="none" stroke-width="1"/>
+<path d="M917 60 a13 16 0 0 1 26 0" fill="none" stroke="#fff9ee" stroke-width="4"/>
+</g>
+</g>
+<g id="icons">
+<g id="icon-hana-block" data-source="okinawa-icons@v0.4.0 icons/outline/hana-block.svg" transform="translate(864 94) scale(3.8333)" fill="none" stroke="#7d99ab" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+<rect x="2.5" y="2.5" width="19" height="19" rx="1"/>
+  <path d="M2.5 12H21.5M12 2.5V21.5M3 3Q11 3 12 12Q3 11 3 3ZM21 3Q13 3 12 12Q21 11 21 3ZM3 21Q11 21 12 12Q3 13 3 21ZM21 21Q13 21 12 12Q21 13 21 21Z"/>
+</g>
+</g>
+<g id="text">
+<text x="154" y="128" font-family="'BIZ UDPGothic','Yu Gothic','Hiragino Sans','Noto Sans CJK JP',sans-serif" font-size="25" fill="#086e70" font-weight="700" letter-spacing="4">お知らせ</text>
+<text font-family="'BIZ UDPGothic','Yu Gothic','Hiragino Sans','Noto Sans CJK JP',sans-serif" font-size="70" fill="#153954" font-weight="700"><tspan x="152" y="232">窓口の受付時間が</tspan><tspan x="152" y="333.5">変わります</tspan></text>
+<text x="557" y="498" font-family="'BIZ UDPGothic','Yu Gothic','Hiragino Sans','Noto Sans CJK JP',sans-serif" font-size="46" fill="#ffffff" font-weight="700" text-anchor="middle">2027 年 4 月 1 日（木）から</text>
+<text x="529" y="647" font-family="'BIZ UDPGothic','Yu Gothic','Hiragino Sans','Noto Sans CJK JP',sans-serif" font-size="25" fill="#153954" font-weight="700" text-anchor="middle">いまの時間</text>
+<text x="812" y="647" font-family="'BIZ UDPGothic','Yu Gothic','Hiragino Sans','Noto Sans CJK JP',sans-serif" font-size="25" fill="#b8472c" font-weight="700" text-anchor="middle">変わったあと</text>
+<text x="178" y="730" font-family="'BIZ UDPGothic','Yu Gothic','Hiragino Sans','Noto Sans CJK JP',sans-serif" font-size="25" fill="#153954" font-weight="700">平日</text>
+<text x="529" y="730" font-family="'BIZ UDPGothic','Yu Gothic','Hiragino Sans','Noto Sans CJK JP',sans-serif" font-size="25" fill="#153954" text-anchor="middle">8:30 〜 17:15</text>
+<text x="812" y="730" font-family="'BIZ UDPGothic','Yu Gothic','Hiragino Sans','Noto Sans CJK JP',sans-serif" font-size="28" fill="#b8472c" font-weight="700" text-anchor="middle">9:00 〜 16:30</text>
+<text x="178" y="822" font-family="'BIZ UDPGothic','Yu Gothic','Hiragino Sans','Noto Sans CJK JP',sans-serif" font-size="25" fill="#153954" font-weight="700">第 2・第 4 土曜</text>
+<text x="529" y="822" font-family="'BIZ UDPGothic','Yu Gothic','Hiragino Sans','Noto Sans CJK JP',sans-serif" font-size="25" fill="#153954" text-anchor="middle">休み</text>
+<text x="812" y="822" font-family="'BIZ UDPGothic','Yu Gothic','Hiragino Sans','Noto Sans CJK JP',sans-serif" font-size="28" fill="#b8472c" font-weight="700" text-anchor="middle">9:00 〜 12:00</text>
+<text x="178" y="914" font-family="'BIZ UDPGothic','Yu Gothic','Hiragino Sans','Noto Sans CJK JP',sans-serif" font-size="25" fill="#153954" font-weight="700">水曜の夜間</text>
+<text x="529" y="914" font-family="'BIZ UDPGothic','Yu Gothic','Hiragino Sans','Noto Sans CJK JP',sans-serif" font-size="25" fill="#153954" text-anchor="middle">19:00 まで</text>
+<text x="812" y="914" font-family="'BIZ UDPGothic','Yu Gothic','Hiragino Sans','Noto Sans CJK JP',sans-serif" font-size="28" fill="#153954" font-weight="700" text-anchor="middle">19:00 まで</text>
+<text x="154" y="1024" font-family="'BIZ UDPGothic','Yu Gothic','Hiragino Sans','Noto Sans CJK JP',sans-serif" font-size="30" fill="#153954" font-weight="700">窓口に来なくてもできる手続き</text>
+<text x="178" y="1078" font-family="'BIZ UDPGothic','Yu Gothic','Hiragino Sans','Noto Sans CJK JP',sans-serif" font-size="20" fill="#ffffff" font-weight="700" text-anchor="middle">1</text>
+<text x="208" y="1079" font-family="'BIZ UDPGothic','Yu Gothic','Hiragino Sans','Noto Sans CJK JP',sans-serif" font-size="25" fill="#153954">住民票の写し・証明書は、コンビニで受け取れます</text>
+<text x="178" y="1128" font-family="'BIZ UDPGothic','Yu Gothic','Hiragino Sans','Noto Sans CJK JP',sans-serif" font-size="20" fill="#ffffff" font-weight="700" text-anchor="middle">2</text>
+<text x="208" y="1129" font-family="'BIZ UDPGothic','Yu Gothic','Hiragino Sans','Noto Sans CJK JP',sans-serif" font-size="25" fill="#153954">転出の届け出は、オンラインで申請できます</text>
+<text x="178" y="1178" font-family="'BIZ UDPGothic','Yu Gothic','Hiragino Sans','Noto Sans CJK JP',sans-serif" font-size="20" fill="#ffffff" font-weight="700" text-anchor="middle">3</text>
+<text x="208" y="1179" font-family="'BIZ UDPGothic','Yu Gothic','Hiragino Sans','Noto Sans CJK JP',sans-serif" font-size="25" fill="#153954">申請書は、郵送でも受け付けています</text>
+<text x="186" y="1272" font-family="'BIZ UDPGothic','Yu Gothic','Hiragino Sans','Noto Sans CJK JP',sans-serif" font-size="22" fill="#086e70" font-weight="700">お問い合わせ</text>
+<text x="186" y="1322" font-family="'BIZ UDPGothic','Yu Gothic','Hiragino Sans','Noto Sans CJK JP',sans-serif" font-size="29" fill="#153954" font-weight="700">しまかぜ町 住民課　電話 000-000-0000</text>
+<text x="960" y="1464" font-family="'BIZ UDPGothic','Yu Gothic','Hiragino Sans','Noto Sans CJK JP',sans-serif" font-size="17" fill="#5d7180" text-anchor="end">架空の内容で作った見本です</text>
+</g>
+</svg>

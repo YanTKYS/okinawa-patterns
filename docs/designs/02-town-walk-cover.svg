@@ -1,0 +1,149 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="210mm" height="297mm" viewBox="0 0 1050 1485">
+<title>まち歩きパンフレットの表紙</title>
+<defs>
+<pattern id="pattern-breeze-original-150" data-source="okinawa-patterns@v0.4.0 assets/breeze.svg (original)" patternUnits="userSpaceOnUse" width="120" height="120" viewBox="0 0 80 80">
+<rect x="0" y="0" width="80" height="80" fill="#d95b3e"/>
+<g transform="translate(40 40)">
+<g transform="rotate(0)">
+<path d="M4 4 Q34 0 34 34 Q0 34 4 4" fill="#fff7e4" stroke="none" stroke-width="1"/>
+<path d="M12 12 Q29 11 29 29 Q11 29 12 12" fill="#d95b3e" stroke="none" stroke-width="1"/>
+</g>
+<g transform="rotate(90)">
+<path d="M4 4 Q34 0 34 34 Q0 34 4 4" fill="#fff7e4" stroke="none" stroke-width="1"/>
+<path d="M12 12 Q29 11 29 29 Q11 29 12 12" fill="#d95b3e" stroke="none" stroke-width="1"/>
+</g>
+<g transform="rotate(180)">
+<path d="M4 4 Q34 0 34 34 Q0 34 4 4" fill="#fff7e4" stroke="none" stroke-width="1"/>
+<path d="M12 12 Q29 11 29 29 Q11 29 12 12" fill="#d95b3e" stroke="none" stroke-width="1"/>
+</g>
+<g transform="rotate(270)">
+<path d="M4 4 Q34 0 34 34 Q0 34 4 4" fill="#fff7e4" stroke="none" stroke-width="1"/>
+<path d="M12 12 Q29 11 29 29 Q11 29 12 12" fill="#d95b3e" stroke="none" stroke-width="1"/>
+</g>
+<circle cx="0" cy="0" r="3" fill="#f7b643"/>
+</g>
+<circle cx="0" cy="0" r="5" fill="#fff7e4"/>
+<circle cx="0" cy="80" r="5" fill="#fff7e4"/>
+<circle cx="80" cy="0" r="5" fill="#fff7e4"/>
+<circle cx="80" cy="80" r="5" fill="#fff7e4"/>
+</pattern>
+</defs>
+<g id="background">
+<rect x="0" y="0" width="1050" height="1485" fill="#d95b3e"/>
+<rect x="0" y="0" width="1050" height="1485" fill="url(#pattern-breeze-original-150)"/>
+</g>
+<g id="panels">
+<rect x="105" y="150" width="840" height="880" fill="#fffdf8"/>
+<rect x="105" y="1030" width="840" height="300" fill="#153954"/>
+</g>
+<g id="bands">
+<g id="band-roof" data-source="okinawa-patterns@v0.4.0 assets/roof.svg (original)" transform="translate(145 700) scale(0.7917)">
+<path d="M12 70 H948" fill="none" stroke="#d95b3e" stroke-width="4"/>
+<path d="M9 60 a21 24 0 0 1 42 0Z" fill="#d95b3e" stroke="none" stroke-width="1"/>
+<path d="M17 60 a13 16 0 0 1 26 0" fill="none" stroke="#fff7e4" stroke-width="4"/>
+<path d="M54 60 a21 24 0 0 1 42 0Z" fill="#d95b3e" stroke="none" stroke-width="1"/>
+<path d="M62 60 a13 16 0 0 1 26 0" fill="none" stroke="#fff7e4" stroke-width="4"/>
+<path d="M99 60 a21 24 0 0 1 42 0Z" fill="#d95b3e" stroke="none" stroke-width="1"/>
+<path d="M107 60 a13 16 0 0 1 26 0" fill="none" stroke="#fff7e4" stroke-width="4"/>
+<path d="M144 60 a21 24 0 0 1 42 0Z" fill="#d95b3e" stroke="none" stroke-width="1"/>
+<path d="M152 60 a13 16 0 0 1 26 0" fill="none" stroke="#fff7e4" stroke-width="4"/>
+<path d="M189 60 a21 24 0 0 1 42 0Z" fill="#d95b3e" stroke="none" stroke-width="1"/>
+<path d="M197 60 a13 16 0 0 1 26 0" fill="none" stroke="#fff7e4" stroke-width="4"/>
+<path d="M234 60 a21 24 0 0 1 42 0Z" fill="#d95b3e" stroke="none" stroke-width="1"/>
+<path d="M242 60 a13 16 0 0 1 26 0" fill="none" stroke="#fff7e4" stroke-width="4"/>
+<path d="M279 60 a21 24 0 0 1 42 0Z" fill="#d95b3e" stroke="none" stroke-width="1"/>
+<path d="M287 60 a13 16 0 0 1 26 0" fill="none" stroke="#fff7e4" stroke-width="4"/>
+<path d="M324 60 a21 24 0 0 1 42 0Z" fill="#d95b3e" stroke="none" stroke-width="1"/>
+<path d="M332 60 a13 16 0 0 1 26 0" fill="none" stroke="#fff7e4" stroke-width="4"/>
+<path d="M369 60 a21 24 0 0 1 42 0Z" fill="#d95b3e" stroke="none" stroke-width="1"/>
+<path d="M377 60 a13 16 0 0 1 26 0" fill="none" stroke="#fff7e4" stroke-width="4"/>
+<path d="M414 60 a21 24 0 0 1 42 0Z" fill="#d95b3e" stroke="none" stroke-width="1"/>
+<path d="M422 60 a13 16 0 0 1 26 0" fill="none" stroke="#fff7e4" stroke-width="4"/>
+<path d="M459 60 a21 24 0 0 1 42 0Z" fill="#d95b3e" stroke="none" stroke-width="1"/>
+<path d="M467 60 a13 16 0 0 1 26 0" fill="none" stroke="#fff7e4" stroke-width="4"/>
+<path d="M504 60 a21 24 0 0 1 42 0Z" fill="#d95b3e" stroke="none" stroke-width="1"/>
+<path d="M512 60 a13 16 0 0 1 26 0" fill="none" stroke="#fff7e4" stroke-width="4"/>
+<path d="M549 60 a21 24 0 0 1 42 0Z" fill="#d95b3e" stroke="none" stroke-width="1"/>
+<path d="M557 60 a13 16 0 0 1 26 0" fill="none" stroke="#fff7e4" stroke-width="4"/>
+<path d="M594 60 a21 24 0 0 1 42 0Z" fill="#d95b3e" stroke="none" stroke-width="1"/>
+<path d="M602 60 a13 16 0 0 1 26 0" fill="none" stroke="#fff7e4" stroke-width="4"/>
+<path d="M639 60 a21 24 0 0 1 42 0Z" fill="#d95b3e" stroke="none" stroke-width="1"/>
+<path d="M647 60 a13 16 0 0 1 26 0" fill="none" stroke="#fff7e4" stroke-width="4"/>
+<path d="M684 60 a21 24 0 0 1 42 0Z" fill="#d95b3e" stroke="none" stroke-width="1"/>
+<path d="M692 60 a13 16 0 0 1 26 0" fill="none" stroke="#fff7e4" stroke-width="4"/>
+<path d="M729 60 a21 24 0 0 1 42 0Z" fill="#d95b3e" stroke="none" stroke-width="1"/>
+<path d="M737 60 a13 16 0 0 1 26 0" fill="none" stroke="#fff7e4" stroke-width="4"/>
+<path d="M774 60 a21 24 0 0 1 42 0Z" fill="#d95b3e" stroke="none" stroke-width="1"/>
+<path d="M782 60 a13 16 0 0 1 26 0" fill="none" stroke="#fff7e4" stroke-width="4"/>
+<path d="M819 60 a21 24 0 0 1 42 0Z" fill="#d95b3e" stroke="none" stroke-width="1"/>
+<path d="M827 60 a13 16 0 0 1 26 0" fill="none" stroke="#fff7e4" stroke-width="4"/>
+<path d="M864 60 a21 24 0 0 1 42 0Z" fill="#d95b3e" stroke="none" stroke-width="1"/>
+<path d="M872 60 a13 16 0 0 1 26 0" fill="none" stroke="#fff7e4" stroke-width="4"/>
+<path d="M909 60 a21 24 0 0 1 42 0Z" fill="#d95b3e" stroke="none" stroke-width="1"/>
+<path d="M917 60 a13 16 0 0 1 26 0" fill="none" stroke="#fff7e4" stroke-width="4"/>
+</g>
+</g>
+<g id="icons">
+<g id="icon-akagawara-roof" data-source="okinawa-icons@v0.4.0 icons/color/akagawara-roof.svg" transform="translate(188 818) scale(2.1667)" fill="none">
+<path fill="#7D4926" d="M7 35H41V44H7Z"/>
+  <path fill="#B06E38" d="M7 35H10.5V44H7ZM18.5 35H21.5V44H18.5ZM26.5 35H29.5V44H26.5ZM37.5 35H41V44H37.5Z"/>
+  <path fill="#647383" d="M4.5 43H43.5V46H4.5Z"/>
+  <path fill="#9E3B22" d="M12.5 14H35.5L45.4 34.5H2.6Z"/>
+  <path fill="#C9552F" d="M3.3 33.12L8.01 23.84V34.5H3.3ZM9.41 21.08L14.13 15V34.5H9.41ZM15.53 15L20.24 15V34.5H15.53ZM21.64 15L26.36 15V34.5H21.64ZM27.76 15L32.47 15V34.5H27.76ZM33.87 15L38.59 21.08V34.5H33.87ZM39.99 23.84L44.7 33.12V34.5H39.99Z"/>
+  <path fill="#FBF3E3" d="M9.41 21.5Q11.77 24.1 14.13 21.5V23.2Q11.77 25.8 9.41 23.2ZM9.41 26.5Q11.77 29.1 14.13 26.5V28.2Q11.77 30.8 9.41 28.2ZM15.53 19Q17.89 21.6 20.24 19V20.7Q17.89 23.3 15.53 20.7ZM15.53 24Q17.89 26.6 20.24 24V25.7Q17.89 28.3 15.53 25.7ZM15.53 29Q17.89 31.6 20.24 29V30.7Q17.89 33.3 15.53 30.7ZM21.64 16.5Q24 19.1 26.36 16.5V18.2Q24 20.8 21.64 18.2ZM21.64 21.5Q24 24.1 26.36 21.5V23.2Q24 25.8 21.64 23.2ZM21.64 26.5Q24 29.1 26.36 26.5V28.2Q24 30.8 21.64 28.2ZM27.76 19Q30.11 21.6 32.47 19V20.7Q30.11 23.3 27.76 20.7ZM27.76 24Q30.11 26.6 32.47 24V25.7Q30.11 28.3 27.76 25.7ZM27.76 29Q30.11 31.6 32.47 29V30.7Q30.11 33.3 27.76 30.7ZM33.87 21.5Q36.23 24.1 38.59 21.5V23.2Q36.23 25.8 33.87 23.2ZM33.87 26.5Q36.23 29.1 38.59 26.5V28.2Q36.23 30.8 33.87 28.2Z"/>
+  <g fill="#C9552F"><circle cx="5.66" cy="34.5" r="3"/><circle cx="11.77" cy="34.5" r="3"/><circle cx="17.89" cy="34.5" r="3"/><circle cx="24" cy="34.5" r="3"/><circle cx="30.11" cy="34.5" r="3"/><circle cx="36.23" cy="34.5" r="3"/><circle cx="42.34" cy="34.5" r="3"/></g>
+  <g fill="#9E3B22"><circle cx="5.66" cy="34.5" r="1.5"/><circle cx="11.77" cy="34.5" r="1.5"/><circle cx="17.89" cy="34.5" r="1.5"/><circle cx="24" cy="34.5" r="1.5"/><circle cx="30.11" cy="34.5" r="1.5"/><circle cx="36.23" cy="34.5" r="1.5"/><circle cx="42.34" cy="34.5" r="1.5"/></g>
+  <path stroke="#C9552F" stroke-width="3" stroke-linecap="round" d="M12.5 13.5 3.6 31M35.5 13.5 44.4 31"/>
+  <path fill="#C9552F" d="M7.5 10.5A2.8 2.8 0 0 1 10.3 7.7H37.7A2.8 2.8 0 0 1 37.7 15.5H10.3A2.8 2.8 0 0 1 7.5 12.7Z"/>
+  <path stroke="#FBF3E3" stroke-width="2" stroke-linecap="round" d="M11 11.6H37"/>
+</g>
+<g id="icon-hana-block" data-source="okinawa-icons@v0.4.0 icons/color/hana-block.svg" transform="translate(378 818) scale(2.1667)" fill="none">
+<path fill="#647383" fill-rule="evenodd" d="M6 4H42Q44 4 44 6V42Q44 44 42 44H6Q4 44 4 42V6Q4 4 6 4ZM9 9Q22 9 22 22Q9 22 9 9ZM39 9Q26 9 26 22Q39 22 39 9ZM9 39Q22 39 22 26Q9 26 9 39ZM39 39Q26 39 26 26Q39 26 39 39Z"/>
+  <path fill="#BFE0E6" d="M7 6H41L38 8Q26 8 24 19Q22 8 10 8ZM6 41V7L8 10Q8 22 19 24Q8 26 8 38ZM42 7V41L40 38Q40 26 29 24Q40 22 40 10ZM41 42H7L10 40Q22 40 24 29Q26 40 38 40Z"/>
+  <path fill="#FBF3E3" d="M7 6H41V7.5H7ZM6 7H7.5V41H6Z"/>
+</g>
+<g id="icon-ryukyu-stone-wall" data-source="okinawa-icons@v0.4.0 icons/color/ryukyu-stone-wall.svg" transform="translate(568 818) scale(2.1667)" fill="none">
+<path fill="#647383" d="M3 42 L6 11 L18 9 L32 5 L42 6 L45 42Z"/>
+  <path fill="#FBF3E3" d="M8 13 L18 11 L23 18 L15 23 L7 20Z M21 11 L32 7 L40 8 L41 15 L34 21 L26 17Z
+    M7 23 L13 25 L10 31 H6Z M18 24 L25 20 L32 23 L30 29 L23 34 L21 40 L14 32Z
+    M35 23 L41 18 L43 32 L33 29Z M6 34 H12 L17 40 H5Z M26 36 L32 32 L43 35 V40 H25Z"/>
+  <path fill="#C08050" d="M8 17 L15 20 L21 17 L22 18 L15 22 L8 19Z M16 31 L23 31 L30 27 L29 29 L22 34 L20 37Z M34 28 L42 26 V31Z M26 39 L35 36 L42 38 V39Z"/>
+  <path fill="#647383" d="M28 12 l4 -2 l2 3 l-4 2Z M20 25 l4 -1 l-1 3 h-3Z M35 25 l3 -2 v3Z M12 14 h3 v2 h-3Z"/>
+  <circle fill="#647383" cx="36.5" cy="14" r="1.3"/>
+</g>
+<g id="icon-shisa" data-source="okinawa-icons@v0.4.0 icons/color/shisa.svg" transform="translate(758 818) scale(2.1667)" fill="none">
+<path fill="#9E3B22" d="M5 39h38v6H5Z"/>
+  <g fill="#C9552F"><rect x="3.2" y="37" width="7" height="9" rx="3"/><rect x="11.85" y="37" width="7" height="9" rx="3"/><rect x="20.5" y="37" width="7" height="9" rx="3"/><rect x="29.15" y="37" width="7" height="9" rx="3"/><rect x="37.8" y="37" width="7" height="9" rx="3"/></g>
+  <path stroke="#FBF3E3" stroke-width="1.2" d="M3.8 40.6q2.9 1.9 5.8 0M12.45 40.6q2.9 1.9 5.8 0M21.1 40.6q2.9 1.9 5.8 0M29.75 40.6q2.9 1.9 5.8 0M38.4 40.6q2.9 1.9 5.8 0"/>
+  <path fill="#C9552F" d="M24 2C27.5 5 30.5 6 30 11H18C17.5 7 22.5 6 24 2Z"/>
+  <g fill="#C9552F"><circle cx="12.5" cy="12" r="5"/><circle cx="35.5" cy="12" r="5"/><circle cx="8.5" cy="19.5" r="5"/><circle cx="39.5" cy="19.5" r="5"/><circle cx="9" cy="27.5" r="4.8"/><circle cx="39" cy="27.5" r="4.8"/><circle cx="13" cy="33" r="4.2"/><circle cx="35" cy="33" r="4.2"/></g>
+  <path stroke="#9E3B22" stroke-width="1.3" stroke-linecap="round" d="M10 12.5a2.1 2.1 0 1 1 2.2 1.3M38 12.5a2.1 2.1 0 1 0-2.2 1.3M5.8 20.3a2.1 2.1 0 1 1 2.2 1.3M42.2 20.3a2.1 2.1 0 1 0-2.2 1.3M6.4 28.3a2.1 2.1 0 1 1 2.2 1.3M41.6 28.3a2.1 2.1 0 1 0-2.2 1.3"/>
+  <path fill="#7D4926" d="M20 32h8v7.5h-8Z"/>
+  <path fill="#B06E38" d="M14 32h7v8.5a1.5 1.5 0 0 1-1.5 1.5h-5A2.5 2.5 0 0 1 12 39.5ZM34 32h-7v8.5a1.5 1.5 0 0 0 1.5 1.5h5a2.5 2.5 0 0 0 2.5-2.5Z"/>
+  <path fill="#F0B23A" d="M12.5 14C14.5 8.5 20 9 24 9s9.5-.5 11.5 5c1.5 4 1.5 10 .5 14.5C35 34 30 36.5 24 36.5S13 34 12 28.5C11 24 11 18 12.5 14Z"/>
+  <path fill="#9E3B22" d="M12.8 15.5c2.7-4.5 7.2-4.5 9.7-.5l-1.2 1.2c-2.3-2-5-1.8-7.8 1ZM35.2 15.5c-2.7-4.5-7.2-4.5-9.7-.5l1.2 1.2c2.3-2 5-1.8 7.8 1Z"/>
+  <circle fill="#FBF3E3" cx="17.5" cy="18.8" r="3.2"/><circle fill="#FBF3E3" cx="30.5" cy="18.8" r="3.2"/>
+  <circle fill="#24262B" cx="18" cy="19" r="1.6"/><circle fill="#24262B" cx="30" cy="19" r="1.6"/>
+  <path fill="#C9552F" d="M24 18.5c1.5 0 2 1.5 3.2 2.3 1.3.9.8 2.7-.9 2.7h-4.6c-1.7 0-2.2-1.8-.9-2.7 1.2-.8 1.7-2.3 3.2-2.3Z"/>
+  <path fill="#9E3B22" d="M14.5 25h19v5a4 4 0 0 1-4 4h-11a4 4 0 0 1-4-4Z"/>
+  <path fill="#DD3C41" d="M18.5 34c0-2.5 2.5-3.5 5.5-3.5s5.5 1 5.5 3.5Z"/>
+  <path fill="#FBF3E3" d="M15.5 25h4.5l-2 4.7ZM32.5 25H28l2 4.7ZM20.7 25h3v1.8h-3ZM24.3 25h3v1.8h-3Z"/>
+</g>
+</g>
+<g id="text">
+<text x="525" y="246" font-family="'BIZ UDPGothic','Yu Gothic','Hiragino Sans','Noto Sans CJK JP',sans-serif" font-size="28" fill="#086e70" font-weight="700" text-anchor="middle" letter-spacing="3">歩いて見つける、しまの建築</text>
+<text x="525" y="420" font-family="'BIZ UDPMincho','Yu Mincho','Hiragino Mincho ProN','Noto Serif CJK JP',serif" font-size="128" fill="#153954" font-weight="700" text-anchor="middle" letter-spacing="14">まちなみ</text>
+<text x="525" y="590" font-family="'BIZ UDPMincho','Yu Mincho','Hiragino Mincho ProN','Noto Serif CJK JP',serif" font-size="128" fill="#153954" font-weight="700" text-anchor="middle" letter-spacing="14">散歩地図</text>
+<text x="240" y="970" font-family="'BIZ UDPGothic','Yu Gothic','Hiragino Sans','Noto Sans CJK JP',sans-serif" font-size="23" fill="#153954" font-weight="700" text-anchor="middle">赤瓦の屋根</text>
+<text x="430" y="970" font-family="'BIZ UDPGothic','Yu Gothic','Hiragino Sans','Noto Sans CJK JP',sans-serif" font-size="23" fill="#153954" font-weight="700" text-anchor="middle">花ブロック</text>
+<text x="620" y="970" font-family="'BIZ UDPGothic','Yu Gothic','Hiragino Sans','Noto Sans CJK JP',sans-serif" font-size="23" fill="#153954" font-weight="700" text-anchor="middle">石垣</text>
+<text x="810" y="970" font-family="'BIZ UDPGothic','Yu Gothic','Hiragino Sans','Noto Sans CJK JP',sans-serif" font-size="23" fill="#153954" font-weight="700" text-anchor="middle">シーサー</text>
+<text x="245" y="1130" font-family="'BIZ UDPGothic','Yu Gothic','Hiragino Sans','Noto Sans CJK JP',sans-serif" font-size="23" fill="#cfe3e4" text-anchor="middle">めぐる場所</text>
+<text x="245" y="1190" font-family="'BIZ UDPGothic','Yu Gothic','Hiragino Sans','Noto Sans CJK JP',sans-serif" font-size="42" fill="#ffffff" font-weight="700" text-anchor="middle">12 か所</text>
+<text x="525" y="1130" font-family="'BIZ UDPGothic','Yu Gothic','Hiragino Sans','Noto Sans CJK JP',sans-serif" font-size="23" fill="#cfe3e4" text-anchor="middle">歩く距離</text>
+<text x="525" y="1190" font-family="'BIZ UDPGothic','Yu Gothic','Hiragino Sans','Noto Sans CJK JP',sans-serif" font-size="42" fill="#ffffff" font-weight="700" text-anchor="middle">2.4 km</text>
+<text x="805" y="1130" font-family="'BIZ UDPGothic','Yu Gothic','Hiragino Sans','Noto Sans CJK JP',sans-serif" font-size="23" fill="#cfe3e4" text-anchor="middle">かかる時間</text>
+<text x="805" y="1190" font-family="'BIZ UDPGothic','Yu Gothic','Hiragino Sans','Noto Sans CJK JP',sans-serif" font-size="42" fill="#ffffff" font-weight="700" text-anchor="middle">約 90 分</text>
+<text x="525" y="1282" font-family="'BIZ UDPGothic','Yu Gothic','Hiragino Sans','Noto Sans CJK JP',sans-serif" font-size="19" fill="#cfe3e4" text-anchor="middle">しまかぜ町 まちなみ案内所　｜　架空の内容で作った見本です</text>
+</g>
+</svg>
