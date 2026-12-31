@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
+<title>大綱の結び</title>
+<!--
+沖縄文様集 スライド背景「大綱の結び」（16:9、文字なし）
+https://github.com/YanTKYS/okinawa-patterns/tree/main/docs/slide-backgrounds
+
+この背景の自作部分は次のMIT Licenseです。コピーを配るときは、この表示を残してください。
+組み込んだ沖縄文様集・沖縄アイコン v0.4.0 の素材（data-source で示した図形）は
+CC0 1.0 のままで、MITには変わりません。
+https://creativecommons.org/publicdomain/zero/1.0/
+
+MIT License
+
+Copyright (c) 2026 YanTKYS
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and
+associated documentation files (the "Software"), to deal in the Software without restriction, including
+without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the
+following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial
+portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT
+LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO
+EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER
+IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE
+USE OR OTHER DEALINGS IN THE SOFTWARE.
+-->
+<g id="ground">
+<rect x="0" y="0" width="1920" height="1080" fill="#ffffff"/>
+</g>
+<g id="decoration">
+<g data-source="okinawa-patterns@v0.4.0 assets/knot.svg (original)" transform="translate(-21 945) scale(1.6)">
+<path d="M12 48 H403 C450 48 454 15 490 15 C535 15 535 81 490 81 S436 48 403 48" fill="none" stroke="#078584" stroke-width="10"/>
+<path d="M948 48 H557 C510 48 506 81 470 81 C425 81 425 15 470 15 S524 48 557 48" fill="none" stroke="#f7b643" stroke-width="10"/>
+<path d="M28 39 l8 18 M932 39 l-8 18" fill="none" stroke="#d95b3e" stroke-width="4"/>
+<path d="M52 39 l8 18 M908 39 l-8 18" fill="none" stroke="#d95b3e" stroke-width="4"/>
+<path d="M76 39 l8 18 M884 39 l-8 18" fill="none" stroke="#d95b3e" stroke-width="4"/>
+<path d="M100 39 l8 18 M860 39 l-8 18" fill="none" stroke="#d95b3e" stroke-width="4"/>
+<path d="M124 39 l8 18 M836 39 l-8 18" fill="none" stroke="#d95b3e" stroke-width="4"/>
+<path d="M148 39 l8 18 M812 39 l-8 18" fill="none" stroke="#d95b3e" stroke-width="4"/>
+<path d="M172 39 l8 18 M788 39 l-8 18" fill="none" stroke="#d95b3e" stroke-width="4"/>
+<path d="M196 39 l8 18 M764 39 l-8 18" fill="none" stroke="#d95b3e" stroke-width="4"/>
+<path d="M220 39 l8 18 M740 39 l-8 18" fill="none" stroke="#d95b3e" stroke-width="4"/>
+<path d="M244 39 l8 18 M716 39 l-8 18" fill="none" stroke="#d95b3e" stroke-width="4"/>
+<path d="M268 39 l8 18 M692 39 l-8 18" fill="none" stroke="#d95b3e" stroke-width="4"/>
+<path d="M292 39 l8 18 M668 39 l-8 18" fill="none" stroke="#d95b3e" stroke-width="4"/>
+<path d="M316 39 l8 18 M644 39 l-8 18" fill="none" stroke="#d95b3e" stroke-width="4"/>
+<path d="M340 39 l8 18 M620 39 l-8 18" fill="none" stroke="#d95b3e" stroke-width="4"/>
+<path d="M364 39 l8 18 M596 39 l-8 18" fill="none" stroke="#d95b3e" stroke-width="4"/>
+<path d="M388 39 l8 18 M572 39 l-8 18" fill="none" stroke="#d95b3e" stroke-width="4"/>
+</g>
+</g>
+</svg>

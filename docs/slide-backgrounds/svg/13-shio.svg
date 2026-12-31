@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
+<title>潮のうねり</title>
+<!--
+沖縄文様集 スライド背景「潮のうねり」（16:9、文字なし）
+https://github.com/YanTKYS/okinawa-patterns/tree/main/docs/slide-backgrounds
+
+この背景の自作部分は次のMIT Licenseです。コピーを配るときは、この表示を残してください。
+組み込んだ沖縄文様集・沖縄アイコン v0.4.0 の素材（data-source で示した図形）は
+CC0 1.0 のままで、MITには変わりません。
+https://creativecommons.org/publicdomain/zero/1.0/
+
+MIT License
+
+Copyright (c) 2026 YanTKYS
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and
+associated documentation files (the "Software"), to deal in the Software without restriction, including
+without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the
+following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial
+portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT
+LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO
+EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER
+IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE
+USE OR OTHER DEALINGS IN THE SOFTWARE.
+-->
+<defs>
+<pattern id="pattern-current-original" data-source="okinawa-patterns@v0.4.0 assets/current.svg (original)" patternUnits="userSpaceOnUse" x="0" y="0" width="98" height="56" viewBox="0 0 112 64">
+<rect x="0" y="0" width="112" height="64" fill="#e2f4ed"/>
+<path d="M-56 0 c32 0 26 -22 56 -22 s24 22 56 22" fill="none" stroke="#176593" stroke-width="3"/>
+<path d="M-56 6 c32 0 26 -22 56 -22 s24 22 56 22" fill="none" stroke="#176593" stroke-width="3"/>
+<path d="M-56 12 c32 0 26 -22 56 -22 s24 22 56 22" fill="none" stroke="#078584" stroke-width="3"/>
+<path d="M-56 18 c32 0 26 -22 56 -22 s24 22 56 22" fill="none" stroke="#53b7b6" stroke-width="3"/>
+<circle cx="0" cy="5" r="3" fill="#176593"/>
+<path d="M56 0 c32 0 26 -22 56 -22 s24 22 56 22" fill="none" stroke="#176593" stroke-width="3"/>
+<path d="M56 6 c32 0 26 -22 56 -22 s24 22 56 22" fill="none" stroke="#176593" stroke-width="3"/>
+<path d="M56 12 c32 0 26 -22 56 -22 s24 22 56 22" fill="none" stroke="#078584" stroke-width="3"/>
+<path d="M56 18 c32 0 26 -22 56 -22 s24 22 56 22" fill="none" stroke="#53b7b6" stroke-width="3"/>
+<circle cx="112" cy="5" r="3" fill="#176593"/>
+<path d="M0 32 c32 0 26 -22 56 -22 s24 22 56 22" fill="none" stroke="#176593" stroke-width="3"/>
+<path d="M0 38 c32 0 26 -22 56 -22 s24 22 56 22" fill="none" stroke="#176593" stroke-width="3"/>
+<path d="M0 44 c32 0 26 -22 56 -22 s24 22 56 22" fill="none" stroke="#078584" stroke-width="3"/>
+<path d="M0 50 c32 0 26 -22 56 -22 s24 22 56 22" fill="none" stroke="#53b7b6" stroke-width="3"/>
+<circle cx="56" cy="37" r="3" fill="#176593"/>
+<path d="M-56 64 c32 0 26 -22 56 -22 s24 22 56 22" fill="none" stroke="#176593" stroke-width="3"/>
+<path d="M-56 70 c32 0 26 -22 56 -22 s24 22 56 22" fill="none" stroke="#176593" stroke-width="3"/>
+<path d="M-56 76 c32 0 26 -22 56 -22 s24 22 56 22" fill="none" stroke="#078584" stroke-width="3"/>
+<path d="M-56 82 c32 0 26 -22 56 -22 s24 22 56 22" fill="none" stroke="#53b7b6" stroke-width="3"/>
+<circle cx="0" cy="69" r="3" fill="#176593"/>
+<path d="M56 64 c32 0 26 -22 56 -22 s24 22 56 22" fill="none" stroke="#176593" stroke-width="3"/>
+<path d="M56 70 c32 0 26 -22 56 -22 s24 22 56 22" fill="none" stroke="#176593" stroke-width="3"/>
+<path d="M56 76 c32 0 26 -22 56 -22 s24 22 56 22" fill="none" stroke="#078584" stroke-width="3"/>
+<path d="M56 82 c32 0 26 -22 56 -22 s24 22 56 22" fill="none" stroke="#53b7b6" stroke-width="3"/>
+<circle cx="112" cy="69" r="3" fill="#176593"/>
+</pattern>
+</defs>
+<g id="ground">
+<rect x="0" y="0" width="1920" height="1080" fill="#ffffff"/>
+</g>
+<g id="decoration">
+<rect x="0" y="0" width="1920" height="56" fill="url(#pattern-current-original)"/>
+<rect x="0" y="56" width="1920" height="4" fill="#153954"/>
+</g>
+</svg>

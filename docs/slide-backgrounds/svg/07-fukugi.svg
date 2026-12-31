@@ -1,0 +1,316 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
+<title>フクギの木陰</title>
+<!--
+沖縄文様集 スライド背景「フクギの木陰」（16:9、文字なし）
+https://github.com/YanTKYS/okinawa-patterns/tree/main/docs/slide-backgrounds
+
+この背景の自作部分は次のMIT Licenseです。コピーを配るときは、この表示を残してください。
+組み込んだ沖縄文様集・沖縄アイコン v0.4.0 の素材（data-source で示した図形）は
+CC0 1.0 のままで、MITには変わりません。
+https://creativecommons.org/publicdomain/zero/1.0/
+
+MIT License
+
+Copyright (c) 2026 YanTKYS
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and
+associated documentation files (the "Software"), to deal in the Software without restriction, including
+without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the
+following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial
+portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT
+LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO
+EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER
+IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE
+USE OR OTHER DEALINGS IN THE SOFTWARE.
+-->
+<g id="ground">
+<rect x="0" y="0" width="1920" height="1080" fill="#fffef8"/>
+</g>
+<g id="decoration">
+<g data-source="okinawa-patterns@v0.4.0 assets/grove.svg (original)" transform="translate(1628 -42) rotate(20) scale(0.58) translate(-200 0)">
+<g transform="translate(200 0) scale(0.8) rotate(0)">
+<path d="M0 0 Q-120 -81 0 -180 Q118 -80 0 0" fill="#287360" stroke="none" stroke-width="1"/>
+<path d="M0 0 V-146" fill="none" stroke="#ecedbe" stroke-width="3"/>
+</g>
+<g transform="translate(200 0) scale(0.8) rotate(45)">
+<path d="M0 0 Q-120 -81 0 -180 Q118 -80 0 0" fill="#62a47e" stroke="none" stroke-width="1"/>
+<path d="M0 0 V-146" fill="none" stroke="#ecedbe" stroke-width="3"/>
+</g>
+<g transform="translate(200 0) scale(0.8) rotate(90)">
+<path d="M0 0 Q-120 -81 0 -180 Q118 -80 0 0" fill="#adc371" stroke="none" stroke-width="1"/>
+<path d="M0 0 V-146" fill="none" stroke="#ecedbe" stroke-width="3"/>
+</g>
+<g transform="translate(200 0) scale(0.8) rotate(135)">
+<path d="M0 0 Q-120 -81 0 -180 Q118 -80 0 0" fill="#287360" stroke="none" stroke-width="1"/>
+<path d="M0 0 V-146" fill="none" stroke="#ecedbe" stroke-width="3"/>
+</g>
+<g transform="translate(200 0) scale(0.8) rotate(180)">
+<path d="M0 0 Q-120 -81 0 -180 Q118 -80 0 0" fill="#62a47e" stroke="none" stroke-width="1"/>
+<path d="M0 0 V-146" fill="none" stroke="#ecedbe" stroke-width="3"/>
+</g>
+<g transform="translate(200 0) scale(0.8) rotate(225)">
+<path d="M0 0 Q-120 -81 0 -180 Q118 -80 0 0" fill="#adc371" stroke="none" stroke-width="1"/>
+<path d="M0 0 V-146" fill="none" stroke="#ecedbe" stroke-width="3"/>
+</g>
+<g transform="translate(200 0) scale(0.8) rotate(270)">
+<path d="M0 0 Q-120 -81 0 -180 Q118 -80 0 0" fill="#287360" stroke="none" stroke-width="1"/>
+<path d="M0 0 V-146" fill="none" stroke="#ecedbe" stroke-width="3"/>
+</g>
+<g transform="translate(200 0) scale(0.8) rotate(315)">
+<path d="M0 0 Q-120 -81 0 -180 Q118 -80 0 0" fill="#62a47e" stroke="none" stroke-width="1"/>
+<path d="M0 0 V-146" fill="none" stroke="#ecedbe" stroke-width="3"/>
+</g>
+<circle cx="200" cy="0" r="20" fill="#f7b643"/>
+</g>
+<g data-source="okinawa-patterns@v0.4.0 assets/grove.svg (original)" transform="translate(1968 168) rotate(10) scale(0.6) translate(-70 -180)">
+<g transform="translate(70 180) scale(1.15) rotate(0)">
+<path d="M0 0 Q-120 -81 0 -180 Q118 -80 0 0" fill="#287360" stroke="none" stroke-width="1"/>
+<path d="M0 0 V-146" fill="none" stroke="#ecedbe" stroke-width="3"/>
+</g>
+<g transform="translate(70 180) scale(1.15) rotate(45)">
+<path d="M0 0 Q-120 -81 0 -180 Q118 -80 0 0" fill="#62a47e" stroke="none" stroke-width="1"/>
+<path d="M0 0 V-146" fill="none" stroke="#ecedbe" stroke-width="3"/>
+</g>
+<g transform="translate(70 180) scale(1.15) rotate(90)">
+<path d="M0 0 Q-120 -81 0 -180 Q118 -80 0 0" fill="#adc371" stroke="none" stroke-width="1"/>
+<path d="M0 0 V-146" fill="none" stroke="#ecedbe" stroke-width="3"/>
+</g>
+<g transform="translate(70 180) scale(1.15) rotate(135)">
+<path d="M0 0 Q-120 -81 0 -180 Q118 -80 0 0" fill="#287360" stroke="none" stroke-width="1"/>
+<path d="M0 0 V-146" fill="none" stroke="#ecedbe" stroke-width="3"/>
+</g>
+<g transform="translate(70 180) scale(1.15) rotate(180)">
+<path d="M0 0 Q-120 -81 0 -180 Q118 -80 0 0" fill="#62a47e" stroke="none" stroke-width="1"/>
+<path d="M0 0 V-146" fill="none" stroke="#ecedbe" stroke-width="3"/>
+</g>
+<g transform="translate(70 180) scale(1.15) rotate(225)">
+<path d="M0 0 Q-120 -81 0 -180 Q118 -80 0 0" fill="#adc371" stroke="none" stroke-width="1"/>
+<path d="M0 0 V-146" fill="none" stroke="#ecedbe" stroke-width="3"/>
+</g>
+<g transform="translate(70 180) scale(1.15) rotate(270)">
+<path d="M0 0 Q-120 -81 0 -180 Q118 -80 0 0" fill="#287360" stroke="none" stroke-width="1"/>
+<path d="M0 0 V-146" fill="none" stroke="#ecedbe" stroke-width="3"/>
+</g>
+<g transform="translate(70 180) scale(1.15) rotate(315)">
+<path d="M0 0 Q-120 -81 0 -180 Q118 -80 0 0" fill="#62a47e" stroke="none" stroke-width="1"/>
+<path d="M0 0 V-146" fill="none" stroke="#ecedbe" stroke-width="3"/>
+</g>
+<circle cx="70" cy="180" r="20" fill="#f7b643"/>
+</g>
+<g data-source="okinawa-patterns@v0.4.0 assets/grove.svg (original)" transform="translate(1772 -46) rotate(0) scale(0.66) translate(-70 -180)">
+<g transform="translate(70 180) scale(1.15) rotate(0)">
+<path d="M0 0 Q-120 -81 0 -180 Q118 -80 0 0" fill="#287360" stroke="none" stroke-width="1"/>
+<path d="M0 0 V-146" fill="none" stroke="#ecedbe" stroke-width="3"/>
+</g>
+<g transform="translate(70 180) scale(1.15) rotate(45)">
+<path d="M0 0 Q-120 -81 0 -180 Q118 -80 0 0" fill="#62a47e" stroke="none" stroke-width="1"/>
+<path d="M0 0 V-146" fill="none" stroke="#ecedbe" stroke-width="3"/>
+</g>
+<g transform="translate(70 180) scale(1.15) rotate(90)">
+<path d="M0 0 Q-120 -81 0 -180 Q118 -80 0 0" fill="#adc371" stroke="none" stroke-width="1"/>
+<path d="M0 0 V-146" fill="none" stroke="#ecedbe" stroke-width="3"/>
+</g>
+<g transform="translate(70 180) scale(1.15) rotate(135)">
+<path d="M0 0 Q-120 -81 0 -180 Q118 -80 0 0" fill="#287360" stroke="none" stroke-width="1"/>
+<path d="M0 0 V-146" fill="none" stroke="#ecedbe" stroke-width="3"/>
+</g>
+<g transform="translate(70 180) scale(1.15) rotate(180)">
+<path d="M0 0 Q-120 -81 0 -180 Q118 -80 0 0" fill="#62a47e" stroke="none" stroke-width="1"/>
+<path d="M0 0 V-146" fill="none" stroke="#ecedbe" stroke-width="3"/>
+</g>
+<g transform="translate(70 180) scale(1.15) rotate(225)">
+<path d="M0 0 Q-120 -81 0 -180 Q118 -80 0 0" fill="#adc371" stroke="none" stroke-width="1"/>
+<path d="M0 0 V-146" fill="none" stroke="#ecedbe" stroke-width="3"/>
+</g>
+<g transform="translate(70 180) scale(1.15) rotate(270)">
+<path d="M0 0 Q-120 -81 0 -180 Q118 -80 0 0" fill="#287360" stroke="none" stroke-width="1"/>
+<path d="M0 0 V-146" fill="none" stroke="#ecedbe" stroke-width="3"/>
+</g>
+<g transform="translate(70 180) scale(1.15) rotate(315)">
+<path d="M0 0 Q-120 -81 0 -180 Q118 -80 0 0" fill="#62a47e" stroke="none" stroke-width="1"/>
+<path d="M0 0 V-146" fill="none" stroke="#ecedbe" stroke-width="3"/>
+</g>
+<circle cx="70" cy="180" r="20" fill="#f7b643"/>
+</g>
+<g data-source="okinawa-patterns@v0.4.0 assets/grove.svg (original)" transform="translate(1926 -6) rotate(22) scale(0.58) translate(-70 -180)">
+<g transform="translate(70 180) scale(1.15) rotate(0)">
+<path d="M0 0 Q-120 -81 0 -180 Q118 -80 0 0" fill="#287360" stroke="none" stroke-width="1"/>
+<path d="M0 0 V-146" fill="none" stroke="#ecedbe" stroke-width="3"/>
+</g>
+<g transform="translate(70 180) scale(1.15) rotate(45)">
+<path d="M0 0 Q-120 -81 0 -180 Q118 -80 0 0" fill="#62a47e" stroke="none" stroke-width="1"/>
+<path d="M0 0 V-146" fill="none" stroke="#ecedbe" stroke-width="3"/>
+</g>
+<g transform="translate(70 180) scale(1.15) rotate(90)">
+<path d="M0 0 Q-120 -81 0 -180 Q118 -80 0 0" fill="#adc371" stroke="none" stroke-width="1"/>
+<path d="M0 0 V-146" fill="none" stroke="#ecedbe" stroke-width="3"/>
+</g>
+<g transform="translate(70 180) scale(1.15) rotate(135)">
+<path d="M0 0 Q-120 -81 0 -180 Q118 -80 0 0" fill="#287360" stroke="none" stroke-width="1"/>
+<path d="M0 0 V-146" fill="none" stroke="#ecedbe" stroke-width="3"/>
+</g>
+<g transform="translate(70 180) scale(1.15) rotate(180)">
+<path d="M0 0 Q-120 -81 0 -180 Q118 -80 0 0" fill="#62a47e" stroke="none" stroke-width="1"/>
+<path d="M0 0 V-146" fill="none" stroke="#ecedbe" stroke-width="3"/>
+</g>
+<g transform="translate(70 180) scale(1.15) rotate(225)">
+<path d="M0 0 Q-120 -81 0 -180 Q118 -80 0 0" fill="#adc371" stroke="none" stroke-width="1"/>
+<path d="M0 0 V-146" fill="none" stroke="#ecedbe" stroke-width="3"/>
+</g>
+<g transform="translate(70 180) scale(1.15) rotate(270)">
+<path d="M0 0 Q-120 -81 0 -180 Q118 -80 0 0" fill="#287360" stroke="none" stroke-width="1"/>
+<path d="M0 0 V-146" fill="none" stroke="#ecedbe" stroke-width="3"/>
+</g>
+<g transform="translate(70 180) scale(1.15) rotate(315)">
+<path d="M0 0 Q-120 -81 0 -180 Q118 -80 0 0" fill="#62a47e" stroke="none" stroke-width="1"/>
+<path d="M0 0 V-146" fill="none" stroke="#ecedbe" stroke-width="3"/>
+</g>
+<circle cx="70" cy="180" r="20" fill="#f7b643"/>
+</g>
+<g data-source="okinawa-patterns@v0.4.0 assets/grove.svg (original)" transform="translate(292 1122) rotate(20) scale(0.58) translate(-200 0)">
+<g transform="translate(200 0) scale(0.8) rotate(0)">
+<path d="M0 0 Q-120 -81 0 -180 Q118 -80 0 0" fill="#287360" stroke="none" stroke-width="1"/>
+<path d="M0 0 V-146" fill="none" stroke="#ecedbe" stroke-width="3"/>
+</g>
+<g transform="translate(200 0) scale(0.8) rotate(45)">
+<path d="M0 0 Q-120 -81 0 -180 Q118 -80 0 0" fill="#62a47e" stroke="none" stroke-width="1"/>
+<path d="M0 0 V-146" fill="none" stroke="#ecedbe" stroke-width="3"/>
+</g>
+<g transform="translate(200 0) scale(0.8) rotate(90)">
+<path d="M0 0 Q-120 -81 0 -180 Q118 -80 0 0" fill="#adc371" stroke="none" stroke-width="1"/>
+<path d="M0 0 V-146" fill="none" stroke="#ecedbe" stroke-width="3"/>
+</g>
+<g transform="translate(200 0) scale(0.8) rotate(135)">
+<path d="M0 0 Q-120 -81 0 -180 Q118 -80 0 0" fill="#287360" stroke="none" stroke-width="1"/>
+<path d="M0 0 V-146" fill="none" stroke="#ecedbe" stroke-width="3"/>
+</g>
+<g transform="translate(200 0) scale(0.8) rotate(180)">
+<path d="M0 0 Q-120 -81 0 -180 Q118 -80 0 0" fill="#62a47e" stroke="none" stroke-width="1"/>
+<path d="M0 0 V-146" fill="none" stroke="#ecedbe" stroke-width="3"/>
+</g>
+<g transform="translate(200 0) scale(0.8) rotate(225)">
+<path d="M0 0 Q-120 -81 0 -180 Q118 -80 0 0" fill="#adc371" stroke="none" stroke-width="1"/>
+<path d="M0 0 V-146" fill="none" stroke="#ecedbe" stroke-width="3"/>
+</g>
+<g transform="translate(200 0) scale(0.8) rotate(270)">
+<path d="M0 0 Q-120 -81 0 -180 Q118 -80 0 0" fill="#287360" stroke="none" stroke-width="1"/>
+<path d="M0 0 V-146" fill="none" stroke="#ecedbe" stroke-width="3"/>
+</g>
+<g transform="translate(200 0) scale(0.8) rotate(315)">
+<path d="M0 0 Q-120 -81 0 -180 Q118 -80 0 0" fill="#62a47e" stroke="none" stroke-width="1"/>
+<path d="M0 0 V-146" fill="none" stroke="#ecedbe" stroke-width="3"/>
+</g>
+<circle cx="200" cy="0" r="20" fill="#f7b643"/>
+</g>
+<g data-source="okinawa-patterns@v0.4.0 assets/grove.svg (original)" transform="translate(-48 912) rotate(10) scale(0.6) translate(-70 -180)">
+<g transform="translate(70 180) scale(1.15) rotate(0)">
+<path d="M0 0 Q-120 -81 0 -180 Q118 -80 0 0" fill="#287360" stroke="none" stroke-width="1"/>
+<path d="M0 0 V-146" fill="none" stroke="#ecedbe" stroke-width="3"/>
+</g>
+<g transform="translate(70 180) scale(1.15) rotate(45)">
+<path d="M0 0 Q-120 -81 0 -180 Q118 -80 0 0" fill="#62a47e" stroke="none" stroke-width="1"/>
+<path d="M0 0 V-146" fill="none" stroke="#ecedbe" stroke-width="3"/>
+</g>
+<g transform="translate(70 180) scale(1.15) rotate(90)">
+<path d="M0 0 Q-120 -81 0 -180 Q118 -80 0 0" fill="#adc371" stroke="none" stroke-width="1"/>
+<path d="M0 0 V-146" fill="none" stroke="#ecedbe" stroke-width="3"/>
+</g>
+<g transform="translate(70 180) scale(1.15) rotate(135)">
+<path d="M0 0 Q-120 -81 0 -180 Q118 -80 0 0" fill="#287360" stroke="none" stroke-width="1"/>
+<path d="M0 0 V-146" fill="none" stroke="#ecedbe" stroke-width="3"/>
+</g>
+<g transform="translate(70 180) scale(1.15) rotate(180)">
+<path d="M0 0 Q-120 -81 0 -180 Q118 -80 0 0" fill="#62a47e" stroke="none" stroke-width="1"/>
+<path d="M0 0 V-146" fill="none" stroke="#ecedbe" stroke-width="3"/>
+</g>
+<g transform="translate(70 180) scale(1.15) rotate(225)">
+<path d="M0 0 Q-120 -81 0 -180 Q118 -80 0 0" fill="#adc371" stroke="none" stroke-width="1"/>
+<path d="M0 0 V-146" fill="none" stroke="#ecedbe" stroke-width="3"/>
+</g>
+<g transform="translate(70 180) scale(1.15) rotate(270)">
+<path d="M0 0 Q-120 -81 0 -180 Q118 -80 0 0" fill="#287360" stroke="none" stroke-width="1"/>
+<path d="M0 0 V-146" fill="none" stroke="#ecedbe" stroke-width="3"/>
+</g>
+<g transform="translate(70 180) scale(1.15) rotate(315)">
+<path d="M0 0 Q-120 -81 0 -180 Q118 -80 0 0" fill="#62a47e" stroke="none" stroke-width="1"/>
+<path d="M0 0 V-146" fill="none" stroke="#ecedbe" stroke-width="3"/>
+</g>
+<circle cx="70" cy="180" r="20" fill="#f7b643"/>
+</g>
+<g data-source="okinawa-patterns@v0.4.0 assets/grove.svg (original)" transform="translate(148 1126) rotate(0) scale(0.66) translate(-70 -180)">
+<g transform="translate(70 180) scale(1.15) rotate(0)">
+<path d="M0 0 Q-120 -81 0 -180 Q118 -80 0 0" fill="#287360" stroke="none" stroke-width="1"/>
+<path d="M0 0 V-146" fill="none" stroke="#ecedbe" stroke-width="3"/>
+</g>
+<g transform="translate(70 180) scale(1.15) rotate(45)">
+<path d="M0 0 Q-120 -81 0 -180 Q118 -80 0 0" fill="#62a47e" stroke="none" stroke-width="1"/>
+<path d="M0 0 V-146" fill="none" stroke="#ecedbe" stroke-width="3"/>
+</g>
+<g transform="translate(70 180) scale(1.15) rotate(90)">
+<path d="M0 0 Q-120 -81 0 -180 Q118 -80 0 0" fill="#adc371" stroke="none" stroke-width="1"/>
+<path d="M0 0 V-146" fill="none" stroke="#ecedbe" stroke-width="3"/>
+</g>
+<g transform="translate(70 180) scale(1.15) rotate(135)">
+<path d="M0 0 Q-120 -81 0 -180 Q118 -80 0 0" fill="#287360" stroke="none" stroke-width="1"/>
+<path d="M0 0 V-146" fill="none" stroke="#ecedbe" stroke-width="3"/>
+</g>
+<g transform="translate(70 180) scale(1.15) rotate(180)">
+<path d="M0 0 Q-120 -81 0 -180 Q118 -80 0 0" fill="#62a47e" stroke="none" stroke-width="1"/>
+<path d="M0 0 V-146" fill="none" stroke="#ecedbe" stroke-width="3"/>
+</g>
+<g transform="translate(70 180) scale(1.15) rotate(225)">
+<path d="M0 0 Q-120 -81 0 -180 Q118 -80 0 0" fill="#adc371" stroke="none" stroke-width="1"/>
+<path d="M0 0 V-146" fill="none" stroke="#ecedbe" stroke-width="3"/>
+</g>
+<g transform="translate(70 180) scale(1.15) rotate(270)">
+<path d="M0 0 Q-120 -81 0 -180 Q118 -80 0 0" fill="#287360" stroke="none" stroke-width="1"/>
+<path d="M0 0 V-146" fill="none" stroke="#ecedbe" stroke-width="3"/>
+</g>
+<g transform="translate(70 180) scale(1.15) rotate(315)">
+<path d="M0 0 Q-120 -81 0 -180 Q118 -80 0 0" fill="#62a47e" stroke="none" stroke-width="1"/>
+<path d="M0 0 V-146" fill="none" stroke="#ecedbe" stroke-width="3"/>
+</g>
+<circle cx="70" cy="180" r="20" fill="#f7b643"/>
+</g>
+<g data-source="okinawa-patterns@v0.4.0 assets/grove.svg (original)" transform="translate(-6 1086) rotate(22) scale(0.58) translate(-70 -180)">
+<g transform="translate(70 180) scale(1.15) rotate(0)">
+<path d="M0 0 Q-120 -81 0 -180 Q118 -80 0 0" fill="#287360" stroke="none" stroke-width="1"/>
+<path d="M0 0 V-146" fill="none" stroke="#ecedbe" stroke-width="3"/>
+</g>
+<g transform="translate(70 180) scale(1.15) rotate(45)">
+<path d="M0 0 Q-120 -81 0 -180 Q118 -80 0 0" fill="#62a47e" stroke="none" stroke-width="1"/>
+<path d="M0 0 V-146" fill="none" stroke="#ecedbe" stroke-width="3"/>
+</g>
+<g transform="translate(70 180) scale(1.15) rotate(90)">
+<path d="M0 0 Q-120 -81 0 -180 Q118 -80 0 0" fill="#adc371" stroke="none" stroke-width="1"/>
+<path d="M0 0 V-146" fill="none" stroke="#ecedbe" stroke-width="3"/>
+</g>
+<g transform="translate(70 180) scale(1.15) rotate(135)">
+<path d="M0 0 Q-120 -81 0 -180 Q118 -80 0 0" fill="#287360" stroke="none" stroke-width="1"/>
+<path d="M0 0 V-146" fill="none" stroke="#ecedbe" stroke-width="3"/>
+</g>
+<g transform="translate(70 180) scale(1.15) rotate(180)">
+<path d="M0 0 Q-120 -81 0 -180 Q118 -80 0 0" fill="#62a47e" stroke="none" stroke-width="1"/>
+<path d="M0 0 V-146" fill="none" stroke="#ecedbe" stroke-width="3"/>
+</g>
+<g transform="translate(70 180) scale(1.15) rotate(225)">
+<path d="M0 0 Q-120 -81 0 -180 Q118 -80 0 0" fill="#adc371" stroke="none" stroke-width="1"/>
+<path d="M0 0 V-146" fill="none" stroke="#ecedbe" stroke-width="3"/>
+</g>
+<g transform="translate(70 180) scale(1.15) rotate(270)">
+<path d="M0 0 Q-120 -81 0 -180 Q118 -80 0 0" fill="#287360" stroke="none" stroke-width="1"/>
+<path d="M0 0 V-146" fill="none" stroke="#ecedbe" stroke-width="3"/>
+</g>
+<g transform="translate(70 180) scale(1.15) rotate(315)">
+<path d="M0 0 Q-120 -81 0 -180 Q118 -80 0 0" fill="#62a47e" stroke="none" stroke-width="1"/>
+<path d="M0 0 V-146" fill="none" stroke="#ecedbe" stroke-width="3"/>
+</g>
+<circle cx="70" cy="180" r="20" fill="#f7b643"/>
+</g>
+</g>
+</svg>

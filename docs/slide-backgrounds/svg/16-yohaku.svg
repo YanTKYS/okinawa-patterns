@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
+<title>余白</title>
+<!--
+沖縄文様集 スライド背景「余白」（16:9、文字なし）
+https://github.com/YanTKYS/okinawa-patterns/tree/main/docs/slide-backgrounds
+
+この背景の自作部分は次のMIT Licenseです。コピーを配るときは、この表示を残してください。
+組み込んだ沖縄文様集・沖縄アイコン v0.4.0 の素材（data-source で示した図形）は
+CC0 1.0 のままで、MITには変わりません。
+https://creativecommons.org/publicdomain/zero/1.0/
+
+MIT License
+
+Copyright (c) 2026 YanTKYS
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and
+associated documentation files (the "Software"), to deal in the Software without restriction, including
+without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the
+following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial
+portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT
+LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO
+EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER
+IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE
+USE OR OTHER DEALINGS IN THE SOFTWARE.
+-->
+<g id="ground">
+<rect x="0" y="0" width="1920" height="1080" fill="#ffffff"/>
+</g>
+<g id="decoration">
+<g data-source="okinawa-icons@v0.4.0 icons/outline/hana-block.svg" transform="translate(1806 30) scale(2.25)" fill="none" stroke="#078584" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+<rect x="2.5" y="2.5" width="19" height="19" rx="1"/>
+  <path d="M2.5 12H21.5M12 2.5V21.5M3 3Q11 3 12 12Q3 11 3 3ZM21 3Q13 3 12 12Q21 11 21 3ZM3 21Q11 21 12 12Q3 13 3 21ZM21 21Q13 21 12 12Q21 13 21 21Z"/>
+</g>
+<rect x="0" y="0" width="1920" height="8" fill="#153954"/>
+<rect x="0" y="0" width="240" height="8" fill="#078584"/>
+</g>
+</svg>
